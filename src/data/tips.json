@@ -1,0 +1,33 @@
+[
+  {
+    "icon": "fa-id-card",
+    "title": "כרטיסי נסיעה: Suica / Pasmo",
+    "content": [
+      "הורידו והטעינו מראש כרטיס Suica דיגיטלי ב-Apple Wallet או Google Wallet. הכרטיס עובד בכל רכבות המטרו, אוטובוסים, וגם לתשלום במכונות שתייה וחנויות נוחות (7-Eleven, Lawson)."
+    ]
+  },
+  {
+    "icon": "fa-ticket",
+    "title": "הזמנות מראש חובה",
+    "content": [
+      "Universal Studios Japan (USJ): מומלץ מאוד כרטיס Express Pass למתחם נינטנדו (Super Nintendo World).",
+      "Harry Potter Cafe (שיבויה/אקאסאקה): הזמנת שולחן מראש דרך האתר הרשמי נפתחת חודש לפני.",
+      "Tokyo Disney: הורדת אפליקציית דיסני לניהול תורים ו-Premier Access.",
+      "Maguro Mart (נאקנו): הזמנת מקום נפתחת כחודש מראש ונתפסת תוך דקות."
+    ]
+  },
+  {
+    "icon": "fa-truck-ramp-box",
+    "title": "שילוח מזוודות (Takkyubin)",
+    "content": [
+      "במעבר בין אוסאקה לטוקיו מומלץ להיעזר בשירות שילוח המזוודות המפורסם של יפן (Yamato Transport / Black Cat) ישירות מקבלת המלון למלון הבא, ולנסוע ברכבת השינקנסן עם תיק גב קל בלבד!"
+    ]
+  },
+  {
+    "icon": "fa-passport",
+    "title": "קניות פטורות ממס (Tax-Free)",
+    "content": [
+      "קחו את הדרכון הפיזי עמכם בכל יום! ברכישה מעל 5,000 ין בחנויות כמו Don Quijote, Uniqlo, Yodobashi ורדיו קאיקאן תקבלו הנחת מס של 10% במעמד הקופה."
+    ]
+  }
+]

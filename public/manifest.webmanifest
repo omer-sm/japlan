@@ -1,0 +1,13 @@
+{
+  "id":"/japlan/",
+  "lang":"he",
+  "dir":"rtl",
+  "name":"מסע חורף ביפן",
+  "short_name":"מסע ביפן",
+  "start_url":"/japlan/",
+  "scope":"/japlan/",
+  "display":"standalone",
+  "background_color":"#eef9fc",
+  "theme_color":"#d7f5ff",
+  "icons":[{"src":"/japlan/images/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"/japlan/images/icon-512.png","sizes":"512x512","type":"image/png"}]
+}

@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","module":"ESNext","moduleResolution":"Bundler","lib":["DOM","DOM.Iterable","ES2022"],"jsx":"react-jsx","jsxImportSource":"@builder.io/qwik","strict":true,"skipLibCheck":true,"resolveJsonModule":true,"allowSyntheticDefaultImports":true,"types":["node","vite/client"]},"include":["src","adapters","vite.config.ts"]}

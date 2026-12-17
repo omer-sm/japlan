@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "extensions": {
+    "focus": {"light":"#0754aa","dark":"#a6ebff","width":"3px"},
+    "breakpoints": {"wide":"64rem","phone":"650px"},
+    "motion": {"press":"120ms","control":"150ms","respectReducedMotion":true},
+    "illustration": {"masthead":"public/images/aero-fuji.svg","winter":"public/images/winter.svg","provenance":"Drawn for this redesign; no third-party source."}
+  }
+}

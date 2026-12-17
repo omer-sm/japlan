@@ -1,0 +1,1813 @@
+[
+  {
+    "day": 1,
+    "date": "2026-12-27",
+    "label": "27.12",
+    "part": "קיוטו",
+    "partId": "kyoto",
+    "title": "נחיתה ומעבר לקיוטו",
+    "hotel": "לינה בקיוטו",
+    "transit": "Narita Express לשינאגאווה, ואז Tokaido Shinkansen לקיוטו. פנו זמן להגירה, כבודה ומעבר רציפים.",
+    "summary": "נחיתה בנריטה אחר הצהריים ומעבר לקיוטו דרך שינאגאווה. אין תחנות טיול ביום ההגעה.",
+    "spots": [
+      {
+        "id": "tr_kyoto",
+        "name": "Kyoto Station",
+        "nameHe": "תחנת קיוטו",
+        "lat": 34.985849,
+        "lng": 135.7587667,
+        "desc": "ערב הגעה בלבד. מהתחנה ממשיכים למקום הלינה.",
+        "tip": "אם מתעכבים בהגירה או בכבודה, בדקו חלופה לשינקנסן; ההחלפה לא מובטחת.",
+        "category": "תחנה",
+        "icon": "fa-train-subway",
+        "color": "sky",
+        "illustration": true,
+        "links": []
+      }
+    ],
+    "bannerKey": "banner_kyoto",
+    "links": [
+      [
+        "Narita Express • JR East",
+        "https://www.jreast.co.jp/en/multi/nex/"
+      ]
+    ]
+  },
+  {
+    "day": 2,
+    "date": "2026-12-28",
+    "label": "28.12",
+    "part": "קיוטו",
+    "partId": "kyoto",
+    "title": "מערב קיוטו: יער הבמבוק, קופים ורכבות",
+    "hotel": "לינה בקיוטו",
+    "transit": "JR Sagano לאראשייאמה; למוזיאון יורדים ב-Umekoji-Kyotonishi.",
+    "summary": "בוקר באראשייאמה ובפארק הקופים. אם נשאר זמן, מוזיאון הרכבות בדרך חזרה לעיר.",
+    "spots": [
+      {
+        "id": "d4_1",
+        "name": "Arashiyama Bamboo Grove",
+        "nameHe": "יער הבמבוק של אראשייאמה",
+        "lat": 35.0168,
+        "lng": 135.6712,
+        "category": "טבע ונוף",
+        "icon": "fa-seedling",
+        "color": "emerald",
+        "desc": "שביל פסטורלי מפורסם העובר בין אלפי קני במבוק ענקיים הנעים ברוח. חוויה מכושפת שמשרה רוגע מוחלט.",
+        "tip": "הליכה שקטה ומיוחדת בצילום בין הגבעולים המיתמרים אל השמיים.",
+        "img": "",
+        "imgKey": "banner_kyoto"
+      },
+      {
+        "id": "d4_2",
+        "name": "Arashiyama Monkey Park Iwatayama",
+        "nameHe": "פארק קופי השלג איוואטאיאמה",
+        "lat": 35.0097,
+        "lng": 135.6767,
+        "category": "בעלי חיים ותצפית",
+        "icon": "fa-paw",
+        "color": "amber",
+        "desc": "טיפוס רגלי קצר של כ-20 דקות במעלה ההר מביא אתכם לפסגה פתוחה שבה עשרות קופי מקוק יפניים משוטטים בחופשיות מוחלטת לצד תצפית פנורמית על קיוטו.",
+        "tip": "ניתן להיכנס לצריף מוגן ולהאכיל את הקופים בתפוחי עץ ובוטנים מבעד לרשת.",
+        "img": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d4_3",
+        "name": "Kyoto Railway Museum",
+        "nameHe": "מוזיאון הרכבות של קיוטו",
+        "lat": 34.9875,
+        "lng": 135.7428,
+        "category": "מוזיאון וטכנולוגיה",
+        "icon": "fa-train",
+        "color": "blue",
+        "desc": "אחד ממוזיאוני הרכבות הגדולים ביפן. עשרות קטרי קיטור היסטוריים, רכבות שינקנסן מהדור הראשון ועד החדשות ביותר, סימולטורי נהיגה ובית סובב רכבות פעיל.",
+        "tip": "חוויה מרתקת לכל גיל להכיר את פלאי ההנדסה היפנית.",
+        "img": "https://images.unsplash.com/photo-1532105956626-9569c03602f6?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_kyoto",
+    "links": [
+      [
+        "לוח מוזיאון הרכבות",
+        "https://www.kyotorailwaymuseum.jp/en/assets/pdf/yearly-calendar.pdf"
+      ]
+    ]
+  },
+  {
+    "day": 3,
+    "date": "2026-12-29",
+    "label": "29.12",
+    "part": "אוסאקה",
+    "partId": "osaka",
+    "title": "קיוטו בבוקר, אוסאקה בערב",
+    "hotel": "לינה באוסאקה",
+    "transit": "רכבת מקומית מקיוטו לאוסאקה. לפושימי השתמשו ב-JR Nara או Keihan לפי נקודת היציאה.",
+    "summary": "בחרו בין נישיקי ומוזיאון הסמוראים לבין פושימי אינארי ורובע הסאקה. לא חייבים את שניהם ביום מעבר.",
+    "spots": [
+      {
+        "id": "d5_1",
+        "name": "Nishiki Market",
+        "nameHe": "שוק נישיקי ('המטבח של קיוטו')",
+        "lat": 35.005,
+        "lng": 135.7649,
+        "category": "אוכל רחוב ושווקים",
+        "icon": "fa-fish",
+        "color": "rose",
+        "desc": "סמטה מקורה באורך 400 מטר עם למעלה מ-100 דוכנים המוכרים דגים טריים, חמוצים יפניים מסורתיים, שיפודי וואגיו, טמאגויאקי (חביתה יפנית) ודגי תמנון ממולאים.",
+        "tip": "מומלץ להגיע רעבים סביב השעה 11:30 לצהריים של טעימות קטנות.",
+        "img": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d5_2",
+        "name": "Samurai & Ninja Museum Kyoto",
+        "nameHe": "מוזיאון הסמוראים והנינג'ה",
+        "lat": 35.0062,
+        "lng": 135.7681,
+        "category": "תרבות והיסטוריה",
+        "icon": "fa-shield-halved",
+        "color": "red",
+        "desc": "חוויה אינטראקטיבית שבה תלמדו על ההיסטוריה והפילוסופיה של הסמוראים, תוכלו ללבוש שריון סמוראי אמיתי, להתאמן בזריקת כוכבי נינג'ה (שוראיקן) ולצפות בהדגמת קרב חרבות קטאנה.",
+        "tip": "הסיור כולל הדרכה באנגלית ומפגש אישי ומהנה במיוחד.",
+        "img": "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "ky_fushimi",
+        "name": "Fushimi Inari Taisha",
+        "nameHe": "מקדש פושימי אינארי",
+        "lat": 34.9676945,
+        "lng": 135.7791876,
+        "desc": "שערי טוריי אדומים לאורך צלע ההר.",
+        "tip": "אפשר ללכת קטע קצר ולחזור.",
+        "category": "תחנה",
+        "icon": "fa-torii-gate",
+        "color": "sky",
+        "illustration": true,
+        "links": []
+      },
+      {
+        "id": "d5_3",
+        "name": "Fushimi Sake District & Gekkeikan Okura Sake Museum",
+        "nameHe": "יקבי הסאקה של פושימי ומוזיאון גקייקאן אוקורה",
+        "lat": 34.9304,
+        "lng": 135.7602,
+        "category": "סדנאות וטעימות",
+        "icon": "fa-wine-glass",
+        "color": "amber",
+        "desc": "אזור היסטורי של מבני עץ שחורים לאורך תעלות מים. יקב Gekkeikan הפועל משנת 1637 מדגים את תהליך תסיסת האורז ומציע טעימות מגוונות של סאקה איכותי.",
+        "tip": "מוזיאון Gekkeikan סגור 28.12–4.1. זהו רעיון לשיטוט ברובע, לא כניסה למוזיאון.",
+        "img": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&auto=format&fit=crop&q=80",
+        "links": [
+          [
+            "סגירות Gekkeikan",
+            "https://www.gekkeikan.co.jp/enjoy/museum/access/"
+          ]
+        ]
+      },
+      {
+        "id": "d5_4",
+        "name": "MEGA Don Quijote Yamashina",
+        "nameHe": "מגה דון קיחוטה יאמשינה (Kyoto)",
+        "lat": 34.9710827,
+        "lng": 135.813651,
+        "category": "שופינג ומזכרות",
+        "icon": "fa-cart-shopping",
+        "color": "yellow",
+        "desc": "סניף ענק של רשת דון קיחוטה ממפת הנקודות שלכם — גן עדן לשופינג של חטיפים יפניים, קיט-קט בטעמים נדירים, קוסמטיקה, גאדג'טים ומזכרות במחירים פטורי מס (Tax Free).",
+        "tip": "עצירת קניות רחוקה יותר, רק אם נשאר זמן לפני המעבר לאוסאקה.",
+        "img": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_osaka",
+    "links": [
+      [
+        "פתיחות בחגי סוף השנה",
+        "https://www.japan-guide.com/e/e2276.html"
+      ]
+    ]
+  },
+  {
+    "day": 4,
+    "date": "2026-12-30",
+    "label": "30.12",
+    "part": "אוסאקה",
+    "partId": "osaka",
+    "title": "לב אוסאקה: דוטונבורי, שינסאיבאשי ומקדש האריה",
+    "hotel": "לינה באוסאקה",
+    "transit": "מטרו Midosuji לתחנת Namba / Shinsaibashi",
+    "summary": "המרכז הפועם והתוסס של עיר האוכל של יפן: שלטי ניאון מפורסמים, שייט תעלות, קניות ללא הפסקה ומקדש נמבה יאסאקה המסתורי. זה גם היום שאפשר להחליף בטיול לטקאיאמה. אם נוסעים, אפשר לשמור את דוטונבורי לערב אחר.",
+    "spots": [
+      {
+        "id": "d8_1",
+        "name": "Dotonbori & Glico Running Man",
+        "nameHe": "דוטונבורי ושלט איש הגליקו",
+        "lat": 34.6687,
+        "lng": 135.5013,
+        "category": "אייקון ואוכל רחוב",
+        "icon": "fa-bullseye",
+        "color": "amber",
+        "desc": "טיילת הנהר המפורסמת ביותר ביפן. שלט הניאון של הרץ של גליקו, שלט הסרטן המכני הענק Kani Doraku, ושפע בלתי נדלה של דוכני טאקויאקי (כדורי תמנון פריכים) ואוקונומיאקי.",
+        "tip": "עשו את תנועת הריצה המפורסמת של הגליקו מול השלט לתמונה חובה!",
+        "img": "",
+        "imgKey": "banner_osaka"
+      },
+      {
+        "id": "d8_2",
+        "name": "Shinsaibashi-suji Shopping Street",
+        "nameHe": "מדרחוב הקניות שינסאיבאשי-סוג'י",
+        "lat": 34.673,
+        "lng": 135.5008,
+        "category": "שופינג ואופנה",
+        "icon": "fa-bag-shopping",
+        "color": "pink",
+        "desc": "מדרחוב מקורה באורך 600 מטר המלא במאות חנויות מותגים, בוטיקים מקומיים, רשתות קוסמטיקה ובתי קפה מעוצבים.",
+        "tip": "מקום מושלם לקניות מוגנות מגשם או חום.",
+        "img": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d8_3",
+        "name": "Namba Yasaka Shrine",
+        "nameHe": "מקדש נמבה יאסאקה (ראש האריה הענק)",
+        "lat": 34.6617,
+        "lng": 135.4965,
+        "category": "מקדש צילום מיוחד",
+        "icon": "fa-dragon",
+        "color": "emerald",
+        "desc": "מקדש ייחודי ויוצא דופן שבו הבמה המרכזית מעוצבת כראש אריה ענק בגובה 12 מטר עם פה פעור. לפי האמונה, הפה הפעור בולע רוחות רעות ומביא מזל והצלחה בעסקים.",
+        "tip": "נקודת צילום מרהיבה ולא עמוסה במיוחד בלב נמבה.",
+        "img": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d8_4",
+        "name": "Hozenji Yokocho",
+        "nameHe": "סמטת הוזנג'י יוקוצ'ו ומקדש פודו-מיו",
+        "lat": 34.6681,
+        "lng": 135.5022,
+        "category": "סמטאות עתיקות ואיזקאיה",
+        "icon": "fa-lantern",
+        "color": "orange",
+        "desc": "סמטת אבן ציורית ושקטה הנמצאת צעדים ספורים מהמולת דוטונבורי. במרכזה פסל בודהה המכוסה כולו בטחב ירוק בגלל מים שהמבקרים יוצקים עליו לברכה.",
+        "tip": "מקום מעולה לארוחת קושייקאצו (שיפודים מטוגנים פריכים) באיזקאיה מקומית.",
+        "img": "https://images.unsplash.com/photo-1542051841857-5f90071e7989?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_osaka",
+    "links": [
+      [
+        "פתיחות בחגי סוף השנה",
+        "https://www.japan-guide.com/e/e2276.html"
+      ]
+    ],
+    "swap": 23
+  },
+  {
+    "day": 5,
+    "date": "2026-12-31",
+    "label": "31.12",
+    "part": "אוסאקה",
+    "partId": "osaka",
+    "title": "אוסאקה: יום שלם ב-Universal Studios Japan (USJ)",
+    "hotel": "לינה באוסאקה",
+    "transit": "קו JR Yumesaki לתחנת Universal City",
+    "summary": "יום מלא בריגושים ופנטזיה בפארק השעשועים המוביל ביפן, גולת הכותרת: מתחם Super Nintendo World ומתקן מריו קארט מה-CSV שלכם! יום מוצע. אם יש כרטיס לתאריך אחר, החליפו עם יום עיר. בדקו שעות חג, זמינות וכניסה מתוזמנת.",
+    "spots": [
+      {
+        "id": "d7_1",
+        "name": "Super Nintendo World - Mario Kart: Koopa's Challenge",
+        "nameHe": "סופר נינטנדו וורלד - מריו קארט קופה צ'אלנג'",
+        "lat": 34.6680507,
+        "lng": 135.4299256,
+        "category": "אקשן וגיימינג",
+        "icon": "fa-gamepad",
+        "color": "red",
+        "desc": "נקודת הציון המדויקת מהקובץ שלכם! רכבת הרים אינטראקטיבית עם קסדת מציאות רבודה (AR) שבה אתם משתתפים במירוץ מריו קארט אמיתי בטירת באוזר, זורקים שריונות צבים ואוספים מטבעות.",
+        "tip": "רכשו כרטיס Express Pass או הגיעו מוקדם כדי להבטיח כניסה (Timed Entry) למתחם נינטנדו.",
+        "img": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d7_2",
+        "name": "The Wizarding World of Harry Potter",
+        "nameHe": "עולם הקוסמים של הארי פוטר (Hogwarts)",
+        "lat": 34.6667,
+        "lng": 135.4312,
+        "category": "פנטזיה וקולנוע",
+        "icon": "fa-wand-magic-sparkles",
+        "color": "purple",
+        "desc": "טירת הוגוורטס המרשימה, כפר הוגסמיד הציורי, מתקן הרכבת האסורה (Harry Potter and the Forbidden Journey) וטעימת בירצפת (Butterbeer) מקורית.",
+        "tip": "קנו שרביט אינטראקטיבי כדי להטיל כשפים אמיתיים ברחבי החלונות בכפר.",
+        "img": "https://images.unsplash.com/photo-1547756536-cde3673fa2e0?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d7_3",
+        "name": "Universal Studios Japan Thrill Rides",
+        "nameHe": "רכבות ההרים והמופעים ב-USJ",
+        "lat": 34.6654,
+        "lng": 135.4323,
+        "category": "אקשן ורכבות הרים",
+        "icon": "fa-rocket",
+        "color": "blue",
+        "desc": "רכבת ההרים ההפוכה 'הדינוזאור המעופף' (The Flying Dinosaur), פארק היורה, מיניונים, הוליווד דרים ועוד שפע אטרקציות מסמרות שיער.",
+        "tip": "הורידו את אפליקציית USJ לנייד לזמני המתנה בזמן אמת.",
+        "img": "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_osaka",
+    "links": [
+      [
+        "USJ • האתר הרשמי",
+        "https://www.usj.co.jp/web/en/us"
+      ]
+    ]
+  },
+  {
+    "day": 6,
+    "date": "2027-01-01",
+    "label": "1.1",
+    "part": "אוסאקה",
+    "partId": "osaka",
+    "title": "טיול יום לנארה (Nara) וערב נוסטלגי בשינסקאי",
+    "hotel": "לינה באוסאקה",
+    "transit": "רכבת Kintetsu-Nara (כ-35 דקות מאוסאקה נמבה לנארה)",
+    "summary": "האכלת איילים שמשתחווים בנימוס בפארק נארה, ביקור בפסל הבודהה הענק במקדש טודאי-ג'י, וחזרה לאוסאקה לערב באזור שינסקאי הנוסטלגי ומגדל צוטנקאקו. ראש השנה: צפו לעומס במקדשים ובדקו פתיחה של מסעדות וחנויות קטנות.",
+    "spots": [
+      {
+        "id": "d10_1",
+        "name": "Nara Park & Sika Deer",
+        "nameHe": "פארק נארה ואיילי הסיקה החופשיים",
+        "lat": 34.6851,
+        "lng": 135.843,
+        "category": "טבע וחיות",
+        "icon": "fa-paw",
+        "color": "emerald",
+        "desc": "יותר מ-1,000 איילים קדושים משוטטים בחופשיות ברחבי הפארק. ניתן לקנות קרקרים מיוחדים (שִיקָה-סמביי) — האיילים למדו להשתחוות בנימוס יפני לפני שהם מקבלים את החטיף!",
+        "tip": "החזיקו את הקרקר מעל הראש והשתחוו קלות כדי לראות את האייל משתחווה בחזרה.",
+        "img": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d10_2",
+        "name": "Todai-ji Temple (Daibutsu Giant Buddha)",
+        "nameHe": "מקדש טודאי-ג'י והבודהה הענק",
+        "lat": 34.689,
+        "lng": 135.8398,
+        "category": "פלא עולמי ומקדשים",
+        "icon": "fa-monument",
+        "color": "amber",
+        "desc": "אחד ממבני העץ הגדולים ביותר בעולם. בתוך האולם המרכזי שוכן פסל ברונזה מונומנטלי של הבודהה (דאיבוטסו) בגובה של כ-15 מטר.",
+        "tip": "חפשו את עמוד העץ עם החור בבסיסו — האגדה אומרת שמי שמצליח לזחול דרכו יזכה להארה.",
+        "img": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d10_3",
+        "name": "Shinsekai & Tsutenkaku Tower",
+        "nameHe": "רובע שינסקאי ומגדל צוטנקאקו (אוסאקה)",
+        "lat": 34.6525,
+        "lng": 135.5063,
+        "category": "נוסטלגיה ואוכל רחוב",
+        "icon": "fa-tower-broadcast",
+        "color": "rose",
+        "desc": "רובע שנבנה בתחילת המאה ה-20 בהשראת פריז וניו יורק של פעם. כיום הוא מלא באורות רטרו, שלטי ענק של דג הפוגו, ומסעדות קושייקאצו מקוריות של אוסאקה.",
+        "tip": "שפשפו את כפות רגליו של פסל ביליקן (Billiken) למזל טוב.",
+        "img": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_osaka",
+    "links": [
+      [
+        "פתיחות בחגי סוף השנה",
+        "https://www.japan-guide.com/e/e2276.html"
+      ]
+    ]
+  },
+  {
+    "day": 7,
+    "date": "2027-01-02",
+    "label": "2.1",
+    "part": "טוקיו • חלק ראשון",
+    "partId": "tokyo1",
+    "title": "אוסאקה בבוקר, רכבת ערב לטוקיו",
+    "hotel": "לינה בטוקיו",
+    "transit": "מטרו באוסאקה, ואז Tokaido Shinkansen משין-אוסאקה לטוקיו בערב.",
+    "summary": "הוד והדר בטירת אוסאקה וגניה, סיור ברובע הגיימינג והאנימה Den Den Town של אוסאקה, ותצפית שקיעה פתוחה מפסגת Umeda Sky Building. בחרו שני מקומות ואספו מזוודות לפני הרכבת. בדקו שעות חג בחנויות.",
+    "spots": [
+      {
+        "id": "d9_1",
+        "name": "Osaka Castle & Nishinomaru Garden",
+        "nameHe": "טירת אוסאקה וגני נישינומארו",
+        "lat": 34.6873,
+        "lng": 135.5262,
+        "category": "טירות והיסטוריה",
+        "icon": "fa-chess-rook",
+        "color": "emerald",
+        "desc": "אחד מסמליה המפוארים של יפן. הטירה הוקמה במאה ה-16 על ידי המצביא טויוטומי הידיושי, מוקפת בחומות אבן ענקיות, חפיר מים רחב וגנים ירוקים מרהיבים.",
+        "tip": "עלו לראש מגדל הטירה לתצפית מרשימה על העיר והפארק המקיף.",
+        "img": "https://images.unsplash.com/photo-1590559899731-a382839e5549?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d9_2",
+        "name": "Den Den Town (Nipponbashi)",
+        "nameHe": "דן דן טאון (רובע האנימה והאלקטרוניקה של אוסאקה)",
+        "lat": 34.6601,
+        "lng": 135.5065,
+        "category": "גיימינג ואנימה",
+        "icon": "fa-robot",
+        "color": "indigo",
+        "desc": "התשובה של אוסאקה לאקיהברה בטוקיו. שדרת חנויות ענק של פיגורינות, קלפי איסוף (Pokemon/One Piece), קונסולות רטרו, משחקי וידאו, מאנגה וגאדג'טים.",
+        "tip": "המחירים כאן לחלק מפריטי האספנים לעיתים זולים יותר מאשר בטוקיו!",
+        "img": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d9_3",
+        "name": "Umeda Sky Building Floating Garden",
+        "nameHe": "מצפה גורד השחקים אומדה סקיי (Umeda Sky Building)",
+        "lat": 34.7053,
+        "lng": 135.4897,
+        "category": "תצפית וארכיטקטורה",
+        "icon": "fa-building",
+        "color": "sky",
+        "desc": "פלא אדריכלי של שני מגדלים המחוברים בראשם בגובה 173 מטר. העלייה נעשית בדרגנועים שקופים התלויים באוויר, והמצפה בראשו פתוח לחלוטין תחת כיפת השמיים.",
+        "tip": "תצפית מומלצת במיוחד בשעת שקיעה לקראת הדלקת אורות העיר.",
+        "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "tr_shinosaka",
+        "name": "Shin-Osaka Station",
+        "nameHe": "תחנת שין-אוסאקה",
+        "lat": 34.7334658,
+        "lng": 135.5002547,
+        "desc": "נקודת היציאה לשינקנסן לטוקיו בסוף היום.",
+        "tip": "תנו מרווח לאיסוף מזוודות והגעה לתחנה.",
+        "category": "תחנה",
+        "icon": "fa-train-subway",
+        "color": "sky",
+        "illustration": true,
+        "links": []
+      }
+    ],
+    "bannerKey": "banner_tokyo",
+    "links": [
+      [
+        "שעות טירת אוסאקה",
+        "https://www.osakacastle.net/guide/?lang=en"
+      ],
+      [
+        "פתיחות בחגי סוף השנה",
+        "https://www.japan-guide.com/e/e2276.html"
+      ]
+    ],
+    "regionAlias": "osaka"
+  },
+  {
+    "day": 8,
+    "date": "2027-01-03",
+    "label": "3.1",
+    "part": "טוקיו • חלק ראשון",
+    "partId": "tokyo1",
+    "title": "אסאקוסה, אואנו ושייט בנהר סומידה",
+    "hotel": "לינה בטוקיו",
+    "transit": "מטרו טוקיו (קווים Ginza ו-Asakusa), כרטיס Suica / Pasmo",
+    "summary": "התחלה מסורתית ומרתקת של המסע: מקדשים עתיקים, שוק שוקק חיים, תצפית חינמית, שייט רגוע וטבע עירוני באואנו. סוף חופשת השנה החדשה עשוי להיות עמוס בסנסו-ג׳י. אם התור ארוך, התחילו באואנו; בדקו שהמוזיאון והשייט פועלים.",
+    "spots": [
+      {
+        "id": "d1_1",
+        "name": "Senso-ji & Kaminarimon",
+        "nameHe": "מקדש סנסו-ג'י ושער קמינרימון",
+        "lat": 35.714765,
+        "lng": 139.796655,
+        "category": "היסטוריה ומקדשים",
+        "icon": "fa-torii-gate",
+        "color": "rose",
+        "desc": "המקדש הבודהיסטי העתיק והחשוב ביותר בטוקיו. בכניסה עומד שער הרעם (Kaminarimon) המפורסם עם פנס הענק האדום המסורתי.",
+        "tip": "מומלץ להגיע מוקדם בבוקר כדי להימנע מהעומס ולהצטלם ליד הפנס.",
+        "img": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d1_2",
+        "name": "Nakamise-dori",
+        "nameHe": "רחוב הקניות נקמיסה",
+        "lat": 35.7126,
+        "lng": 139.7963,
+        "category": "אוכל רחוב ושופינג",
+        "icon": "fa-utensils",
+        "color": "amber",
+        "desc": "מדרחוב הדוכנים המסורתי המוביל למקדש. שפע של מאכלי רחוב יפניים אותנטיים: מנג'ו מאודה, בטטה בטמפורה, דנגו וגלידות תה ירוק/שומשום שחור.",
+        "tip": "שימו לב: ביפן לא נהוג לאכול תוך כדי הליכה — עימדו בצד הדוכן לסיום המאכל.",
+        "img": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d1_3",
+        "name": "Asakusa Culture Tourist Information Center",
+        "nameHe": "מרכז המידע והתצפית של אסאקוסה",
+        "lat": 35.711,
+        "lng": 139.7964,
+        "category": "תצפית וארכיטקטורה",
+        "icon": "fa-binoculars",
+        "color": "sky",
+        "desc": "בניין אדריכלי מרהיב בעיצוב קנגו קומה. בקומה ה-8 יש מרפסת תצפית חינמית ופנורמית על מקדש סנסו-ג'י, נהר סומידה ומגדל Tokyo Skytree.",
+        "tip": "קחו קפה בבית הקפה שבקומה ה-8 מול הנוף הפתוח.",
+        "img": "https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d1_4",
+        "name": "Sumida River Cruise (Tokyo Cruise Asakusa Pier)",
+        "nameHe": "שייט בנהר סומידה",
+        "lat": 35.7115,
+        "lng": 139.7984,
+        "category": "שייט וחוויה",
+        "icon": "fa-ship",
+        "color": "indigo",
+        "desc": "שייט נעים ומרגיע על גבי הנהר בספינות עתידניות בעיצובו של אמן המאנגה לייג'י מצומוטו (כמו ספינת Himiko או Hotaluna).",
+        "tip": "דרך נהדרת לראות את הגשרים ההיסטוריים של טוקיו מזווית המים.",
+        "img": "https://images.unsplash.com/photo-1578637387939-43c525550085?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d1_5",
+        "name": "Ameyoko Shopping Street (Ameya-Yokocho)",
+        "nameHe": "שוק אמיוקו (אואנו)",
+        "lat": 35.71,
+        "lng": 139.7744,
+        "category": "שווקים ואוכל רחוב",
+        "icon": "fa-store",
+        "color": "orange",
+        "desc": "שוק רחוב תוסס וצבעוני מתחת למסילות הרכבת. עשרות דוכני יאקיטורי, קערות סשימי ודונבורי טרי, ממתקים, מזכרות וביגוד מוזל.",
+        "tip": "מקום מושלם לנשנוש צהריים או ערב מוקדם באווירה עממית יפנית.",
+        "img": "https://images.unsplash.com/photo-1583083527882-4bee9aba2eea?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d1_6",
+        "name": "National Museum of Nature and Science & Ueno Park",
+        "nameHe": "פארק אואנו ומוזיאון הטבע והמדע",
+        "lat": 35.7164273,
+        "lng": 139.7763336,
+        "category": "מוזיאון וטבע",
+        "icon": "fa-tree",
+        "color": "emerald",
+        "desc": "אחד הפארקים הגדולים בעיר, כולל אגם שינובאזו הציורי. מוזיאון הטבע והמדע מציע תצוגות דינוזאורים ענקיות, טכנולוגיה יפנית וקולנוע 360 מעלות ייחודי.",
+        "tip": "שימו לב: מוזיאונים סגורים לרוב בימי שני.",
+        "img": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_tokyo",
+    "links": [
+      [
+        "פתיחות בחגי סוף השנה",
+        "https://www.japan-guide.com/e/e2276.html"
+      ]
+    ]
+  },
+  {
+    "day": 9,
+    "date": "2027-01-04",
+    "label": "4.1",
+    "part": "טוקיו • חלק ראשון",
+    "partId": "tokyo1",
+    "title": "הרג׳וקו ושיבויה: אופנה, קרפים ומעבר החצייה",
+    "hotel": "לינה בטוקיו",
+    "transit": "קו Yamanote לתחנות Harajuku ו-Shibuya",
+    "summary": "הליכה ביער השלו של מקדש מייג'י, טירוף הצבעים של רחוב טקשיטה, בוטיקים לאורך קאט סטריט, וחציית מעבר החצייה המפורסם בעולם בשיבויה.",
+    "spots": [
+      {
+        "id": "d13_1",
+        "name": "Meiji Jingu Shrine",
+        "nameHe": "מקדש מייג'י ג'ינגו",
+        "lat": 35.6764,
+        "lng": 139.6993,
+        "category": "מקדשים ושקט",
+        "icon": "fa-torii-gate",
+        "color": "emerald",
+        "desc": "מקדש השינטו המפורסם של טוקיו השוכן בלב יער עצום של 170 דונם. שער עץ ענק וקיר חביות סאקה מרשים מעטרים את השביל המוביל למקדש.",
+        "tip": "בסופי שבוע ניתן לחזות לעיתים בתהלוכות חתונה שינטואיסטיות מסורתיות.",
+        "img": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d13_2",
+        "name": "Takeshita Street & Harajuku Crepes",
+        "nameHe": "רחוב טקשיטה והקרפים המפורסמים",
+        "lat": 35.6710335,
+        "lng": 139.7051821,
+        "category": "אופנה ומתוקים",
+        "icon": "fa-ice-cream",
+        "color": "pink",
+        "desc": "מרכז תרבות ה-Kawaii (חמידות) של יפן. חנויות אופנה אקסצנטריות, פפיונים, צמר גפן מתוק ענק, ודוכני קרפים מיתולוגיים (35.6699682, 139.709008) עמוסים בתותים, קצפת ועוגות גבינה.",
+        "tip": "נקודה קלאסית מה-CSV שלכם לחוויה מתוקה וצבעונית.",
+        "img": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d13_3",
+        "name": "Cat Street & Omotesando",
+        "nameHe": "קאט סטריט ואומוטסנדו",
+        "lat": 35.6671358,
+        "lng": 139.7064336,
+        "category": "בוטיקים וסטייל",
+        "icon": "fa-gem",
+        "color": "indigo",
+        "desc": "סמטה אופנתית המחברת בין הרג'וקו לשיבויה, שבה חנויות מעצבים, סניקרס נדירות ובתי קפה היפסטריים, המתחברת לשדרת השאנז אליזה של טוקיו (אומוטסנדו).",
+        "tip": "הליכה רגלית נעימה ורגועה בין שני המוקדים.",
+        "img": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d13_4",
+        "name": "Shibuya Crossing & Hachiko",
+        "nameHe": "מעבר החצייה של שיבויה ופסל האצ'יקו",
+        "lat": 35.6595,
+        "lng": 139.7005,
+        "category": "אייקון עולמי",
+        "icon": "fa-users",
+        "color": "rose",
+        "desc": "מעבר החצייה העמוס ביותר בתבל — אלפי אנשים חוצים בו-זמנית מכל הכיוונים בכל החלפת רמזור. בכניסה עומד פסל הכלב הנאמן האצ'יקו.",
+        "tip": "תצפית מעולה על המעבר מהקומה השנייה של סניף סטארבקס או מ-Shibuya Sky.",
+        "img": "https://images.unsplash.com/photo-1542051841857-5f90071e7989?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d13_5",
+        "name": "Shibuya 109",
+        "nameHe": "קניון שיבויה 109",
+        "lat": 35.6595771,
+        "lng": 139.698728,
+        "category": "קניות ואופנת נערות",
+        "icon": "fa-bag-shopping",
+        "color": "purple",
+        "desc": "מגדל הקניות המפורסם במרכז שיבויה שהכתיב את טרנדי האופנה של הנוער היפני במשך עשורים. עשרות קומות של בגדים, אביזרים וסגנון רחוב עדכני.",
+        "tip": "נמצא ממש בפינת מעבר החצייה מה-CSV שלכם.",
+        "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_tokyo",
+    "links": []
+  },
+  {
+    "day": 10,
+    "date": "2027-01-05",
+    "label": "5.1",
+    "part": "טוקיו • חלק ראשון",
+    "partId": "tokyo1",
+    "title": "אקיהברה (Akihabara): בירת הגיימינג, האנימה והגאדג'טים",
+    "hotel": "לינה בטוקיו",
+    "transit": "קו JR Chuo-Sobu משינג'וקו לאקיהברה (נסיעה ישירה של כ-15 דקות)",
+    "summary": "הצד האולטימטיבי של תרבות האוטאקו היפנית: שדרת חנויות הדגל של אקיהברה מנקודות ה-CSV שלכם, בתי קפה מיוחדים ואוכל נהדר. סדנת הגיימבוי היא אופציה אם משיגים סלוט, לא תחנת חובה.",
+    "spots": [
+      {
+        "id": "d11_1",
+        "name": "Akihabara Radio Kaikan",
+        "nameHe": "רדיו קאיקאן (Radio Kaikan)",
+        "lat": 35.6979149,
+        "lng": 139.7719571,
+        "category": "גיימינג ואנימה",
+        "icon": "fa-building",
+        "color": "yellow",
+        "desc": "הבניין המפורסם ביציאה מתחנת אקיהברה (10 קומות!). חנויות ענק של פיגורינות, דגמי פלסטיק (Gunpla), מזכרות אנימה, קלפי אספנות ומזכרות.",
+        "tip": "קלאסיקה של אקיהברה עוד משנות ה-50.",
+        "img": "",
+        "imgKey": "banner_tokyo"
+      },
+      {
+        "id": "d11_2",
+        "name": "Mandarake Complex",
+        "nameHe": "מנדראקה קומפלקס (Mandarake)",
+        "lat": 35.7003733,
+        "lng": 139.7705031,
+        "category": "רטרו ואספנות",
+        "icon": "fa-box-archive",
+        "color": "slate",
+        "desc": "בניין שחור בן 8 קומות הנחשב למכה של אספני הרטרו: צעצועים וינטג' משנות ה-70 וה-80, חוברות מאנגה נדירות, משחקי וידאו נוסטלגיים וכרזות נדירות.",
+        "tip": "חוויה מרתקת גם למי שרק רוצה להביט במוצגים הנדירים.",
+        "img": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d11_3",
+        "name": "Animate & Kotobukiya Akihabara",
+        "nameHe": "אנימייט וקוטובוקיה (Kotobukiya)",
+        "lat": 35.7004944,
+        "lng": 139.7717427,
+        "category": "אנימה ומרצ'נדייז",
+        "icon": "fa-shirt",
+        "color": "blue",
+        "desc": "חנויות דגל ענקיות למוצרי אנימה, מנגה, ביגוד ממותג ופסלים ברמת גימור מדהימה (Kotobukiya ידועה במוצרי Star Wars, Marvel ומשחקי מחשב).",
+        "tip": "קוטובוקיה נמצאת ב-35.6992291, 139.7704606 — צעדים ספורים משם.",
+        "img": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d11_4",
+        "name": "Janpara Akihabara 5",
+        "nameHe": "ג'נפארה אקיהברה 5 (אלקטרוניקה וגאדג'טים)",
+        "lat": 35.7019895,
+        "lng": 139.7714174,
+        "category": "גאדג'טים ואלקטרוניקה",
+        "icon": "fa-laptop",
+        "color": "emerald",
+        "desc": "חנות מובילה לאלקטרוניקה מיד ראשונה ושנייה, רכיבי מחשב, טלפונים, מצלמות וגאדג'טים נדירים במחירים מעולים.",
+        "tip": "בדיקת איכות קפדנית על כל מוצר יפני משומש.",
+        "img": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d11_5",
+        "name": "Yodobashi Akiba & The French Toast Factory",
+        "nameHe": "יודובאשי אקיבה ופרנץ' טוסט פקטורי",
+        "lat": 35.698917,
+        "lng": 139.774798,
+        "category": "קניון ענק ומסעדה",
+        "icon": "fa-bread-slice",
+        "color": "amber",
+        "desc": "אחד מכלבויי האלקטרוניקה הגדולים בעולם (9 קומות של טכנולוגיה, גיימינג ושעונים). בקומה 8 נמצאת מסעדת The French Toast Factory עם פרנץ' טוסט אוורירי ומושחת.",
+        "tip": "מומלץ בחום לעצירת מתוק ואנרגיה באמצע היום.",
+        "img": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d11_6",
+        "name": "Maid Cafe MAID MADE / Bunny Cafe Moff Rell",
+        "nameHe": "מייד קפה MAID MADE או קפה ארנבים Moff Rell",
+        "lat": 35.6977107,
+        "lng": 139.7722915,
+        "category": "בתי קפה קונספט",
+        "icon": "fa-heart",
+        "color": "pink",
+        "desc": "חוויה יפנית ייחודית במינה: בית קפה עם מלצריות בתלבושות משרתות עתידניות שמקשטות קינוחים ושרות כישופי מתיקות, או ליטוף ארנבים מתוקים בקפה Moff Rell (35.7042085, 139.7721033).",
+        "tip": "זכרו: אין לצלם את המלצריות ללא תשלום על תמונה רשמית.",
+        "img": "",
+        "imgKey": "banner_tokyo"
+      },
+      {
+        "id": "d11_7",
+        "name": "Kizuna Sushi & SANDO LAB",
+        "nameHe": "סושי קיזונה וסנדוויצ'י SANDO LAB",
+        "lat": 35.6977251,
+        "lng": 139.7716177,
+        "category": "קולינריה",
+        "icon": "fa-utensils",
+        "color": "rose",
+        "desc": "קיזונה סושי מציע סושי טרי ואיכותי כולל אפשרות לאכול כפי יכולתך, לצד SANDO LAB המציע סנדוויצ'י פירות ובשר בסגנון יפני מוקפד.",
+        "tip": "הזמינו טונה וסלמון טריים ישירות מהטאבלט בשולחן.",
+        "img": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d18_2",
+        "name": "Gameboy Mod Workshop at Akihabara",
+        "nameHe": "סדנת קסטומיזציה לגיימבוי באקיהברה",
+        "lat": 35.6988792,
+        "lng": 139.7801514,
+        "category": "סדנאות רטרו וגיימינג",
+        "icon": "fa-gamepad",
+        "color": "indigo",
+        "desc": "נקודה מיוחדת ומקורית מקובץ ה-CSV שלכם! סדנה ייעודית שבה משדרגים ומתאימים מכשירי Game Boy קלאסיים (התקנת מסכי IPS מוארים חדישים, כפתורים מעוצבים ומארזים צבעוניים שקופים).",
+        "tip": "מזכרת בלתי נשכחת לכל החיים מחופשת הגיימינג ביפן.",
+        "img": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d18_3",
+        "name": "Little Japan (Asakusabashi)",
+        "nameHe": "ליטל ג'פאן (Little Japan)",
+        "lat": 35.7013972,
+        "lng": 139.7844736,
+        "category": "קהילה ותרבות",
+        "icon": "fa-house",
+        "color": "teal",
+        "desc": "נקודה מקובץ ה-CSV: חלל קהילתי, בית קפה ואירוח המפגיש מטיילים ומקומיים באווירה חמימה ואישית.",
+        "tip": "מקום נהדר לקפה רגוע ולשיחה עם מקומיים.",
+        "img": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_tokyo",
+    "links": []
+  },
+  {
+    "day": 11,
+    "date": "2027-01-06",
+    "label": "6.1",
+    "part": "טוקיו • חלק ראשון",
+    "partId": "tokyo1",
+    "title": "יום פארק שעשועים: Tokyo Disneyland או DisneySea",
+    "hotel": "לינה בטוקיו",
+    "transit": "קו JR Keiyo לתחנת Maihama (כ-45 דקות משינג'וקו)",
+    "summary": "יום שלם המוקדש לקסם של דיסני בטוקיו. ניתן לבחור בין דיסנילנד הקלאסי לבין דיסני-סי (DisneySea) הייחודי לטוקיו הנחשב לפארק היפה ביותר בעולם. יום מוצע, לא כרטיס מוזמן. אם יש כרטיס לתאריך אחר, החליפו עם יום עיר.",
+    "spots": [
+      {
+        "id": "d17_1",
+        "name": "Tokyo Disneyland & DisneySea",
+        "nameHe": "טוקיו דיסנילנד וטוקיו דיסני-סי",
+        "lat": 35.6328964,
+        "lng": 139.8803943,
+        "category": "פארק שעשועים ואגדות",
+        "icon": "fa-wand-magic-sparkles",
+        "color": "sky",
+        "desc": "נקודה רשמית מה-CSV שלכם! בדיסנילנד תמצאו את טירת היפהפייה הנרדמת ומתקן היפה והחיה החדיש; בדיסני-סי תמצאו עולמות של הר געש מתפרץ, הרפתקאות אינדיאנה ג'ונס, מתחם Fantasy Springs החדש ושייט בגונדולות ונציאניות.",
+        "tip": "הורידו את אפליקציית Tokyo Disney Resort לרכישת Premier Access לתורים מקוצרים.",
+        "img": "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_tokyo",
+    "links": [
+      [
+        "דיסני • לוח פארקים",
+        "https://www.tokyodisneyresort.jp/en/tdr/calendar.html"
+      ]
+    ]
+  },
+  {
+    "day": 12,
+    "date": "2027-01-07",
+    "label": "7.1",
+    "part": "טוקיו • חלק ראשון",
+    "partId": "tokyo1",
+    "title": "נאקנו (Nakano) והמוזיאון האדריכלי הפתוח",
+    "hotel": "לינה בטוקיו",
+    "transit": "קו JR Chuo משינג'וקו לתחנות Musashi-Koganei ו-Nakano",
+    "summary": "סיור במוזיאון הפתוח אדו-טוקיו שנראה כמו תפאורה מסרט של סטודיו ג'יבלי, שופינג אספנים בנאקנו ברודוויי, וארוחת ערב בלתי נשכחת ב-Maguro Mart. אפשר להחליף את המוזיאון בסיבוב וינטג׳ בקואנג׳י לפני נאקנו.",
+    "spots": [
+      {
+        "id": "d15_1",
+        "name": "Edo-Tokyo Open Air Architectural Museum",
+        "nameHe": "המוזיאון האדריכלי הפתוח אדו-טוקיו",
+        "lat": 35.7155722,
+        "lng": 139.5125434,
+        "category": "מוזיאון וקולנוע",
+        "icon": "fa-landmark",
+        "color": "emerald",
+        "desc": "פארק ירוק רחב ידיים שאליו הועתקו ושוחזרו עשרות מבנים היסטוריים אותנטיים: בתי מרחץ יפניים עתיקים, חנויות כלי כתיבה, בתי עץ וקרונות חשמלית. המקום שימש השראה להייאו מיאזאקי ביצירת הסרט 'המסע המופלא'.",
+        "tip": "אפשר להיכנס פנימה לתוך הבתים (יש לחלוץ נעליים בכניסה).",
+        "img": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d15_2",
+        "name": "Nakano Broadway",
+        "nameHe": "נאקנו ברודוויי (Nakano Broadway)",
+        "lat": 35.7092475,
+        "lng": 139.6656524,
+        "category": "אספנות ושופינג רטרו",
+        "icon": "fa-store",
+        "color": "indigo",
+        "desc": "קניון 4 קומות מפורסם שהפך למרכז אספנות רטרו מהחשובים ביפן. סניפים מרובים של Mandarake, שעוני יוקרה וינטג', קלפי פוקימון נדירים, צעצועים ישנים ופוסטרים מקוריים.",
+        "tip": "בקומת המרתף יש גלידה ענקית מפורסמת של 8 קומות וטעמים (Daily Chico).",
+        "img": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d15_3",
+        "name": "Maguro Mart",
+        "nameHe": "מסעדת מגורו מארט (Maguro Mart)",
+        "lat": 35.7095541,
+        "lng": 139.6665044,
+        "category": "קולינריה וסושי מיוחד",
+        "icon": "fa-fish",
+        "color": "rose",
+        "desc": "נקודה בולטת מה-CSV שלכם! מסעדת קונספט פופולרית ביותר המתמחה כולה בבשר טונה כחולת-סנפיר. מגישים נתחים נדירים, צלעות טונה הנצלות על השולחן וסשימי מובחר.",
+        "tip": "חובה להזמין מקום מראש מספר שבועות לפני הנסיעה.",
+        "img": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_tokyo",
+    "links": [
+      [
+        "המוזיאון הפתוח • שעות",
+        "https://www.tatemonoen.jp/english/raien/holiday.php"
+      ]
+    ]
+  },
+  {
+    "day": 13,
+    "date": "2027-01-08",
+    "label": "8.1",
+    "part": "טוקיו • חלק ראשון",
+    "partId": "tokyo1",
+    "title": "שינג'וקו (Shinjuku): גנים שלווים, תצפיות וחיי לילה",
+    "hotel": "לינה בטוקיו",
+    "transit": "JR ומטרו לפי נקודת הלינה; רוב התחנות ברובע שינג׳וקו במרחק הליכה זו מזו.",
+    "summary": "הניגוד המופלא של טוקיו: בוקר בגנים הלאומיים שינג'וקו גיואן, תצפית חינם מגורד השחקים העירוני, ראמן ברווז משובח, וחיי לילה ברובע קאבוקיצ'ו וגולדן גאי.",
+    "spots": [
+      {
+        "id": "d12_1",
+        "name": "Shinjuku Gyoen National Garden",
+        "nameHe": "הגנים הלאומיים שינג'וקו גיואן",
+        "lat": 35.6852,
+        "lng": 139.7101,
+        "category": "טבע ופארקים",
+        "icon": "fa-tree",
+        "color": "emerald",
+        "desc": "פארק רחב ידיים עם גן יפני מסורתי הכולל בתי תה מעץ, גן צרפתי וגן אנגלי. מקום מפלט פסטורלי ומושלם בלב העיר השוקקת.",
+        "tip": "הפארק סגור בימי שני (למעט בעונת פריחת הדובדבן).",
+        "img": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d12_2",
+        "name": "Tokyo Metropolitan Government Building",
+        "nameHe": "בניין ממשלת טוקיו (תצפית חינמית)",
+        "lat": 35.6892401,
+        "lng": 139.6916408,
+        "category": "תצפית וארכיטקטורה",
+        "icon": "fa-binoculars",
+        "color": "sky",
+        "desc": "גורד שחקים אייקוני בעיצוב קנזו טנגה. קומה 45 מציעה מרפסת תצפית חינמית לחלוטין בגובה 202 מטר עם נוף מדהים לכל טוקיו ואף להר פוג'י ביום בהיר.",
+        "tip": "כולל גם את מרכז המידע התיירותי הרשמי של טוקיו עם המון מפות וחוברות.",
+        "img": "https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d12_3",
+        "name": "Ramen Kamo to Negi - Shinjuku West Exit",
+        "nameHe": "ראמן קאמו טו נגי (ברווז ובצל ירוק)",
+        "lat": 35.6951163,
+        "lng": 139.6983965,
+        "category": "קולינריה ברמה גבוהה",
+        "icon": "fa-bowl-rice",
+        "color": "amber",
+        "desc": "נקודה מדויקת מה-CSV! מוסד ראמן מפורסם שמבשל ציר עשיר משלושה מרכיבים בלבד: ברווז, בצל ירוק מובחר ומים. טעם נקי, עמוק וממכר.",
+        "tip": "ניתן לבחור את סוג הבצל הירוק היפני מלוח המוצג בכניסה.",
+        "img": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d12_4",
+        "name": "Omoide Yokocho & Kabukicho Godzilla",
+        "nameHe": "סמטת הזיכרונות אומואידה יוקוצ'ו וגודזילה",
+        "lat": 35.6953,
+        "lng": 139.7022,
+        "category": "חיי לילה ואייקון",
+        "icon": "fa-dragon",
+        "color": "red",
+        "desc": "סמטאות צרות ומעושנות של שיפודי יאקיטורי מימי פוסט-מלחמת העולם השנייה, ומעבר לרובע קאבוקיצ'ו עם ראש הגודזילה הענק המציץ מראש מלון Gracery.",
+        "tip": "גודזילה שואג ופולט עשן פעם בשעה עגולה!",
+        "img": "https://images.unsplash.com/photo-1542051841857-5f90071e7989?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d12_5",
+        "name": "Shinjuku Golden-Gai",
+        "nameHe": "שינג'וקו גולדן-גאי (Golden Gai)",
+        "lat": 35.6941118,
+        "lng": 139.7047611,
+        "category": "ברים וחיי לילה",
+        "icon": "fa-martini-glass",
+        "color": "purple",
+        "desc": "מבוך של 6 סמטאות זעירות עם למעלה מ-200 ברים קטנטנים (שבכל אחד מקום ל-5-6 אנשים בלבד). אווירה אינטימית וקסומה שקפאה בזמן.",
+        "tip": "חפשו ברים עם שילוט 'Welcome' באנגלית ללא דמי כניסה גבוהים.",
+        "img": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_tokyo",
+    "links": []
+  },
+  {
+    "day": 14,
+    "date": "2027-01-09",
+    "label": "9.1",
+    "part": "טוקיו • חלק ראשון",
+    "partId": "tokyo1",
+    "title": "אודאיבה, מגדל טוקיו ומתחמי אקשן מקורים",
+    "hotel": "לינה בטוקיו",
+    "transit": "רכבת Yurikamome ללא נהג לאודאיבה, קו Oedo למגדל טוקיו",
+    "summary": "יום מלהיב המשלב את האי המלאכותי העתידני אודאיבה עם פארקי משחקים מקורים, סימולטורים, מגדל טוקיו האייקוני ונופי המפרץ. להעדפה של שופינג ואוכל על מתחמי אקשן, גינזה וצוקיג׳י מופיעים בחלופות.",
+    "spots": [
+      {
+        "id": "d2_1",
+        "name": "Tokyo Joypolis",
+        "nameHe": "טוקיו ג'ויפוליס (Joypolis)",
+        "lat": 35.62866,
+        "lng": 139.775364,
+        "category": "אקשן ופארקים",
+        "icon": "fa-gamepad",
+        "color": "purple",
+        "desc": "פארק שעשועים מקורה ענק של חברת SEGA בקניון Decks Tokyo Beach. מתקני רכבת הרים מקורים, סימולטורי מציאות מדומה (VR), אטרקציות אינטראקטיביות ומשחקי ארקייד.",
+        "tip": "מומלץ לרכוש כרטיס יומי בלתי מוגבל מראש כדי ליהנות מכל המתקנים בלי הגבלה.",
+        "img": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d2_2",
+        "name": "Odaiba Seaside Park & Rainbow Bridge",
+        "nameHe": "טיילת אודאיבה, פסל החירות וגשר הקשת",
+        "lat": 35.6295,
+        "lng": 139.771,
+        "category": "נוף וטיילת",
+        "icon": "fa-camera",
+        "color": "teal",
+        "desc": "טיילת חוף יפהפייה ממנה נשקף גשר הקשת בענן (Rainbow Bridge) וקו הרקיע של טוקיו, לצד העתק מדויק של פסל החירות הצרפתי.",
+        "tip": "שעת השקיעה כאן עוצרת נשימה כשהגשר נדלק באורות צבעוניים.",
+        "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d2_3",
+        "name": "RED° TOKYO TOWER",
+        "nameHe": "מתחם המשחקים RED° TOKYO TOWER",
+        "lat": 35.6585805,
+        "lng": 139.7454329,
+        "category": "גיימינג ואי-ספורט",
+        "icon": "fa-vr-cardboard",
+        "color": "red",
+        "desc": "פארק ה-eSports והגיימינג הגדול ביפן הממוקם בבסיס מגדל טוקיו. מגוון פעילויות פיזיות ודיגיטליות, סימולטורי מירוץ מקצועיים, משחקי לחימה ו-VR.",
+        "tip": "מתאים לחובבי גיימינג ואתגרים ספורטיביים אינטראקטיביים.",
+        "img": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d2_4",
+        "name": "Tokyo Tower Observatory",
+        "nameHe": "מצפה מגדל טוקיו",
+        "lat": 35.6585805,
+        "lng": 139.7454329,
+        "category": "תצפית ואייקון",
+        "icon": "fa-monument",
+        "color": "rose",
+        "desc": "המגדל האייקוני הכתום-לבן של טוקיו (333 מטר). מרפסות התצפית מספקות פנורמה של 360 מעלות על כל גוש דן של טוקיו, ובלילה המגדל מואר בצורה רומנטית.",
+        "tip": "נסו לעמוד על חלונות הזכוכית השקופים ברצפה (Lookdown Windows).",
+        "img": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_tokyo",
+    "links": [],
+    "swap": 25
+  },
+  {
+    "day": 15,
+    "date": "2027-01-10",
+    "label": "10.1",
+    "part": "טוקיו • חלק ראשון",
+    "partId": "tokyo1",
+    "title": "שיבויה: נינטנדו, פוקימון ופארק הגג",
+    "hotel": "לינה בטוקיו",
+    "transit": "הליכה בשיבויה ורכבת תחתית Ginza / Chiyoda לקפה הארי פוטר",
+    "summary": "הצד המודרני והתרבותי של שיבויה: קניון PARCO עם חנויות נינטנדו ופוקימון, פארק מיאשיטה על הגג, קפה הארי פוטר ובר הלילה RED BAR. קפה הארי פוטר נמצא באקאסאקה, לא בשיבויה; לכו רק עם חלון הזמנה מתאים.",
+    "spots": [
+      {
+        "id": "d14_1",
+        "name": "Shibuya PARCO (Nintendo Tokyo & Pokemon Center)",
+        "nameHe": "שיבויה פארקו (Nintendo Tokyo & Pokemon Center)",
+        "lat": 35.6620484,
+        "lng": 139.6987767,
+        "category": "גיימינג ותרבות פופ",
+        "icon": "fa-gamepad",
+        "color": "red",
+        "desc": "הקניון החדשני ביותר בשיבויה. קומה 6 מוקדשת כולה לגיימינג: חנות הדגל הרשמית הראשונה של נינטנדו ביפן, מרכז פוקימון עם מיוטו ענק במכל נוזלים, חנויות קאפקום וג'אמפ שופ.",
+        "tip": "כולל גם את תיאטרון PARCO מה-CSV שלכם וטרסת גג חינמית יפהפייה.",
+        "img": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d14_2",
+        "name": "MEGA Don Quijote Shibuya",
+        "nameHe": "מגה דון קיחוטה שיבויה",
+        "lat": 35.6601,
+        "lng": 139.6978,
+        "category": "שופינג ומזכרות",
+        "icon": "fa-cart-shopping",
+        "color": "yellow",
+        "desc": "סניף ענק בן 7 קומות הפתוח 24/7. כל מה שניתן לדמיין: ממתקים, קוסמטיקה, גאדג'טים, מזכרות ומוצרים יפניים ייחודיים.",
+        "tip": "קניות פטורות ממס (Tax Free) בקומות העליונות.",
+        "img": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d14_3",
+        "name": "Miyashita Park",
+        "nameHe": "מיאשיטה פארק (Miyashita Park)",
+        "lat": 35.661791,
+        "lng": 139.7018507,
+        "category": "פארק על גג ובילוי",
+        "icon": "fa-couch",
+        "color": "emerald",
+        "desc": "מתחם מהפכני שנפתח לאחרונה: קניון מודרני שעל הגג שלו נבנה פארק ירוק פתוח עם מדשאות, סקייטפארק, מגרש כדורעף חופים ומתחמי ישיבה נעימים.",
+        "tip": "בקומת הקרקע יש מתחם אוכל רחוב נוסטלגי בשם Shibuya Yokocho.",
+        "img": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d14_4",
+        "name": "Harry Potter Cafe (Akasaka)",
+        "nameHe": "בית הקפה הרשמי של הארי פוטר",
+        "lat": 35.673078,
+        "lng": 139.7362765,
+        "category": "קפה קונספט ופנטזיה",
+        "icon": "fa-hat-wizard",
+        "color": "amber",
+        "desc": "נקודה מדויקת מה-CSV! בית קפה קונספט יוקרתי המעוצב כולו בהשראת 4 הבתים של הוגוורטס. מנות מעוצבות כמו עוגת מכתב הקבלה להוגוורטס, משקאות שיקויים מעשנים וקינוחי קסמים.",
+        "tip": "חובה להזמין מקום מראש דרך האתר הרשמי.",
+        "img": "https://images.unsplash.com/photo-1547756536-cde3673fa2e0?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d14_5",
+        "name": "RED BAR (Shibuya)",
+        "nameHe": "רד בר (RED BAR)",
+        "lat": 35.6586566,
+        "lng": 139.7091845,
+        "category": "חיי לילה ומוזיקה",
+        "icon": "fa-wine-bottle",
+        "color": "rose",
+        "desc": "בר קונספט אינטימי ומסתורי המואר כולו באורות אדומים ניאוניים, עם מוזיקה נהדרת, קוקטיילים ואווירה שיקית.",
+        "tip": "נקודת סיום מושלמת ללילה בשיבויה מה-CSV שלכם.",
+        "img": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "banner_tokyo",
+    "links": []
+  },
+  {
+    "day": 16,
+    "date": "2027-01-11",
+    "label": "11.1",
+    "part": "קארואיזאווה",
+    "partId": "karuizawa",
+    "title": "הגעה, רכב ולולאה סביב אגם קומובה",
+    "hotel": "לינה בקארואיזאווה",
+    "transit": "Hokuriku Shinkansen מטוקיו לקארואיזאווה, ואז רכב שכור. אל תצאו לנהיגה עם צמיגי קיץ.",
+    "summary": "התחילו בהליכה קצרה ובית קפה, בלי כביש הררי ביום ההגעה. אם חשוך או יש קרח, בחרו באאוטלט ליד התחנה.",
+    "spots": [
+      {
+        "id": "tr_kstation",
+        "name": "Karuizawa Station",
+        "nameHe": "תחנת קארואיזאווה",
+        "lat": 36.3426254,
+        "lng": 138.6353268,
+        "desc": "מגיעים ברכבת מטוקיו ואוספים רכב לפי כתובת הסניף.",
+        "tip": "בדקו צמיגי חורף studless על כל ארבעת הגלגלים, האם צריך שרשראות, ושעות החזרה. בזמן הגבלת שרשראות צמיגי חורף לבדם אינם מספיקים. בדקו מול הספק אם נדרש רישיון נהיגה בינלאומי לפי אמנת 1949, והביאו את הרישיון המקורי.",
+        "category": "תחנה",
+        "icon": "fa-car",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "Hokuriku Shinkansen • JR East",
+            "https://timetables.jreast.co.jp/en/timetable/list0518.html"
+          ],
+          [
+            "נהיגת חורף • NEXCO",
+            "https://www.c-nexco.co.jp/en/special/snow/"
+          ]
+        ]
+      },
+      {
+        "id": "k_kumoba",
+        "name": "Kumoba-ike Pond",
+        "nameHe": "אגם קומובה, הליכת חימום",
+        "lat": 36.3522946,
+        "lng": 138.6269908,
+        "desc": "לולאה קלה של כקילומטר לפי AllTrails. הליכת צילום קצרה ליד העיירה, לא יעד לנעלי שלג.",
+        "tip": "רק באור יום. הישארו על השביל ולא על האגם, והסתובבו אם המשטח חלק. הגיעו ברגל מהעיירה או השתמשו בחניון מוסדר.",
+        "category": "תחנה",
+        "icon": "fa-person-hiking",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "AllTrails • Kumoba-ike Pond",
+            "https://www.alltrails.com/trail/japan/nagano/kumoba-ike-pond"
+          ],
+          [
+            "חניה בעיירה • אתר העירייה",
+            "https://www.town.karuizawa.lg.jp/site/kanko/15907.html"
+          ]
+        ]
+      },
+      {
+        "id": "k_outlet",
+        "name": "Karuizawa Prince Shopping Plaza",
+        "nameHe": "אאוטלט פרינס ליד התחנה",
+        "lat": 36.341035,
+        "lng": 138.6330575,
+        "desc": "קניות וארוחה ליד הרכבת, אם מגיעים מאוחר או לא רוצים לנהוג בקרח. שעות המרכז ב-11–15.1: 10:00–19:00.",
+        "tip": "חלק מהמעברים פתוחים לשמיים. בדקו שעות של החנות הספציפית.",
+        "category": "תחנה",
+        "icon": "fa-bag-shopping",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "לוח ינואר 2027 • Prince",
+            "https://www.karuizawa-psp.jp/time/index/202701"
+          ]
+        ]
+      }
+    ],
+    "bannerKey": "winter",
+    "links": [
+      [
+        "Hokuriku Shinkansen • JR East",
+        "https://timetables.jreast.co.jp/en/timetable/list0518.html"
+      ],
+      [
+        "חניה בעיירה • אתר העירייה",
+        "https://www.town.karuizawa.lg.jp/site/kanko/15907.html"
+      ],
+      [
+        "נהיגת חורף • NEXCO",
+        "https://www.c-nexco.co.jp/en/special/snow/"
+      ],
+      [
+        "אזהרות מזג אוויר • JMA",
+        "https://www.data.jma.go.jp/nagano/"
+      ]
+    ]
+  },
+  {
+    "day": 17,
+    "date": "2027-01-12",
+    "label": "12.1",
+    "part": "קארואיזאווה",
+    "partId": "karuizawa",
+    "title": "נעלי שלג עם מדריך למרגלות אסאמה",
+    "hotel": "לינה בקארואיזאווה",
+    "transit": "נקודת המפגש נקבעת עם המדריך לפי שלג, כ-30–60 דקות בנסיעה מהתחנה לפי המפעיל. סעו רק באור יום ועל כביש פתוח; בקשו הסעה אם הדרך לא מרגישה בטוחה.",
+    "summary": "בחירה ראשונה לחורף ראשון: מסלול פרטי שטוח יחסית של 3–4 שעות, מותאם לשלג, בלי טיפוס לפסגה. Karuizawa Travel מפרסם 15,000 ין לאדם ל-2–3 משתתפים, או 10,500 ין ל-4–7, כולל מדריך, נעלי שלג, מקלות וביטוח. אשרו שפה, זמינות, מחיר ותנאי ביטול. אפשר להחליף ימים עם 13–14.1 לפי התנאים.",
+    "spots": [],
+    "bannerKey": "winter",
+    "links": [
+      [
+        "סיור פרטי • Karuizawa Travel",
+        "https://www.karuizawa-travel.com/en/karuizawa-snowshoe"
+      ],
+      [
+        "עוד סיורים • Asama Field Network",
+        "https://asamafield.com/snowshoetours"
+      ],
+      [
+        "אזהרות מזג אוויר • JMA",
+        "https://www.data.jma.go.jp/nagano/"
+      ],
+      [
+        "אזהרות אסאמה • JMA",
+        "https://www.data.jma.go.jp/vois/data/report/activity_info/306.html"
+      ],
+      [
+        "מצב פתיחת Snow Park",
+        "https://karuizawa-snowpark.com/"
+      ]
+    ],
+    "center": [
+      36.396,
+      138.593
+    ],
+    "note": "קחו נעליים אטומות למים, שכבות, כפפות, פנס ומפה אופליין. נעלי שלג מיועדות לשלג רך, לא לקרח חשוף. שאלו את המדריך על אחיזה מתאימה. לא יוצאים לפסגה עצמאית ולא עוקפים סגירה. חלופה זולה יותר: סיור היער של Asama Field Network (6,000 ין + 2,000 ין לציוד). אתר Snow Park דיווח שפתיחת העונה נדחתה מחוסר שלג; אשרו עם המפעיל שהסיור מתקיים ומאיפה יוצאים."
+  },
+  {
+    "day": 18,
+    "date": "2027-01-13",
+    "label": "13.1",
+    "part": "קארואיזאווה",
+    "partId": "karuizawa",
+    "title": "יער הציפורים והושינו: הליכה, קפה ואונסן",
+    "hotel": "לינה בקארואיזאווה",
+    "transit": "חניוני Hoshino. ל-Picchio ולהחלקה חפשו P1 במפה הרשמית. יש גם אוטובוס מהתחנה.",
+    "summary": "בחרו פעילות עיקרית: הליכה אם השביל מתאים, סיור Picchio מודרך, או החלקה על הקרח. אחר כך קפה, סובה או אונסן.",
+    "spots": [
+      {
+        "id": "k_birds",
+        "name": "Wild Bird Sanctuary • Picchio",
+        "nameHe": "יער הציפורים, לולאה או מדריך",
+        "lat": 36.363598,
+        "lng": 138.5915034,
+        "desc": "AllTrails: לולאה בינונית, 3.7 ק״מ, עלייה 103 מ׳, 1–1.5 שעות בתנאים רגילים. בחורף שאלו ב-Picchio מה פתוח; אפשר ללכת קטע קצר ולחזור.",
+        "tip": "אם יש קרח, שלג טרי בעייתי, ראות רעה או סגירה, דלגו על העצמאי. תחליף: סיור חורף מודרך של כ-2 ק״מ, 10:00–12:00, מ-2,500 ין למבוגר לפי תאריך; אשרו מקום ושפה.",
+        "category": "תחנה",
+        "icon": "fa-person-hiking",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "AllTrails • Forest Loop",
+            "https://www.alltrails.com/en-gb/trail/japan/nagano/karuizawa-national-bird-wild-sanctuary-forest-loop"
+          ],
+          [
+            "Picchio • סיור חורף 2026–27",
+            "https://picchio.co.jp/tour/nw-winter"
+          ],
+          [
+            "חניה וגישה להושינו",
+            "https://www.hoshino-area.jp/en/access/"
+          ]
+        ]
+      },
+      {
+        "id": "d3_1",
+        "name": "Kera-Ike Skate Rink (Hoshino Area)",
+        "nameHe": "זירת ההחלקה על הקרח קרא-איקה",
+        "lat": 36.3635275,
+        "lng": 138.5914785,
+        "category": "טבע וספורט חורף",
+        "icon": "fa-snowflake",
+        "color": "cyan",
+        "desc": "החלקה בין עצי היער. אפשר לבחור בה במקום ההליכה.",
+        "tip": "ל-13.1 המחיר המוצג הוא 1,900 ין למבוגר. כפפות חובה. הקרח הטבעי תלוי במזג האוויר. חניון P1, כחמש דקות הליכה.",
+        "img": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?w=600&auto=format&fit=crop&q=80",
+        "links": [
+          [
+            "Kera-Ike • שעות ומצב הקרח",
+            "https://www.hoshino-area.jp/kera-ike-icerink/"
+          ],
+          [
+            "חניה וגישה להושינו",
+            "https://www.hoshino-area.jp/en/access/"
+          ]
+        ],
+        "illustration": true
+      },
+      {
+        "id": "d3_2",
+        "name": "Harunire Terrace",
+        "nameHe": "הרונירה טראס: קפה, סובה וחנויות",
+        "lat": 36.3593351,
+        "lng": 138.5902665,
+        "category": "בתי קפה וטבע",
+        "icon": "fa-mug-hot",
+        "color": "amber",
+        "desc": "בסגנון המקומות ששמרתם בטיקטוק: מאפייה ב-Sawamura, סובה ב-Kawakami-an, קפה ב-Maruyama וחנויות עיצוב מקומי.",
+        "tip": "המאפייה והקפה מפרסמים פתיחה ב-08:00 בינואר. שעות משתנות מחנות לחנות. השתמשו בחניוני Hoshino.",
+        "img": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&auto=format&fit=crop&q=80",
+        "links": [
+          [
+            "שעות המסעדות והחנויות",
+            "https://www.hoshino-area.jp/en/business-hours/"
+          ],
+          [
+            "חניה וגישה להושינו",
+            "https://www.hoshino-area.jp/en/access/"
+          ]
+        ],
+        "illustration": true
+      },
+      {
+        "id": "k_bath",
+        "name": "Hoshino Onsen Tombo-no-yu",
+        "nameHe": "אונסן טומבו-נו-יו",
+        "lat": 36.3628512,
+        "lng": 138.589123,
+        "desc": "אמבט חם אחרי ההליכה או ההחלקה, באותו אזור.",
+        "tip": "10:00–22:00, כניסה אחרונה 21:15. התעריף הרשמי ביפנית לינואר אחרי החג: 1,350 ין למבוגר. בדקו מדיניות לקעקועים.",
+        "category": "תחנה",
+        "icon": "fa-hot-tub-person",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "Tombo-no-yu • שעות ומדיניות",
+            "https://www.hoshino-area.jp/tombo-no-yu/"
+          ]
+        ]
+      }
+    ],
+    "bannerKey": "winter",
+    "links": [
+      [
+        "חניה וגישה להושינו",
+        "https://www.hoshino-area.jp/en/access/"
+      ],
+      [
+        "שעות המסעדות והחנויות",
+        "https://www.hoshino-area.jp/en/business-hours/"
+      ]
+    ],
+    "note": "בדקו מצב שבילים ב-Picchio לפני היציאה, הורידו מפה מראש והשאירו זמן לחזור באור. דירוג AllTrails אינו בדיקת תנאי חורף."
+  },
+  {
+    "day": 19,
+    "date": "2027-01-14",
+    "label": "14.1",
+    "part": "קארואיזאווה",
+    "partId": "karuizawa",
+    "title": "שיראיטו והעיירה הישנה, או יום גיבוי",
+    "hotel": "לינה בקארואיזאווה",
+    "transit": "רכב ביום בלבד. בדקו מצב כביש האגרה בבוקר. אל תסתמכו על זמן נסיעה רגיל בכביש קפוא.",
+    "summary": "אם הכביש והשביל פתוחים: מפלים בבוקר, ואז העיירה הישנה. אם קפוא, הישארו בעיירה או חזרו לסדנת טבעת בהושינו. אפשר להחליף עם יום נעלי השלג.",
+    "spots": [
+      {
+        "id": "k_falls",
+        "name": "Shiraito Falls",
+        "nameHe": "מפלי שיראיטו: הליכה קצרה",
+        "lat": 36.410314,
+        "lng": 138.5926257,
+        "desc": "כ-200 מטר הליכה מהחניה. עצירת צילום קצרה, בלי מסלול המפלים הארוך.",
+        "tip": "כניסה וחניה חינם; כביש Shiraito Highland Way עולה 500 ין לרכב רגיל. בדקו אם הכביש פתוח והסתובבו אם השביל קפוא.",
+        "category": "תחנה",
+        "icon": "fa-water",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "כביש אגרה • תעריף",
+            "https://karuizawa-shw.com/en/"
+          ],
+          [
+            "מצב הכביש",
+            "https://karuizawa-shw.com/condition/"
+          ],
+          [
+            "חניה",
+            "https://karuizawa-shw.com/contact/"
+          ]
+        ]
+      },
+      {
+        "id": "k_oldtown",
+        "name": "Kyu-Karuizawa Ginza",
+        "nameHe": "גינזה הישנה: מאפיות, חנויות וצילום",
+        "lat": 36.3574618,
+        "lng": 138.63435,
+        "desc": "שיטוט בין מאפיות וחנויות מקומיות, כמו ימי השכונות ששמרתם בטיקטוק.",
+        "tip": "שעות חורף משתנות לפי חנות. חנו בחניון מוסדר והמשיכו ברגל.",
+        "category": "תחנה",
+        "icon": "fa-mug-hot",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "מסלול • לשכת התיירות",
+            "https://karuizawa-kankokyokai.jp/en/course/69611/"
+          ],
+          [
+            "חניה בעיירה • אתר העירייה",
+            "https://www.town.karuizawa.lg.jp/site/kanko/15907.html"
+          ]
+        ]
+      },
+      {
+        "id": "k_rings",
+        "name": "CRAFY / glänta",
+        "nameHe": "סדנת הכנת טבעת",
+        "lat": 36.3593351,
+        "lng": 138.5902665,
+        "desc": "חלופה יצירתית כמו הסדנאות ששמרתם בטיקטוק, וגיבוי אם הכביש למפלים נסגר.",
+        "tip": "הטרסה מפרסמת 10:00–17:00 בימי חול בינואר. בדקו מחיר, שפה וסלוט.",
+        "category": "תחנה",
+        "icon": "fa-ring",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "שעות המסעדות והחנויות",
+            "https://www.hoshino-area.jp/en/business-hours/"
+          ]
+        ]
+      }
+    ],
+    "bannerKey": "winter",
+    "links": [
+      [
+        "נהיגת חורף • NEXCO",
+        "https://www.c-nexco.co.jp/en/special/snow/"
+      ],
+      [
+        "חניה בעיירה • אתר העירייה",
+        "https://www.town.karuizawa.lg.jp/site/kanko/15907.html"
+      ],
+      [
+        "אזהרות מזג אוויר • JMA",
+        "https://www.data.jma.go.jp/nagano/"
+      ]
+    ]
+  },
+  {
+    "day": 20,
+    "date": "2027-01-15",
+    "label": "15.1",
+    "part": "טוקיו • סוף הטיול",
+    "partId": "tokyo2",
+    "title": "חזרה לטוקיו, בלי לו״ז",
+    "hotel": "לינה בטוקיו",
+    "transit": "החזרה בסניף שקבעתם, ואז Hokuriku Shinkansen לטוקיו.",
+    "summary": "מחזירים את הרכב וחוזרים לטוקיו. יתר היום פתוח.",
+    "spots": [],
+    "bannerKey": "banner_tokyo",
+    "links": [
+      [
+        "Hokuriku Shinkansen • JR East",
+        "https://timetables.jreast.co.jp/en/timetable/list0518.html"
+      ]
+    ],
+    "center": [
+      35.68124,
+      139.7671
+    ]
+  },
+  {
+    "day": 21,
+    "date": "2027-01-16",
+    "label": "16.1",
+    "part": "טוקיו • סוף הטיול",
+    "partId": "tokyo2",
+    "title": "טוקיו, זורמים",
+    "hotel": "לינה בטוקיו",
+    "transit": "לפי מה שמתחשק באותו יום.",
+    "summary": "יום פתוח בכוונה. אין רשימת תחנות או מסלול.",
+    "spots": [],
+    "bannerKey": "banner_tokyo",
+    "links": [],
+    "center": [
+      35.68124,
+      139.7671
+    ]
+  },
+  {
+    "day": 22,
+    "date": "2027-01-17",
+    "label": "17.1",
+    "part": "טוקיו • סוף הטיול",
+    "partId": "tokyo2",
+    "title": "טוקיו, יום פתוח וטיסה מנריטה",
+    "hotel": "טיסת ערב • ללא לינה ביפן",
+    "transit": "Narita Express או רכבת מתאימה אחרת לפי מקום הלינה והטרמינל בכרטיס.",
+    "summary": "אין תחנות קבועות. רק להשאיר מרווח לאיסוף כבודה, רכבת לנריטה וצ׳ק-אין לטיסת הערב.",
+    "spots": [],
+    "bannerKey": "banner_tokyo",
+    "links": [
+      [
+        "Narita Express • JR East",
+        "https://www.jreast.co.jp/en/multi/nex/"
+      ]
+    ],
+    "center": [
+      35.68124,
+      139.7671
+    ]
+  },
+  {
+    "day": 23,
+    "date": null,
+    "label": "אופציונלי",
+    "part": "חלופות ורעיונות",
+    "partId": "options",
+    "title": "טקאיאמה מאוסאקה",
+    "hotel": "ללא שינוי בלינות",
+    "transit": "עדיף משין-אוסאקה לנאגויה בשינקנסן ואז Limited Express Hida, כ-3.5–4 שעות לכיוון. כוונו להגעה עד 11:15 לשוק. Hida 25 הישירה יוצאת מאוסאקה סביב 07:58 ומגיעה סביב 12:14, אחרי השוק. דוגמת חזרה: Hida סביב 16:33 לנאגויה ומשם שינקנסן. שעות לדוגמה, לא זמינות מאומתת ל-30.12.",
+    "summary": "חלופה אופציונלית ליום אוסאקה ב-30.12, בלי שינוי בלינות. קיוטו מעט קרובה יותר אבל יש בה רק יום מלא אחד. טוקיו רחוקה יותר, ומקארואיזאווה עדיף לא לנהוג בכבישים ההרריים בחורף. זה יום רכבות ארוך; לא לשלב את שיראקאווה-גו.",
+    "spots": [
+      {
+        "id": "t_station",
+        "name": "Takayama Station",
+        "nameHe": "תחנת טקאיאמה",
+        "lat": 36.1410762,
+        "lng": 137.2513645,
+        "desc": "תחנת הגעה ויציאה. מרכז העיר נגיש ברגל.",
+        "tip": "בדקו שתי אפשרויות חזרה מראש.",
+        "category": "תחנה",
+        "icon": "fa-train-subway",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "Hida • לוח רכבות",
+            "https://jr-group.jp/hida-timetable/"
+          ]
+        ]
+      },
+      {
+        "id": "t_market",
+        "name": "Miyagawa Morning Market",
+        "nameHe": "שוק הבוקר מיאגאווה",
+        "lat": 36.144704,
+        "lng": 137.2579466,
+        "desc": "דוכני אוכל מקומי ומזכרות לאורך הנהר. בחורף 08:00–12:00, חינם; במזג אוויר גרוע ייתכנו פחות דוכנים.",
+        "tip": "התחילו כאן אם מגיעים לפני הצהריים. הרכבת הישירה מגיעה אחרי סגירת השוק.",
+        "category": "תחנה",
+        "icon": "fa-basket-shopping",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "שעות • שוק מיאגאווה",
+            "https://www.asaichi.net/language/english"
+          ]
+        ]
+      },
+      {
+        "id": "t_sanmachi",
+        "name": "Sanmachi Suji",
+        "nameHe": "סאנמאצ׳י: העיר העתיקה, אוכל וסאקה",
+        "lat": 36.1413161,
+        "lng": 137.2596227,
+        "desc": "בתי סוחרים, חנויות קטנות ומבשלות סאקה. חפשו Hida beef, מיטראשי דנגו ובתי קפה.",
+        "tip": "שעות החג משתנות. גשר נקבאשי מתאים לעצירת צילום קצרה; ה-Jinya סגור 29.12–3.1.",
+        "category": "תחנה",
+        "icon": "fa-store",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "מפת הליכה • Hida Takayama",
+            "https://www.hida.jp/_res/projects/hida_jp/_page_/004/001/143/walking-map-en-2.pdf"
+          ],
+          [
+            "סגירת Jinya בחג",
+            "https://jinya.gifu.jp/en/guide/info/"
+          ]
+        ]
+      }
+    ],
+    "bannerKey": "winter",
+    "links": [
+      [
+        "Hida • לוח רכבות",
+        "https://jr-group.jp/hida-timetable/"
+      ],
+      [
+        "השוואת מסלולים",
+        "https://tabidachi.travel/routes/osaka-to-takayama"
+      ],
+      [
+        "פתיחות בחגי סוף השנה",
+        "https://www.japan-guide.com/e/e2276.html"
+      ]
+    ],
+    "note": "אם בוחרים לצאת, בדקו זמינות לשני הכיוונים. בדקו עדכוני JR ומזג אוויר לפני היציאה וקחו נעליים מתאימות לקרח. אם יש שיבושים או אזהרת שלג, הישארו באוסאקה.",
+    "returnDay": 4
+  },
+  {
+    "day": 24,
+    "date": null,
+    "label": "חלופה",
+    "part": "חלופות ורעיונות",
+    "partId": "options",
+    "title": "הירושימה ומיאג׳ימה • רעיון שמור",
+    "hotel": "ללא שינוי בלינות",
+    "transit": "Sanyo Shinkansen משין-אוסאקה להירושימה, ואז רכבת ומעבורת למיאג׳ימה.",
+    "summary": "נסיעת בוקר בשינקנסן מערבה: מעבורת לאי מיאג'ימה עם שער הטוריי הצף על המים והאיילים החופשיים, ביקור מרגש בפארק השלום בהירושימה וארוחת אוקונומיאקי מקומית. לא שובץ במסלול החדש. אם תבחרו להחליף יום באוסאקה, בדקו שעות סוף שנה ורכבות.",
+    "spots": [
+      {
+        "id": "d6_1",
+        "name": "Itsukushima Shrine & Floating Torii Gate (Miyajima)",
+        "nameHe": "מקדש איטסוקושימה ושער הטוריי הצף במיאג'ימה",
+        "lat": 34.2959,
+        "lng": 132.3197,
+        "category": "פלאי עולם ומקדשים",
+        "icon": "fa-water",
+        "color": "rose",
+        "desc": "אחד המראות המפורסמים ביותר ביפן: שער טוריי מונומנטלי שניצב בתוך מי הים. בזמן גאות הוא נראה כצף על המים, ובשפל ניתן ללכת ממש עד לבסיסו.",
+        "tip": "האי מלא באיילים חופשיים וידידותיים — שימו לב למפות ולכרטיסי הנייר בכיס!",
+        "img": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d6_2",
+        "name": "Hiroshima Peace Memorial Park & Atomic Bomb Dome",
+        "nameHe": "פארק הזיכרון לשלום וכיפת הפצצה בהירושימה",
+        "lat": 34.3955,
+        "lng": 132.4536,
+        "category": "היסטוריה ומורשת",
+        "icon": "fa-dove",
+        "color": "slate",
+        "desc": "אתר מורשת עולמי מרגש המוקדש לקידום שלום עולמי. כיפת הפצצה היא המבנה היחיד ששרד קרוב למוקד הפיצוץ והושאר בדיוק במצבו לזיכרון.",
+        "tip": "ביקור במוזיאון השלום הסמוך מעניק תובנה עמוקה על ההיסטוריה והתקווה.",
+        "img": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d6_3",
+        "name": "Okonomimura (Hiroshima Okonomiyaki)",
+        "nameHe": "כפר האוקונומיאקי (הירושימה)",
+        "lat": 34.3912,
+        "lng": 132.4632,
+        "category": "קולינריה מקומית",
+        "icon": "fa-fire-burner",
+        "color": "orange",
+        "desc": "בניין שלם המלא בעשרות דוכני אוקונומיאקי בסגנון הירושימה הייחודי (שכבות של כרוב, אטריות יאקיסובה, ביצה, בשר ורוטב מתקתק הנצלים על גריל טפאן מול העיניים).",
+        "tip": "אכלו עם המרית הקטנה (הרה) ישירות מהפלטה החמה.",
+        "img": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "winter",
+    "links": []
+  },
+  {
+    "day": 25,
+    "date": null,
+    "label": "חלופה",
+    "part": "חלופות ורעיונות",
+    "partId": "options",
+    "title": "גינזה, צוקיג׳י או מאצ׳ידה • חלופת טוקיו",
+    "hotel": "ללא שינוי בלינות",
+    "transit": "רכבת Odakyu Line למאצ'ידה ומטרו Ginza Line לגינזה",
+    "summary": "בוקר מקסים של האכלת סנאים חופשיים במאצ'ידה, חזרה למרכז טוקיו לקניות בשדרת גינזה, חנות Uniqlo הענקית בת 12 הקומות וקינוחי יוקרה. מאצ׳ידה מחוץ למרכז ואינה ליד גינזה. בחרו ביניהן במקום לדחוס את כל התחנות.",
+    "spots": [
+      {
+        "id": "d16_1",
+        "name": "Machida Squirrel Garden (Machida Risu-en)",
+        "nameHe": "גן הסנאים של מאצ'ידה",
+        "lat": 35.5780097,
+        "lng": 139.4496738,
+        "category": "טבע וחיות",
+        "icon": "fa-shield-cat",
+        "color": "amber",
+        "desc": "נקודה ייחודית מה-CSV שלכם! מתחם פתוח ומגודר שבו חיים כ-200 סנאים בחופשיות. בכניסה מקבלים כפפה מיוחדת וקונים שקית גרעינים — הסנאים עולים ישירות על היד לאכול.",
+        "tip": "הסנאים הכי רעבים ופעילים בשעות הבוקר.",
+        "img": "https://images.unsplash.com/photo-1507666405895-422eee7d517f?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d16_2",
+        "name": "Ginza Chuo-dori & Uniqlo Ginza (12 Floors)",
+        "nameHe": "שדרת גינזה וסניף יוניקלו העולמי (12 קומות)",
+        "lat": 35.6696,
+        "lng": 139.764,
+        "category": "שופינג ואופנה",
+        "icon": "fa-bag-shopping",
+        "color": "red",
+        "desc": "השדרה האלגנטית ביותר בטוקיו. סניף הדגל העולמי של Uniqlo מתפרש על פני 12 קומות מרהיבות כולל שירות הדפסת חולצות בהתאמה אישית וקפה יוניקלו בקומה העליונה.",
+        "tip": "בסופי שבוע השדרה נסגרת לתנועת כלי רכב והופכת למדרחוב ענק.",
+        "img": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d16_3",
+        "name": "Ginza Six Rooftop Garden & Gourmet",
+        "nameHe": "קניון גינזה סיקס (Ginza Six) וגינת הגג",
+        "lat": 35.6696,
+        "lng": 139.764,
+        "category": "ארכיטקטורה וקולינריה",
+        "icon": "fa-leaf",
+        "color": "emerald",
+        "desc": "קניון פאר עם אמנות מתחלפת במרכזו (כולל מיצבים של יאיוי קוסאמה בעבר). על הגג יש גינה פתוחה ושלווה, ובסביבתו מסעדות עטורות כוכבי מישלן כמו ראמן Ginza Kagari.",
+        "tip": "נסו את ראמן ציר העוף הלבן והקטיפתי של Ginza Kagari.",
+        "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d3_3",
+        "name": "Tokyo Station & Marunouchi",
+        "nameHe": "חזרה לטוקיו ומתחם תחנת טוקיו ההיסטורית",
+        "lat": 35.6812,
+        "lng": 139.7671,
+        "category": "אוכל וסיום יום",
+        "icon": "fa-train",
+        "color": "slate",
+        "desc": "חזרה בשינקנסן לתחנת טוקיו עם חזית הלבנים האדומות המשומרת. מתחת לתחנה נמצא 'רחוב הראמן' (Tokyo Ramen Street) ו'רחוב הדמויות' (Tokyo Character Street).",
+        "tip": "סיום מושלם ליום עם קערת ראמן מחממת מחברות הראמן הטובות ביפן.",
+        "img": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "winter",
+    "links": [
+      [
+        "פתיחות בחגי סוף השנה",
+        "https://www.japan-guide.com/e/e2276.html"
+      ]
+    ],
+    "returnDay": 14
+  },
+  {
+    "day": 26,
+    "date": null,
+    "label": "חלופה",
+    "part": "חלופות ורעיונות",
+    "partId": "options",
+    "title": "מוזיאון הרכבות בסאיטאמה • חלופת טוקיו",
+    "hotel": "ללא שינוי בלינות",
+    "transit": "קו Shonan-Shinjuku / Takasaki לתחנת Tetsudo-Hakubutsukan",
+    "summary": "חלופה ליום בעיר. סדנת הגיימבוי נמצאת ביום אקיהברה. המוזיאון לרוב סגור בימי שלישי.",
+    "spots": [
+      {
+        "id": "d18_1",
+        "name": "The Railway Museum (Saitama)",
+        "nameHe": "מוזיאון הרכבות של יפן (סאיטאמה)",
+        "lat": 35.9214247,
+        "lng": 139.6179197,
+        "category": "מוזיאון וטכנולוגיה",
+        "icon": "fa-train",
+        "color": "blue",
+        "desc": "נקודה מדויקת מה-CSV שלכם! מוזיאון הדגל הלאומי לרכבות של מזרח יפן. 36 רכבות אמיתיות המוצגות באולם ענק, סימולטור נהיגה בשינקנסן, דיורמת הרכבות הגדולה ביפן ורכבות מיניאטוריות שניתן לנהוג בהן בעצמכם.",
+        "tip": "נסיעה נוחה מאוד ברכבת ישירה משינג'וקו.",
+        "img": "https://images.unsplash.com/photo-1532105956626-9569c03602f6?w=600&auto=format&fit=crop&q=80"
+      }
+    ],
+    "bannerKey": "winter",
+    "links": [
+      [
+        "המוזיאון • שעות וסגירות",
+        "https://www.railway-museum.jp/information/"
+      ]
+    ]
+  },
+  {
+    "day": 27,
+    "date": null,
+    "label": "חלופה",
+    "part": "חלופות ורעיונות",
+    "partId": "options",
+    "title": "יויוגי, אוכל ומזכרות • רעיונות שמורים",
+    "hotel": "ללא שינוי בלינות",
+    "transit": "הליכה או תחבורה ציבורית, לפי השכונה.",
+    "summary": "רעיונות מהמסלול הקודם, לא תוכנית לסוף הטיול.",
+    "spots": [
+      {
+        "id": "d19_1",
+        "name": "Yoyogi Park (Chill Morning)",
+        "nameHe": "בוקר שליו בפארק יויוגי",
+        "lat": 35.6717,
+        "lng": 139.6949,
+        "category": "טבע ורוגע",
+        "icon": "fa-tree",
+        "color": "emerald",
+        "desc": "הפארק האהוב על תושבי טוקיו להליכות בוקר, פיקניקים ומנוחה. מקום אידיאלי להתרווח על הדשא, לנשום את האוויר הצח ולהיזכר בכל החוויות של הטיול.",
+        "tip": "קנו קפה ומאפה טרי מאחד מבתי הקפה הסמוכים ברחוב Tomigaya.",
+        "img": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d19_2",
+        "name": "Final Souvenir Shopping at Don Quijote Shinjuku",
+        "nameHe": "קניות אחרונות ומזכרות בדון קיחוטה שינג'וקו",
+        "lat": 35.6938,
+        "lng": 139.7003,
+        "category": "מזכרות ושופינג",
+        "icon": "fa-gift",
+        "color": "yellow",
+        "desc": "סיבוב אחרון לחטיפים ייחודיים (קיט-קט יפני, מאצ'ה, ממתקי אורז), גאדג'טים ומזכרות למשפחה ולחברים.",
+        "tip": "שמרו מקום במזוודה ואל תפתחו את השקיות הארוזות של הפטור ממס עד להגעה לנתב\"ג.",
+        "img": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "d19_3",
+        "name": "Izakaya / Ramen",
+        "nameHe": "איזקאיה או ראמן",
+        "lat": 35.6905,
+        "lng": 139.7001,
+        "category": "סיום המסע",
+        "icon": "fa-plane-departure",
+        "color": "rose",
+        "desc": "רעיון אוכל לכל יום בטוקיו, בלי שיבוץ מראש.",
+        "tip": "בדקו את שעות המקום שתבחרו.",
+        "img": "",
+        "imgKey": "banner_fuji"
+      }
+    ],
+    "bannerKey": "winter",
+    "links": []
+  }
+]

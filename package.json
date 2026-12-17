@@ -1,0 +1,26 @@
+{
+  "name": "japlan",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --ssr src/entry.ssr.tsx --outDir server && node scripts/prerender.mjs",
+    "check": "tsc --noEmit",
+    "stage:pages": "node scripts/stage-pages.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@builder.io/qwik": "1.20.5",
+    "@fortawesome/free-solid-svg-icons": "6.7.2",
+    "@maplibre/maplibre-gl-leaflet": "0.1.4",
+    "leaflet": "1.9.4",
+    "maplibre-gl": "5.24.2"
+  },
+  "devDependencies": {
+    "@types/leaflet": "1.9.21",
+    "@types/node": "22.19.11",
+    "typescript": "5.9.3",
+    "vite": "6.4.6"
+  }
+}
