@@ -1,0 +1,1 @@
+import{R as l}from"./q-D1VegXnW.js";const a=n=>{var e;return(e=n.items)!=null&&e.length?l("ul",null,{class:"link-list"},n.items.map(([r,t])=>l("li",null,null,l("a",{href:t},{target:"_blank",rel:"noopener noreferrer"},r,1,null),1,t)),1,"5J_0"):null};export{a as s_tuEqkKXajfs};

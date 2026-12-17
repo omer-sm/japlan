@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" fill="none">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#30a9f4"/><stop offset=".68" stop-color="#93e0fa"/><stop offset="1" stop-color="#dcf9f1"/></linearGradient>
+ <radialGradient id="sun"><stop stop-color="#fff"/><stop offset=".22" stop-color="#fcfff3" stop-opacity=".95"/><stop offset=".62" stop-color="#d5f9ff" stop-opacity=".45"/><stop offset="1" stop-color="#a9efff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="fuji" x1=".25" y1="0" x2=".76" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#4678a6"/><stop offset=".66" stop-color="#6ab1cb"/><stop offset="1" stop-color="#92d7dd"/></linearGradient>
+ <linearGradient id="snow" x2=".35" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="white"/><stop offset="1" stop-color="#d3f3fa"/></linearGradient>
+ <linearGradient id="hill" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#b7e865"/><stop offset=".5" stop-color="#72c253"/><stop offset="1" stop-color="#41ab68"/></linearGradient>
+ <linearGradient id="near" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#aee454"/><stop offset=".38" stop-color="#6fc643"/><stop offset="1" stop-color="#238e56"/></linearGradient>
+ <linearGradient id="river" x1=".1" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e3fef7"/><stop offset=".3" stop-color="#7edceb"/><stop offset="1" stop-color="#23a9d9"/></linearGradient>
+ <linearGradient id="cloud" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff" stop-opacity=".88"/><stop offset="1" stop-color="#defbff" stop-opacity="0"/></linearGradient>
+ <radialGradient id="bubble" cx=".35" cy=".27" r=".75"><stop stop-color="#fff" stop-opacity=".58"/><stop offset=".35" stop-color="#d3f3ff" stop-opacity=".13"/><stop offset=".72" stop-color="#a0eeff" stop-opacity=".10"/><stop offset="1" stop-color="#defbff" stop-opacity=".66"/></radialGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h1280v380H0z"/>
+<circle cx="115" cy="52" r="150" fill="url(#sun)"/>
+<path d="M0 116C31 96 63 107 81 116c15-32 96-33 128-5 42-12 97 2 124 18H0Zm518 46c36-22 64-21 83-15 11-26 61-36 89-19 29-13 72-5 88 14 20 0 35 6 55 18Z" fill="url(#cloud)"/>
+<path d="M0 288c43-13 78-38 126-66 52-31 84-84 136-158 8-12 18-10 26-9 12 2 21-5 32 8 58 72 80 134 184 180 44 19 92 39 154 47Z" fill="url(#fuji)"/>
+<path d="M147 207c49-40 75-91 115-143 8-12 18-10 26-9 12 2 21-5 32 8 28 33 45 62 64 91l30 41-40-29 2 18-47-33-13 24-16-22-16 20-10-37-38 37 8-30-50 41 8-19-55 42Z" fill="url(#snow)"/>
+<path d="M284 59c-17 34-26 66-28 95l-20 19 8-30-50 41 8-19-55 42c49-40 75-91 115-143 8-12 15-9 22-5Z" fill="#aed8eb" opacity=".72"/>
+<path d="M329 111c25 44 48 92 87 116-12-14-34-41-40-62zm-103 55c-24 53-57 77-98 97 21-9 48-21 72-40Z" fill="#bbebf4" opacity=".42"/>
+<path d="M0 246c132-29 229 76 367 33 175-53 189-6 301-10 180-5 330-36 612 8v103H0Z" fill="#81c79f"/>
+<path d="M0 250c136-16 246 89 362 51 174-58 260-31 369-16 164 22 358-24 549-8v103H0Z" fill="url(#hill)"/>
+<path d="M0 267c78 7 159 57 266 68 90 10 174 2 223-15 73-25 122-23 184-12-90 6-102 16-155 39-82 35-176 32-220 33H0Z" fill="url(#near)"/>
+<path d="M537 336c51-22 106-34 166-27-70 3-115 22-137 34-32 17-63 26-113 37H303c97-7 172-15 234-44Z" fill="url(#river)"/>
+<path d="M650 350c123-44 234-46 369-42 129 4 215-8 261-22v94H558c34-10 57-17 92-30Z" fill="url(#near)"/>
+<path d="M612 368c157-54 265-52 396-53 103-1 207-4 272-24" stroke="#e0f691" stroke-opacity=".54" stroke-width="2"/>
+<g fill="url(#bubble)" stroke="#e5fbff" stroke-opacity=".77"><circle cx="95" cy="122" r="29"/><circle cx="173" cy="77" r="11"/><circle cx="479" cy="119" r="35"/><circle cx="567" cy="65" r="15"/><circle cx="532" cy="174" r="10"/><circle cx="37" cy="217" r="46"/></g>
+<g stroke="white" stroke-linecap="round" opacity=".7"><path d="M78 113c3-7 8-11 15-12" stroke-width="3"/><path d="M457 106c4-8 11-13 20-14" stroke-width="4"/><path d="M557 61c2-5 6-6 9-7" stroke-width="2"/><path d="M11 202c4-12 13-20 26-23" stroke-width="4"/></g>
+<g fill="#fbfff7" opacity=".8"><path d="M427 54l2 9 9 2-9 2-2 9-2-9-9-2 9-2z"/><path d="M198 107l1 5 5 1-5 1-1 5-1-5-5-1 5-1z"/><path d="M628 109l1 6 6 1-6 1-1 6-1-6-6-1 6-1z"/></g>
+</svg>
