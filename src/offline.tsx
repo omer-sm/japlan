@@ -1,5 +1,5 @@
 import { component$ } from '@builder.io/qwik';
-import { DayCard, Links, TikTokDay, TikTokLeftovers, TipsList, SharedMapLink } from './components/content';
+import { DayCard, Links, TikTokDay, TikTokLeftovers, TipsList } from './components/content';
 import { trip, dates, mapsLink, photoFor, totalSpots } from './data';
 import { allDayPlaces, dayCardInfo, mealNavigation } from './data/cards';
 import weather from './data/weather.json';
@@ -26,7 +26,6 @@ export default component$(()=><>
           <TikTokDay key={d.day} day={d.day}/><p class="source"><a href="#top">חזרה לראש המסלול</a></p>
         </div>
       </details>)}
-      <SharedMapLink offline/>
       <TikTokLeftovers/>
       <section class="panel extra-section"><h2>טיפים חשובים למסלול</h2><TipsList/></section>
       <p class="source">תחזית שמורה מתאריך <bdi>{weather.snapshotDate}</bdi> · <a href="https://omer-sm.github.io/japlan/">הגרסה המקוונת</a></p>

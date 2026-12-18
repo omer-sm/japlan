@@ -1,4 +1,4 @@
-import { component$, type QRL } from '@builder.io/qwik';
+import { component$, useSignal, useVisibleTask$, type QRL } from '@builder.io/qwik';
 import { bannerFor, mapsLink, photoFor, tiktoks, leftoverGroups, tips, type Day, type Link, type Spot, type TikTok } from '../data';
 import { displayDate, readings, temp, type WeatherRows } from '../data/weather';
 import { Icon } from './icon';
@@ -81,8 +81,25 @@ export const TikTokLeftovers = component$(()=><section id="tiktok-leftovers" cla
 </section>);
 export const TipsList = component$(()=><div class="tips-list">{tips.map(t=><section key={t.title} class="note"><Icon name={t.icon}/><div><h3>{t.title}</h3>{t.content.length>1?<ul>{t.content.map(p=><li key={p}>{p}</li>)}</ul>:<p>{t.content[0]}</p>}</div></section>)}</div>);
 
-export const SharedMapLink = component$(({offline=false}:{offline?:boolean})=>sharedMap ? <section class="panel extra-section" id="shared-map" aria-labelledby="shared-map-heading">
-  <h2 id="shared-map-heading"><Icon name="fa-map-location-dot"/> נקודות שמורות ב-My Maps</h2>
-  <p>עותק לצפייה בלבד. הסימונים לא מסתנכרנים אוטומטית עם המפה המקורית.</p>
-  <p><a href={sharedMap.viewer} class="btn" target="_blank" rel="noopener noreferrer"><Icon name="fa-map-location-dot"/> {offline?'פתיחת My Maps כשיש אינטרנט':'פתיחת My Maps'}</a></p>
-</section> : null);
+export const SharedMap = component$(()=>{
+  const online=useSignal(false);
+  useVisibleTask$(({cleanup})=>{
+    const update=()=>{online.value=navigator.onLine;};
+    update();
+    window.addEventListener('online',update);
+    window.addEventListener('offline',update);
+    cleanup(()=>{
+      window.removeEventListener('online',update);
+      window.removeEventListener('offline',update);
+    });
+  });
+  return <section class="panel extra-section shared-map" id="shared-map" aria-labelledby="shared-map-heading" tabIndex={-1}>
+    <div class="shared-map-intro">
+      <div><h2 id="shared-map-heading"><Icon name="fa-map-location-dot"/> המפה ב-<bdi>Google My Maps</bdi></h2>
+      <p>אם Google מבקש להתחבר, השתמשו בחשבון שכבר קיבל גישה. אפשר גם לפתוח את המפה בכרטיסייה חדשה.</p></div>
+      <a href={sharedMap.viewer} class="btn" target="_blank" rel="noopener noreferrer">פתיחה בכרטיסייה חדשה</a>
+    </div>
+    {online.value ? <iframe class="shared-map-frame" src={sharedMap.embed} title="מפת הטיול ב-Google My Maps" width={640} height={480} loading="lazy" referrerPolicy="no-referrer"/>
+      : <p class="muted shared-map-note">המפה של Google דורשת חיבור לאינטרנט. אפשר להמשיך להשתמש במפת המסלול של האתר למעלה.</p>}
+  </section>;
+});

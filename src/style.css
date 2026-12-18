@@ -278,3 +278,10 @@ body{font-size:1rem;line-height:1.55}
   .itinerary-workspace .mobile-day-steps .btn{min-inline-size:44px;padding:0}
   .itinerary-workspace .board-heading h2{min-inline-size:0;overflow-wrap:anywhere}
 }
+
+/* Keep the signed-in map separate from the native itinerary map. */
+.shared-map{scroll-margin-block-start:calc(var(--nav-height) + 12px)}
+.shared-map-intro{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin-block-end:12px}
+.shared-map-intro .btn{flex:none}.shared-map-intro h2{margin-block-end:4px}
+.shared-map-frame{display:block;inline-size:100%;block-size:clamp(390px,62svh,560px);border:1px solid var(--edge);background:#fff}
+.shared-map-note{padding-block:8px}

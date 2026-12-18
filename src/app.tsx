@@ -1,7 +1,7 @@
 import { $, component$, useComputed$, useSignal, useVisibleTask$ } from '@builder.io/qwik';
 import { dates, regions, regionDays, totalSpots, trip } from './data';
 import { jstToday, refreshWeather, type WeatherRows } from './data/weather';
-import { DayCard, SpotCard, TikTokDay, TikTokLeftovers, TipsList, SharedMapLink } from './components/content';
+import { DayCard, SpotCard, TikTokDay, TikTokLeftovers, TipsList, SharedMap } from './components/content';
 import { DayTile, PlaceTile, bindTileHold } from './components/cards';
 import { allDayPlaces, asMealPlace, dayCardInfo, mealOptions, placeMatches } from './data/cards';
 import { Icon } from './components/icon';
@@ -197,7 +197,7 @@ export default component$(()=>{
           </div></details>}
           <TikTokDay key={active.value.day} day={active.value.day}/>
         </div>}
-        <SharedMapLink/>
+        <SharedMap/>
         <TikTokLeftovers/>
       </main>
     </div>

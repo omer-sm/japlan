@@ -1,0 +1,1 @@
+import{m as t}from"./q-D1VegXnW.js";import{S as w}from"./q-D1VegXnW.js";const r=({cleanup:n})=>{const[o]=t(),e=()=>{o.value=navigator.onLine};e(),window.addEventListener("online",e),window.addEventListener("offline",e),n(()=>{window.removeEventListener("online",e),window.removeEventListener("offline",e)})};export{w as _hW,r as s_V07Ewnlqtp0};
