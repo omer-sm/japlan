@@ -9,7 +9,7 @@ export const DayTile=component$((props:{day:Day}&Actions)=>{
   const d=props.day, [region,title]=dayCardInfo(d);
   const description=`${region}: ${title}, ${d.label}`;
   return <li class="board-tile day-tile" data-done={String(props.done)} data-tile={'day:'+d.day}>
-    <button type="button" class="tile-main" title={d.title} onClick$={props.onOpen} aria-label={description}>
+    <button type="button" class="tile-main" title={d.title} onClick$={props.onOpen}>
       <span class="tile-cap">{region}</span>
       <img class="tile-art" src={bannerFor(d)||'/japlan/images/winter.svg'} alt="" loading="lazy" decoding="async" draggable={false}/>
       <span class="tile-copy"><strong>{title}</strong><bdi>{d.label}</bdi></span>
@@ -21,7 +21,7 @@ export const DayTile=component$((props:{day:Day}&Actions)=>{
 export const PlaceTile=component$((props:{place:MapPlace; selected:boolean}&Actions)=>{
   const {spot,number,option}=props.place;
   return <li class="board-tile place-tile" data-done={String(props.done)} data-option={option?'true':undefined} data-tile={'place:'+spot.id}>
-    <button type="button" class="tile-main" title={spot.nameHe} onClick$={props.onOpen} aria-label={`${number}. ${spot.nameHe}`} aria-current={props.selected?'location':undefined}>
+    <button type="button" class="tile-main" title={spot.nameHe} onClick$={props.onOpen} aria-current={props.selected?'location':undefined}>
       <span class="tile-cap"><bdi class="tile-number">{number}</bdi><span>{spot.category}</span></span>
       <span class="tile-art tile-symbol"><Icon name={spot.icon}/></span>
       <span class="tile-copy"><strong>{spot.nameHe}</strong><small>{option?'אפשרות לבחירה':spot.name}</small></span>

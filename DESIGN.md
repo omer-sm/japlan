@@ -45,7 +45,7 @@ Period references: the [June 2013 Yahoo! JAPAN layout](https://internet.watch.im
 
 ## Colors
 
-Near-white panels and blue-gray rules separate modules. Blue link text and raised gray-blue tabs carry navigation. Darker lacquer blue indicates selections. Red is reserved for the wordmark; warm gold identifies caveats. Night mode preserves the color roles.
+Near-white panels and quiet slate rules separate modules. Dusty rose marks the day board, slate-indigo marks numbered stops, and sage square pins and option cards mark optional food and coffee. Gray-green fields are filters; soft blue beveled buttons are actions. A purple ring marks the visitor's one-time location. Dark mode keeps these roles with lighter accents on tinted dark surfaces. Dates, numbering, labels, and pin shapes back up the colors.
 
 ## Typography
 

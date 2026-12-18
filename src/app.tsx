@@ -122,9 +122,9 @@ export default component$(()=>{
       </section>
       <main id="trip-content" class="trip-content" data-view={view.value} tabIndex={-1}>
         <div class="itinerary-workspace">
-          <section class="panel tile-board" aria-labelledby="board-heading" ref={board}>
+          <section class="panel tile-board" data-board={active.value?'places':'days'} aria-labelledby="board-heading" ref={board}>
             <div class="window-cap board-heading"><h2 id="board-heading" tabIndex={-1}><Icon name={active.value?'fa-map-pin':'fa-calendar-days'}/>{active.value?dayCardInfo(active.value)[1]:'ימי המסלול'}</h2>
-              {active.value?<button class="btn board-back" type="button" onClick$={()=>showDays()}><Icon name="fa-chevron-right"/> כל הימים</button>:<bdi class="count">{boardDays.value.length} ימים</bdi>}</div>
+              {active.value?<button class="btn board-back" type="button" onClick$={()=>showDays()}><Icon name="fa-chevron-right"/> כל הימים</button>:<bdi class="count">{boardDays.value.length} כרטיסיות</bdi>}</div>
             <div class="board-help"><span>{active.value?'בחרו מקום להצגה במפה':'בחרו יום כדי לראות את המקומות שלו'}</span><span>לחיצה ארוכה או <Icon name="fa-check"/> לסימון סיום</span></div>
             <div class="board-scroller" ref={scrollArea} tabIndex={0} aria-label={active.value?'גלילת מקומות ביום':'גלילת ימי המסלול'}>
               {active.value ? <>

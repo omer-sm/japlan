@@ -1,0 +1,1 @@
+import{m as t}from"./q-D1VegXnW.js";import{S as i}from"./q-D1VegXnW.js";const s=({cleanup:r})=>{const[o]=t();r(()=>{var e;(e=o.value)==null||e.destroy(),o.value=void 0})};export{i as _hW,s as s_JZwi9qA7nig};
