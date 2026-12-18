@@ -11,6 +11,9 @@ type View = 'split'|'cards'|'map';
 const views: readonly [View,string,string][] = [['cards','כרטיסיות','fa-list-ul'],['split','משולב','fa-table-columns'],['map','מפה','fa-map-location-dot']];
 const originalSpotIds=new Set(trip.flatMap(d=>d.spots.map(s=>s.id)));
 const defaultCenter:[number,number]=[36.35,138.63];
+const tripDates='27.12.2026–17.1.2027';
+const tripRoute='קיוטו ← אוסאקה ← טוקיו ← קארואיזאווה ← טוקיו';
+const TripFacts=component$(({compact=false}:{compact?:boolean})=><ul class={compact?'mobile-trip-facts':'hero-facts'} aria-label="המסלול במספרים"><li><bdi>{dates.length}</bdi> ימים</li><li><bdi>4</bdi> בסיסי לינה</li><li><bdi>{totalSpots}</bdi> תחנות כולל חלופות</li></ul>);
 
 export default component$(()=>{
   const dayNumber=useSignal(0), region=useSignal('all'), query=useSignal(''), view=useSignal<View>('split');
@@ -19,6 +22,14 @@ export default component$(()=>{
   const tilesTarget=useSignal<MapTarget>({id:'',version:0}), live=useSignal<WeatherRows>({}), today=useSignal('');
   const offline=useSignal<'preparing'|'ready'|'unavailable'>('preparing');
   const daysDialog=useSignal<HTMLDialogElement>(), tipsDialog=useSignal<HTMLDialogElement>(), offlineDialog=useSignal<HTMLDialogElement>();
+  const mobileMenu=useSignal<HTMLDetailsElement>(), mobileMenuTrigger=useSignal<HTMLElement>();
+  const closeMobileMenu=$(()=>{
+    if(mobileMenu.value?.open){mobileMenu.value.open=false;mobileMenuTrigger.value?.focus({preventScroll:true});}
+  });
+  const toggleTheme=$(()=>{
+    theme.value=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=theme.value;
+    try {localStorage.setItem('japan_dark_mode',String(theme.value==='dark'));} catch {}
+  });
   const active=useComputed$(()=>trip.find(d=>d.day===dayNumber.value));
   const inRegion=useComputed$(()=>region.value==='all'?trip:regionDays(region.value));
   const overviewAreas=useComputed$(()=>new Set(inRegion.value.map(d=>dayCardInfo(d)[2])));
@@ -48,7 +59,16 @@ export default component$(()=>{
         if(current && ready.scope===registration.scope) offline.value='ready';
       }).catch(()=>{if(current)offline.value='unavailable';});
     } else offline.value='unavailable';
-    cleanup(()=>{current=false;unbind?.();});
+    // A native disclosure keeps the controls keyboard-accessible with normal Tab order.
+    const dismissMenu=(e:MouseEvent)=>{const menu=mobileMenu.value;if(menu?.open&&e.target instanceof Node&&!menu.contains(e.target))menu.open=false;};
+    const menu=mobileMenu.value;
+    const closeOnBlur=(e:FocusEvent)=>{if(menu?.open&&e.relatedTarget instanceof Node&&!menu.contains(e.relatedTarget))menu.open=false;};
+    document.addEventListener('click',dismissMenu);
+    menu?.addEventListener('focusout',closeOnBlur);
+    cleanup(()=>{
+      current=false;unbind?.();document.removeEventListener('click',dismissMenu);
+      menu?.removeEventListener('focusout',closeOnBlur);
+    });
   },{strategy:'document-ready'});
   const resetBoard=$(()=>{if(scrollArea.value)scrollArea.value.scrollTop=0;});
   const jumpToBoard=$(()=>{document.getElementById('trip-content')?.scrollIntoView({block:'start',behavior:'instant'});});
@@ -67,9 +87,9 @@ export default component$(()=>{
     tilesTarget.value={id:'',version:tilesTarget.value.version+1};
     void resetBoard();
   });
-  const goRelative=$((step:number)=>{
+  const goRelative=$((step:number,jump=true)=>{
     const list=inRegion.value, i=list.findIndex(x=>x.day===dayNumber.value), d=list[i+step];
-    if(d)void selectDay(d.day,true);
+    if(d)void selectDay(d.day,jump);
   });
   const marked=$((id:string)=>{
     const prev=visited.value;
@@ -92,23 +112,21 @@ export default component$(()=>{
   const currentIndex=inRegion.value.findIndex(d=>d.day===dayNumber.value);
   return <>
     <a class="skip btn primary" href="#trip-content">דילוג לתוכן המסלול</a>
+    <h1 class="sr-only mobile-trip-title">מסע חורף ביפן</h1>
     <header class="launcher"><div class="frame launcher-inner">
       <a class="brand" href="#top" ><span class="brand-orb"><Icon name="fa-torii-gate"/></span><span class="brand-name">מסע ביפן <bdi>2026–27</bdi></span></a>
       <div class="launcher-actions">
         <button class="btn square tips-trigger" type="button" aria-label="טיפים חשובים" onClick$={()=>tipsDialog.value?.showModal()}><Icon name="fa-lightbulb"/><span>טיפים</span></button>
         <button class="btn square offline-trigger" type="button" aria-label="אופליין: שימוש ללא אינטרנט" onClick$={()=>offlineDialog.value?.showModal()}><Icon name="fa-download"/><span>אופליין</span></button>
-        <button class="btn square theme-btn" type="button" aria-label="תצוגת לילה" aria-pressed={theme.value==='dark'} onClick$={()=>{
-          theme.value=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=theme.value;
-          try {localStorage.setItem('japan_dark_mode',String(theme.value==='dark'));} catch {}
-        }}><Icon name={theme.value==='dark'?'fa-sun':'fa-moon'}/></button>
+        <button class="btn square theme-btn" type="button" aria-label="תצוגת לילה" aria-pressed={theme.value==='dark'} onClick$={toggleTheme}><Icon name={theme.value==='dark'?'fa-sun':'fa-moon'}/></button>
       </div>
     </div></header>
     <section class="masthead" id="top" aria-labelledby="trip-title"><div class="hero-inner frame">
       <div class="hero-copy"><h1 id="trip-title">מסע חורף ביפן<span lang="ja" dir="ltr" class="hero-kanji">冬の日本旅</span></h1>
-        <p class="route-line"><bdi>27.12.2026–17.1.2027</bdi><span class="route-divide"/><span>קיוטו ← אוסאקה ← טוקיו ← קארואיזאווה ← טוקיו</span></p>
+        <p class="route-line"><bdi>{tripDates}</bdi><span class="route-divide"/><span>{tripRoute}</span></p>
         <p class="intro">המסלול לפי תאריכים, עם מפה ורעיונות מטיקטוק. טקאיאמה בחלופות; הימים האחרונים בטוקיו נשארים פתוחים.</p>
       </div>
-      <ul class="hero-facts" aria-label="המסלול במספרים"><li><bdi>{dates.length}</bdi> ימים</li><li><bdi>4</bdi> בסיסי לינה</li><li><bdi>{totalSpots}</bdi> תחנות כולל חלופות</li></ul>
+      <TripFacts/>
     </div></section>
     <div class="explorer frame">
       <section class="panel board-toolbar" id="schedule" aria-label="ניווט במסלול">
@@ -118,13 +136,43 @@ export default component$(()=>{
           <label class="search"><Icon name="fa-magnifying-glass"/><input type="search" aria-label={active.value?'חיפוש מקומות ביום':'חיפוש ימים ומקומות'} placeholder={active.value?'חיפוש מקומות ביום':'חיפוש ימים ומקומות'} value={query.value} onInput$={(_,i)=>{query.value=i.value;void resetBoard();}}/></label>
           <button class="btn date-trigger" type="button" aria-label="כל התאריכים והחלופות" aria-haspopup="dialog" onClick$={()=>daysDialog.value?.showModal()}><Icon name="fa-calendar-days"/><span>כל התאריכים</span></button>
           <div class="view-modes" role="group" aria-label="תצוגת מסלול">{views.map(([id,label,icon])=><button type="button" class="btn" key={id} data-view={id} aria-pressed={view.value===id} onClick$={()=>view.value=id}><Icon name={icon}/>{label}</button>)}</div>
+          <details class="mobile-menu" ref={mobileMenu} onKeyDown$={(e)=>{if(e.key==='Escape'&&mobileMenu.value?.open){e.stopPropagation();void closeMobileMenu();}}}>
+            <summary class="btn mobile-menu-trigger" ref={mobileMenuTrigger}><Icon name="fa-bars"/> תפריט</summary>
+            <div class="panel mobile-menu-panel">
+              <h2 class="mobile-menu-cap">מסע ביפן <bdi>2026–27</bdi></h2>
+              <div class="mobile-menu-group">
+                <button class="btn mobile-dates" type="button" aria-haspopup="dialog" onClick$={async()=>{await closeMobileMenu();daysDialog.value?.showModal();}}><Icon name="fa-calendar-days"/> כל התאריכים <bdi>{active.value?.label}</bdi></button>
+                {active.value&&view.value==='map'&&<div class="mobile-menu-row" role="group" aria-label="ניווט בין ימים">
+                  <button class="btn" type="button" disabled={currentIndex<1} onClick$={()=>goRelative(-1,false)}><Icon name="fa-chevron-right"/> יום קודם</button>
+                  <button class="btn" type="button" disabled={currentIndex===inRegion.value.length-1} onClick$={()=>goRelative(1,false)}>יום הבא <Icon name="fa-chevron-left"/></button>
+                </div>}
+                <label class="mobile-region"><span>אזור</span><select aria-label="סינון לפי אזור" value={region.value} onChange$={(_,i)=>{region.value=i.value;void showDays();}}>{regions.map(([id,label,period])=><option value={id} key={id}>{label+(period?' · '+period:'')}</option>)}</select></label>
+                <div class="mobile-view"><p id="mobile-view-label">תצוגת מסלול</p><div class="mobile-menu-row" role="group" aria-labelledby="mobile-view-label">{views.map(([id,label,icon])=><button class="btn" type="button" key={id} aria-pressed={view.value===id} onClick$={()=>{view.value=id;void closeMobileMenu();}}><Icon name={icon}/>{label}</button>)}</div></div>
+              </div>
+              <div class="mobile-menu-group mobile-menu-row mobile-utilities">
+                <button class="btn tips-trigger" type="button" aria-label="טיפים חשובים" aria-haspopup="dialog" onClick$={async()=>{await closeMobileMenu();tipsDialog.value?.showModal();}}><Icon name="fa-lightbulb"/>טיפים</button>
+                <button class="btn offline-trigger" type="button" aria-label="אופליין: שימוש ללא אינטרנט" aria-haspopup="dialog" onClick$={async()=>{await closeMobileMenu();offlineDialog.value?.showModal();}}><Icon name="fa-download"/>אופליין</button>
+                <button class="btn" type="button" aria-pressed={theme.value==='dark'} onClick$={toggleTheme}><Icon name={theme.value==='dark'?'fa-sun':'fa-moon'}/>תצוגת לילה</button>
+              </div>
+              <details class="mobile-trip">
+                <summary class="btn"><span>מידע על המסלול</span><Icon name="fa-chevron-down"/></summary>
+                <div class="mobile-trip-copy"><img src="/japlan/images/aero-fuji.svg" alt="" width="80" height="80"/><div><strong>מסע חורף ביפן <span lang="ja" dir="ltr">冬の日本旅</span></strong><p><bdi>{tripDates}</bdi></p><p>{tripRoute}</p><TripFacts compact/><p class="schedule-status"><Icon name="fa-circle-check"/> <bdi>{stopCount.value}/{totalSpots}</bdi> בוקרו <bdi>· {percent.value}%</bdi></p></div></div>
+              </details>
+            </div>
+          </details>
         </div>
       </section>
       <main id="trip-content" class="trip-content" data-view={view.value} tabIndex={-1}>
         <div class="itinerary-workspace">
           <section class="panel tile-board" data-board={active.value?'places':'days'} aria-labelledby="board-heading" ref={board}>
             <div class="window-cap board-heading"><h2 id="board-heading" tabIndex={-1}><Icon name={active.value?'fa-map-pin':'fa-calendar-days'}/>{active.value?dayCardInfo(active.value)[1]:'ימי המסלול'}</h2>
-              {active.value?<button class="btn board-back" type="button" onClick$={()=>showDays()}><Icon name="fa-chevron-right"/> כל הימים</button>:<bdi class="count">{boardDays.value.length} כרטיסיות</bdi>}</div>
+              {active.value?<>
+                <div class="mobile-day-steps" role="group" aria-label="ניווט בין ימים">
+                  <button class="btn square" type="button" aria-label="יום קודם" title="יום קודם" disabled={currentIndex<1} onClick$={()=>goRelative(-1,false)}><Icon name="fa-chevron-right"/></button>
+                  <button class="btn square" type="button" aria-label="יום הבא" title="יום הבא" disabled={currentIndex===inRegion.value.length-1} onClick$={()=>goRelative(1,false)}><Icon name="fa-chevron-left"/></button>
+                </div>
+                <button class="btn board-back" type="button" onClick$={()=>showDays()}><Icon name="fa-chevron-right"/> כל הימים</button>
+              </>:<bdi class="count">{boardDays.value.length} כרטיסיות</bdi>}</div>
             <div class="board-help"><span>{active.value?'בחרו מקום להצגה במפה':'בחרו יום כדי לראות את המקומות שלו'}</span><span>לחיצה ארוכה או <Icon name="fa-check"/> לסימון סיום</span></div>
             <div class="board-scroller" ref={scrollArea} tabIndex={0} aria-label={active.value?'גלילת מקומות ביום':'גלילת ימי המסלול'}>
               {active.value ? <>
