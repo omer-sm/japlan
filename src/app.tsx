@@ -1,7 +1,7 @@
 import { $, component$, useComputed$, useSignal, useVisibleTask$ } from '@builder.io/qwik';
 import { dates, regions, regionDays, totalSpots, trip } from './data';
 import { jstToday, refreshWeather, type WeatherRows } from './data/weather';
-import { DayCard, SpotCard, TikTokDay, TikTokLeftovers, TipsList } from './components/content';
+import { DayCard, SpotCard, TikTokDay, TikTokLeftovers, TipsList, SharedMapLink } from './components/content';
 import { DayTile, PlaceTile, bindTileHold } from './components/cards';
 import { allDayPlaces, asMealPlace, dayCardInfo, mealOptions, placeMatches } from './data/cards';
 import { Icon } from './components/icon';
@@ -12,7 +12,7 @@ const views: readonly [View,string,string][] = [['cards','כרטיסיות','fa-
 const originalSpotIds=new Set(trip.flatMap(d=>d.spots.map(s=>s.id)));
 const defaultCenter:[number,number]=[36.35,138.63];
 const tripDates='27.12.2026–17.1.2027';
-const tripRoute='קיוטו ← אוסאקה ← טוקיו ← קארואיזאווה ← טוקיו';
+const tripRoute='קיוטו ← אוסאקה ← טוקיו ← טוקאמאצ׳י וניאיגטה ← טוקיו';
 const TripFacts=component$(({compact=false}:{compact?:boolean})=><ul class={compact?'mobile-trip-facts':'hero-facts'} aria-label="המסלול במספרים"><li><bdi>{dates.length}</bdi> ימים</li><li><bdi>4</bdi> בסיסי לינה</li><li><bdi>{totalSpots}</bdi> תחנות כולל חלופות</li></ul>);
 
 export default component$(()=>{
@@ -197,6 +197,7 @@ export default component$(()=>{
           </div></details>}
           <TikTokDay key={active.value.day} day={active.value.day}/>
         </div>}
+        <SharedMapLink/>
         <TikTokLeftovers/>
       </main>
     </div>

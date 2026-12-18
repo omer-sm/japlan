@@ -1091,335 +1091,259 @@
     "day": 16,
     "date": "2027-01-11",
     "label": "11.1",
-    "part": "קארואיזאווה",
-    "partId": "karuizawa",
-    "title": "הגעה, רכב ולולאה סביב אגם קומובה",
-    "hotel": "לינה בקארואיזאווה",
-    "transit": "Hokuriku Shinkansen מטוקיו לקארואיזאווה, ואז רכב שכור. אל תצאו לנהיגה עם צמיגי קיץ.",
-    "summary": "התחילו בהליכה קצרה ובית קפה, בלי כביש הררי ביום ההגעה. אם חשוך או יש קרח, בחרו באאוטלט ליד התחנה.",
+    "part": "טוקאמאצ׳י",
+    "partId": "niigata-pref",
+    "title": "מטוקיו לטוקאמאצ׳י",
+    "hotel": "לינה באזור הכפרי של טוקאמאצ׳י",
+    "transit": "דוגמה ליום החג: Toki 315 מטוקיו ב-10:15 ליוזאווה ב-11:31, מעבר ל-Hokuhoku ב-11:41, הגעה לטוקאמאצ׳י ב-12:15. לאיסוף רכב אחרי הרכבת, יש סניף ליד תחנת טוקאמאצ׳י.",
+    "summary": "נוסעים אל בסיס הלינה בטוקאמאצ׳י. אם מגיעים מוקדם, אפשר לראות אמנות עכשווית ב-MonET או לבחור במאצודאי. אם לא, מסתפקים בארוחת צהריים ובצ׳ק-אין. טעימת סאקה ביוזאווה אפשרית עם קונקשן ארוך יותר.",
     "spots": [
       {
-        "id": "tr_kstation",
-        "name": "Karuizawa Station",
-        "nameHe": "תחנת קארואיזאווה",
-        "lat": 36.3426254,
-        "lng": 138.6353268,
-        "desc": "מגיעים ברכבת מטוקיו ואוספים רכב לפי כתובת הסניף.",
-        "tip": "בדקו צמיגי חורף studless על כל ארבעת הגלגלים, האם צריך שרשראות, ושעות החזרה. בזמן הגבלת שרשראות צמיגי חורף לבדם אינם מספיקים. בדקו מול הספק אם נדרש רישיון נהיגה בינלאומי לפי אמנת 1949, והביאו את הרישיון המקורי.",
+        "id": "n_tokamachi_station",
+        "name": "Tokamachi Station",
+        "nameHe": "תחנת טוקאמאצ׳י",
+        "lat": 37.1348694,
+        "lng": 138.7566833,
+        "desc": "תחנת ההגעה לעיירה והבסיס לאיסוף רכב מקומי.",
+        "tip": "הקונקשן של 10 דקות ביוזאווה מספיק לרכבת, לא לטעימת סאקה.",
         "category": "תחנה",
-        "icon": "fa-car",
+        "icon": "fa-train",
         "color": "sky",
         "illustration": true,
         "links": [
           [
-            "Hokuriku Shinkansen • JR East",
-            "https://timetables.jreast.co.jp/en/timetable/list0518.html"
+            "Hokuhoku Line · לוח רכבות",
+            "https://hokuhoku-line.jp/pdf/2026jikoku.pdf"
           ],
           [
-            "נהיגת חורף • NEXCO",
-            "https://www.c-nexco.co.jp/en/special/snow/"
+            "טויוטה ליד תחנת טוקאמאצ׳י",
+            "https://rent.toyota.co.jp/shop/detail.aspx?rCode=63801&eCode=015&udFlg=2&lat=133676575&lon=499529947&mode="
           ]
         ]
       },
       {
-        "id": "k_kumoba",
-        "name": "Kumoba-ike Pond",
-        "nameHe": "אגם קומובה, הליכת חימום",
-        "lat": 36.3522946,
-        "lng": 138.6269908,
-        "desc": "לולאה קלה של כקילומטר לפי AllTrails. הליכת צילום קצרה ליד העיירה, לא יעד לנעלי שלג.",
-        "tip": "רק באור יום. הישארו על השביל ולא על האגם, והסתובבו אם המשטח חלק. הגיעו ברגל מהעיירה או השתמשו בחניון מוסדר.",
-        "category": "תחנה",
-        "icon": "fa-person-hiking",
+        "id": "n_monet",
+        "name": "Museum on Echigo-Tsumari, MonET",
+        "nameHe": "מוזיאון האמנות MonET",
+        "lat": 37.138939,
+        "lng": 138.7598952,
+        "desc": "מוזיאון לאמנות עכשווית כעשר דקות ברגל מתחנת טוקאמאצ׳י.",
+        "tip": "פתוח בדרך כלל 10:00–17:00, כניסה אחרונה 16:30. סגור בימי שלישי ורביעי למעט חגים. בדקו עדכון לחג ולשלג.",
+        "category": "אמנות",
+        "icon": "fa-landmark",
         "color": "sky",
         "illustration": true,
         "links": [
           [
-            "AllTrails • Kumoba-ike Pond",
-            "https://www.alltrails.com/trail/japan/nagano/kumoba-ike-pond"
-          ],
-          [
-            "חניה בעיירה • אתר העירייה",
-            "https://www.town.karuizawa.lg.jp/site/kanko/15907.html"
+            "MonET · אתר המוזיאון",
+            "https://www.echigo-tsumari.jp/en/travelinformation/monet/"
           ]
         ]
       },
       {
-        "id": "k_outlet",
-        "name": "Karuizawa Prince Shopping Plaza",
-        "nameHe": "אאוטלט פרינס ליד התחנה",
-        "lat": 36.341035,
-        "lng": 138.6330575,
-        "desc": "קניות וארוחה ליד הרכבת, אם מגיעים מאוחר או לא רוצים לנהוג בקרח. שעות המרכז ב-11–15.1: 10:00–19:00.",
-        "tip": "חלק מהמעברים פתוחים לשמיים. בדקו שעות של החנות הספציפית.",
-        "category": "תחנה",
-        "icon": "fa-bag-shopping",
+        "id": "n_nohbutai",
+        "name": "Matsudai NOHBUTAI Field Museum",
+        "nameHe": "מוזיאון השדה מאצודאי NOHBUTAI",
+        "lat": 37.1315924,
+        "lng": 138.6149701,
+        "desc": "אמנות בתוך המבנה ובשטח, ומסעדת Satoyama Shokudo לארוחה מקומית. בחורף הביקור יכול להיות בעיקר בפנים.",
+        "tip": "סגור בדרך כלל בשלישי וברביעי. בדקו שעות ביום החג ותנאי שלג; ביקור כאן במקום MonET, לא בנוסף.",
+        "category": "אמנות",
+        "icon": "fa-landmark",
         "color": "sky",
         "illustration": true,
         "links": [
           [
-            "לוח ינואר 2027 • Prince",
-            "https://www.karuizawa-psp.jp/time/index/202701"
+            "Matsudai NOHBUTAI · אתר המוזיאון",
+            "https://www.echigo-tsumari.jp/en/travelinformation/nohbutai/"
           ]
         ]
+      },
+      {
+        "id": "n_pon_yuzawa",
+        "name": "Ponshukan Echigo-Yuzawa",
+        "nameHe": "פונשוקאן ביוזאווה (אופציה)",
+        "lat": 36.936673,
+        "lng": 138.8085754,
+        "desc": "טעימות סאקה ומוצרי אוכל מקומיים במתחם תחנת אצ׳יגו־יוזאווה.",
+        "tip": "רק אם מתכננים עצירה ארוכה בתחנה. דלגו אחרי טעימה אם אתם נוהגים בהמשך.",
+        "category": "טעימות",
+        "icon": "fa-wine-bottle",
+        "links": [
+          [
+            "Ponshukan · אתר רשמי",
+            "https://ponshukan.com/en/yuzawa/"
+          ]
+        ],
+        "illustration": true,
+        "color": "sky"
       }
     ],
     "bannerKey": "winter",
     "links": [
       [
-        "Hokuriku Shinkansen • JR East",
-        "https://timetables.jreast.co.jp/en/timetable/list0518.html"
+        "שינקנסן הלוך · JR East",
+        "https://timetables.jreast.co.jp/en/2612/train/085/087511.html"
       ],
       [
-        "חניה בעיירה • אתר העירייה",
-        "https://www.town.karuizawa.lg.jp/site/kanko/15907.html"
+        "Hokuhoku Line · לוח רכבות",
+        "https://hokuhoku-line.jp/pdf/2026jikoku.pdf"
       ],
       [
-        "נהיגת חורף • NEXCO",
+        "טויוטה ליד תחנת טוקאמאצ׳י",
+        "https://rent.toyota.co.jp/shop/detail.aspx?rCode=63801&eCode=015&udFlg=2&lat=133676575&lon=499529947&mode="
+      ],
+      [
+        "נהיגת חורף · NEXCO",
         "https://www.c-nexco.co.jp/en/special/snow/"
-      ],
-      [
-        "אזהרות מזג אוויר • JMA",
-        "https://www.data.jma.go.jp/nagano/"
       ]
-    ]
+    ],
+    "center": [
+      37.13487,
+      138.75668
+    ],
+    "note": "זהו יום חג. בדקו את הרכבות והזמינו מקומות אם מתאים. לפני איסוף רכב אשרו צמיגי חורף ואת שעות הסניף, ובדקו את תנאי הדרך."
   },
   {
     "day": 17,
     "date": "2027-01-12",
     "label": "12.1",
-    "part": "קארואיזאווה",
-    "partId": "karuizawa",
-    "title": "נעלי שלג עם מדריך למרגלות אסאמה",
-    "hotel": "לינה בקארואיזאווה",
-    "transit": "נקודת המפגש נקבעת עם המדריך לפי שלג, כ-30–60 דקות בנסיעה מהתחנה לפי המפעיל. סעו רק באור יום ועל כביש פתוח; בקשו הסעה אם הדרך לא מרגישה בטוחה.",
-    "summary": "בחירה ראשונה לחורף ראשון: מסלול פרטי שטוח יחסית של 3–4 שעות, מותאם לשלג, בלי טיפוס לפסגה. Karuizawa Travel מפרסם 15,000 ין לאדם ל-2–3 משתתפים, או 10,500 ין ל-4–7, כולל מדריך, נעלי שלג, מקלות וביטוח. אשרו שפה, זמינות, מחיר ותנאי ביטול. אפשר להחליף ימים עם 13–14.1 לפי התנאים.",
-    "spots": [],
-    "bannerKey": "winter",
-    "links": [
-      [
-        "סיור פרטי • Karuizawa Travel",
-        "https://www.karuizawa-travel.com/en/karuizawa-snowshoe"
-      ],
-      [
-        "עוד סיורים • Asama Field Network",
-        "https://asamafield.com/snowshoetours"
-      ],
-      [
-        "אזהרות מזג אוויר • JMA",
-        "https://www.data.jma.go.jp/nagano/"
-      ],
-      [
-        "אזהרות אסאמה • JMA",
-        "https://www.data.jma.go.jp/vois/data/report/activity_info/306.html"
-      ],
-      [
-        "מצב פתיחת Snow Park",
-        "https://karuizawa-snowpark.com/"
-      ]
-    ],
-    "center": [
-      36.396,
-      138.593
-    ],
-    "note": "קחו נעליים אטומות למים, שכבות, כפפות, פנס ומפה אופליין. נעלי שלג מיועדות לשלג רך, לא לקרח חשוף. שאלו את המדריך על אחיזה מתאימה. לא יוצאים לפסגה עצמאית ולא עוקפים סגירה. חלופה זולה יותר: סיור היער של Asama Field Network (6,000 ין + 2,000 ין לציוד). אתר Snow Park דיווח שפתיחת העונה נדחתה מחוסר שלג; אשרו עם המפעיל שהסיור מתקיים ומאיפה יוצאים."
-  },
-  {
-    "day": 18,
-    "date": "2027-01-13",
-    "label": "13.1",
-    "part": "קארואיזאווה",
-    "partId": "karuizawa",
-    "title": "יער הציפורים והושינו: הליכה, קפה ואונסן",
-    "hotel": "לינה בקארואיזאווה",
-    "transit": "חניוני Hoshino. ל-Picchio ולהחלקה חפשו P1 במפה הרשמית. יש גם אוטובוס מהתחנה.",
-    "summary": "בחרו פעילות עיקרית: הליכה אם השביל מתאים, סיור Picchio מודרך, או החלקה על הקרח. אחר כך קפה, סובה או אונסן.",
+    "part": "טוקאמאצ׳י",
+    "partId": "niigata-pref",
+    "title": "ערוץ קיוטסו ואוכל מקומי",
+    "hotel": "לינה באזור הכפרי של טוקאמאצ׳י",
+    "transit": "עם רכב: לפי הוראות האתר, נדרשים 4×4 וצמיגי חורף בכל ביקור בתקופת החורף, ולפעמים גם שרשראות. בלי רכב מתאים, בדקו אוטובוס תיירים מיוזאווה או הישארו בטוקאמאצ׳י.",
+    "summary": "Tunnel of Light הוא היעד העיקרי אם המנהרה והכביש פתוחים. אחר כך נסו הגי סובה, אטריות הכוסמת המקומיות. אם יש סגירת שלג, השאירו את היום מקומי וגמיש.",
     "spots": [
       {
-        "id": "k_birds",
-        "name": "Wild Bird Sanctuary • Picchio",
-        "nameHe": "יער הציפורים, לולאה או מדריך",
-        "lat": 36.363598,
-        "lng": 138.5915034,
-        "desc": "AllTrails: לולאה בינונית, 3.7 ק״מ, עלייה 103 מ׳, 1–1.5 שעות בתנאים רגילים. בחורף שאלו ב-Picchio מה פתוח; אפשר ללכת קטע קצר ולחזור.",
-        "tip": "אם יש קרח, שלג טרי בעייתי, ראות רעה או סגירה, דלגו על העצמאי. תחליף: סיור חורף מודרך של כ-2 ק״מ, 10:00–12:00, מ-2,500 ין למבוגר לפי תאריך; אשרו מקום ושפה.",
-        "category": "תחנה",
-        "icon": "fa-person-hiking",
-        "color": "sky",
-        "illustration": true,
-        "links": [
-          [
-            "AllTrails • Forest Loop",
-            "https://www.alltrails.com/en-gb/trail/japan/nagano/karuizawa-national-bird-wild-sanctuary-forest-loop"
-          ],
-          [
-            "Picchio • סיור חורף 2026–27",
-            "https://picchio.co.jp/tour/nw-winter"
-          ],
-          [
-            "חניה וגישה להושינו",
-            "https://www.hoshino-area.jp/en/access/"
-          ]
-        ]
-      },
-      {
-        "id": "d3_1",
-        "name": "Kera-Ike Skate Rink (Hoshino Area)",
-        "nameHe": "זירת ההחלקה על הקרח קרא-איקה",
-        "lat": 36.3635275,
-        "lng": 138.5914785,
-        "category": "טבע וספורט חורף",
-        "icon": "fa-snowflake",
-        "color": "cyan",
-        "desc": "החלקה בין עצי היער. אפשר לבחור בה במקום ההליכה.",
-        "tip": "ל-13.1 המחיר המוצג הוא 1,900 ין למבוגר. כפפות חובה. הקרח הטבעי תלוי במזג האוויר. חניון P1, כחמש דקות הליכה.",
-        "img": "https://images.unsplash.com/photo-1517649763962-0c623266ddc0?w=600&auto=format&fit=crop&q=80",
-        "links": [
-          [
-            "Kera-Ike • שעות ומצב הקרח",
-            "https://www.hoshino-area.jp/kera-ike-icerink/"
-          ],
-          [
-            "חניה וגישה להושינו",
-            "https://www.hoshino-area.jp/en/access/"
-          ]
-        ],
-        "illustration": true
-      },
-      {
-        "id": "d3_2",
-        "name": "Harunire Terrace",
-        "nameHe": "הרונירה טראס: קפה, סובה וחנויות",
-        "lat": 36.3593351,
-        "lng": 138.5902665,
-        "category": "בתי קפה וטבע",
-        "icon": "fa-mug-hot",
-        "color": "amber",
-        "desc": "בסגנון המקומות ששמרתם בטיקטוק: מאפייה ב-Sawamura, סובה ב-Kawakami-an, קפה ב-Maruyama וחנויות עיצוב מקומי.",
-        "tip": "המאפייה והקפה מפרסמים פתיחה ב-08:00 בינואר. שעות משתנות מחנות לחנות. השתמשו בחניוני Hoshino.",
-        "img": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&auto=format&fit=crop&q=80",
-        "links": [
-          [
-            "שעות המסעדות והחנויות",
-            "https://www.hoshino-area.jp/en/business-hours/"
-          ],
-          [
-            "חניה וגישה להושינו",
-            "https://www.hoshino-area.jp/en/access/"
-          ]
-        ],
-        "illustration": true
-      },
-      {
-        "id": "k_bath",
-        "name": "Hoshino Onsen Tombo-no-yu",
-        "nameHe": "אונסן טומבו-נו-יו",
-        "lat": 36.3628512,
-        "lng": 138.589123,
-        "desc": "אמבט חם אחרי ההליכה או ההחלקה, באותו אזור.",
-        "tip": "10:00–22:00, כניסה אחרונה 21:15. התעריף הרשמי ביפנית לינואר אחרי החג: 1,350 ין למבוגר. בדקו מדיניות לקעקועים.",
-        "category": "תחנה",
-        "icon": "fa-hot-tub-person",
-        "color": "sky",
-        "illustration": true,
-        "links": [
-          [
-            "Tombo-no-yu • שעות ומדיניות",
-            "https://www.hoshino-area.jp/tombo-no-yu/"
-          ]
-        ]
-      }
-    ],
-    "bannerKey": "winter",
-    "links": [
-      [
-        "חניה וגישה להושינו",
-        "https://www.hoshino-area.jp/en/access/"
-      ],
-      [
-        "שעות המסעדות והחנויות",
-        "https://www.hoshino-area.jp/en/business-hours/"
-      ]
-    ],
-    "note": "בדקו מצב שבילים ב-Picchio לפני היציאה, הורידו מפה מראש והשאירו זמן לחזור באור. דירוג AllTrails אינו בדיקת תנאי חורף."
-  },
-  {
-    "day": 19,
-    "date": "2027-01-14",
-    "label": "14.1",
-    "part": "קארואיזאווה",
-    "partId": "karuizawa",
-    "title": "שיראיטו והעיירה הישנה, או יום גיבוי",
-    "hotel": "לינה בקארואיזאווה",
-    "transit": "רכב ביום בלבד. בדקו מצב כביש האגרה בבוקר. אל תסתמכו על זמן נסיעה רגיל בכביש קפוא.",
-    "summary": "אם הכביש והשביל פתוחים: מפלים בבוקר, ואז העיירה הישנה. אם קפוא, הישארו בעיירה או חזרו לסדנת טבעת בהושינו. אפשר להחליף עם יום נעלי השלג.",
-    "spots": [
-      {
-        "id": "k_falls",
-        "name": "Shiraito Falls",
-        "nameHe": "מפלי שיראיטו: הליכה קצרה",
-        "lat": 36.410314,
-        "lng": 138.5926257,
-        "desc": "כ-200 מטר הליכה מהחניה. עצירת צילום קצרה, בלי מסלול המפלים הארוך.",
-        "tip": "כניסה וחניה חינם; כביש Shiraito Highland Way עולה 500 ין לרכב רגיל. בדקו אם הכביש פתוח והסתובבו אם השביל קפוא.",
-        "category": "תחנה",
+        "id": "n_kiyotsu",
+        "name": "Kiyotsu Gorge Tunnel of Light",
+        "nameHe": "ערוץ קיוטסו, מנהרת האור",
+        "lat": 36.9725486,
+        "lng": 138.7499481,
+        "desc": "מנהרת תצפית דרך הקניון, עם מיצב אור ומים בסופה.",
+        "tip": "בחורף 09:00–16:00, כניסה אחרונה 15:30; ייתכנו סגירות בשלג. בדקו לפני היציאה.",
+        "category": "טבע ואמנות",
         "icon": "fa-water",
         "color": "sky",
         "illustration": true,
         "links": [
           [
-            "כביש אגרה • תעריף",
-            "https://karuizawa-shw.com/en/"
+            "מנהרת קיוטסו · פתיחה בחורף",
+            "https://www.nakasato-kiyotsu.com/"
           ],
           [
-            "מצב הכביש",
-            "https://karuizawa-shw.com/condition/"
-          ],
-          [
-            "חניה",
-            "https://karuizawa-shw.com/contact/"
+            "אוטובוס תיירים מיוזאווה · בדקו תאריך",
+            "https://www.snow-country-tourism.jp/pages/6840447/activity"
           ]
         ]
       },
       {
-        "id": "k_oldtown",
-        "name": "Kyu-Karuizawa Ginza",
-        "nameHe": "גינזה הישנה: מאפיות, חנויות וצילום",
-        "lat": 36.3574618,
-        "lng": 138.63435,
-        "desc": "שיטוט בין מאפיות וחנויות מקומיות, כמו ימי השכונות ששמרתם בטיקטוק.",
-        "tip": "שעות חורף משתנות לפי חנות. חנו בחניון מוסדר והמשיכו ברגל.",
-        "category": "תחנה",
-        "icon": "fa-mug-hot",
+        "id": "n_takanoyu",
+        "name": "Matsunoyama Onsen Center Takanoyu",
+        "nameHe": "טאקאנויו, אונסן במאצונויאמה",
+        "lat": 37.0650119,
+        "lng": 138.6006393,
+        "desc": "אופציה לאמבט חם בכפר, אם הכביש פתוח ואתם רוצים להוסיף עצירה.",
+        "tip": "פתוח בדרך כלל 11:00–20:00, כניסה עד 19:30; סגור בימי חמישי שאינם חג.",
+        "category": "אונסן",
+        "icon": "fa-hot-tub-person",
         "color": "sky",
         "illustration": true,
         "links": [
           [
-            "מסלול • לשכת התיירות",
-            "https://karuizawa-kankokyokai.jp/en/course/69611/"
-          ],
-          [
-            "חניה בעיירה • אתר העירייה",
-            "https://www.town.karuizawa.lg.jp/site/kanko/15907.html"
+            "Takanoyu · לשכת התיירות",
+            "https://www.tokamachishikankou.jp/en/spot/takanoyu_en/"
           ]
         ]
       },
       {
-        "id": "k_rings",
-        "name": "CRAFY / glänta",
-        "nameHe": "סדנת הכנת טבעת",
-        "lat": 36.3593351,
-        "lng": 138.5902665,
-        "desc": "חלופה יצירתית כמו הסדנאות ששמרתם בטיקטוק, וגיבוי אם הכביש למפלים נסגר.",
-        "tip": "הטרסה מפרסמת 10:00–17:00 בימי חול בינואר. בדקו מחיר, שפה וסלוט.",
-        "category": "תחנה",
-        "icon": "fa-ring",
+        "id": "n_gala",
+        "name": "GALA Yuzawa",
+        "nameHe": "גאלה יוזאווה (חלופת סקי)",
+        "lat": 36.9507163,
+        "lng": 138.7995577,
+        "desc": "אתר סקי המחובר לתחנת GALA Yuzawa. בחרו בו במקום יום קיוטסו, לא בנוסף.",
+        "tip": "פתיחת מסלולים ומעליות לפי שלג ורוח. בדקו באתר, יחד עם הרכבת והציוד.",
+        "category": "סקי ושלג",
+        "icon": "fa-snowflake",
+        "links": [
+          [
+            "GALA · עונת החורף",
+            "https://gala.co.jp/winter/hours-pricing/?wovn=en"
+          ]
+        ],
+        "illustration": true,
+        "color": "sky"
+      }
+    ],
+    "bannerKey": "winter",
+    "links": [
+      [
+        "מנהרת קיוטסו · פתיחה בחורף",
+        "https://www.nakasato-kiyotsu.com/"
+      ],
+      [
+        "אוטובוס תיירים מיוזאווה · בדקו תאריך",
+        "https://www.snow-country-tourism.jp/pages/6840447/activity"
+      ],
+      [
+        "אוכל מקומי · לשכת התיירות",
+        "https://www.tokamachishikankou.jp/en/eat/"
+      ]
+    ],
+    "center": [
+      36.97289,
+      138.74994
+    ],
+    "note": "GALA Yuzawa היא חלופה ליום סקי, לא תחנה נוספת באותו יום. בדקו פתיחת מסלולים ומעליות."
+  },
+  {
+    "day": 18,
+    "date": "2027-01-13",
+    "label": "13.1",
+    "part": "טוקאמאצ׳י",
+    "partId": "niigata-pref",
+    "title": "יום גמיש: טוקאמאצ׳י, שלג או מלאכה",
+    "hotel": "לינה באזור הכפרי של טוקאמאצ׳י",
+    "transit": "לפי מזג האוויר: מקומות קרובים לבסיס, או יציאה נפרדת לאזור Tsubame–Sanjo אם הדרך פתוחה. בדקו את המסלול ושעות המפעל לפני שמחליטים.",
+    "summary": "יום פתוח לשלג, סובה וקפה. אפשר לבדוק הליכת נעלי שלג מודרכת ביער ביז׳ינבאיאשי, או לבחור ב-Tsubame–Sanjo אם אתם רוצים לראות איך מייצרים סכיני מטבח. MonET ו-NOHBUTAI סגורים בדרך כלל בימי רביעי.",
+    "spots": [
+      {
+        "id": "n_bijinbayashi",
+        "name": "Bijinbayashi Forest · Kyororo",
+        "nameHe": "יער ביז׳ינבאיאשי (אופציה מודרכת)",
+        "lat": 37.0997018,
+        "lng": 138.6173461,
+        "desc": "יער עצי אשור בשלג. לשכת התיירות מציעה הליכת נעלי שלג עם מדריך, שיוצאת ליד מרכז Kyororo.",
+        "tip": "בדקו תנאי שלג וזמינות עם המפעיל ומזמינים מראש. לא לצאת ליער אם הפעילות מבוטלת או הדרך חסומה.",
+        "category": "נעלי שלג",
+        "icon": "fa-person-hiking",
         "color": "sky",
         "illustration": true,
         "links": [
           [
-            "שעות המסעדות והחנויות",
-            "https://www.hoshino-area.jp/en/business-hours/"
+            "סיור נעלי שלג · לשכת התיירות",
+            "https://www.tokamachishikankou.jp/en/spot/bijinbayashi_snowshoe_experience_en/"
+          ]
+        ]
+      },
+      {
+        "id": "n_tadafusa",
+        "name": "Tadafusa Knife Factory, Sanjo",
+        "nameHe": "טאדאפוסה, מפעל סכינים (אופציה)",
+        "lat": 37.6138942,
+        "lng": 138.9448706,
+        "desc": "אפשרות לראות איך מייצרים סכיני מטבח באזור צובאמה–סנג׳ו. זהו מפעל מומלץ באזור, לא מפעל שזוהה בקליפ.",
+        "tip": "ביקור מודרך בתיאום מראש. אין סיור מוזמן בתוכנית. אל תסעו במיוחד בלי אישור מפורש של המפעל.",
+        "category": "מלאכה",
+        "icon": "fa-building",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "Tadafusa · סיור במפעל בתיאום מראש",
+            "https://www.tadafusa.com/koujoukengaku"
           ]
         ]
       }
@@ -1427,18 +1351,98 @@
     "bannerKey": "winter",
     "links": [
       [
-        "נהיגת חורף • NEXCO",
-        "https://www.c-nexco.co.jp/en/special/snow/"
+        "Tadafusa · סיור במפעל בתיאום מראש",
+        "https://www.tadafusa.com/koujoukengaku"
       ],
       [
-        "חניה בעיירה • אתר העירייה",
-        "https://www.town.karuizawa.lg.jp/site/kanko/15907.html"
+        "סיור נעלי שלג · לשכת התיירות",
+        "https://www.tokamachishikankou.jp/en/spot/bijinbayashi_snowshoe_experience_en/"
       ],
       [
-        "אזהרות מזג אוויר • JMA",
-        "https://www.data.jma.go.jp/nagano/"
+        "אוכל מקומי · לשכת התיירות",
+        "https://www.tokamachishikankou.jp/en/eat/"
       ]
-    ]
+    ],
+    "center": [
+      37.13487,
+      138.75668
+    ],
+    "note": "אין סדנה מסוימת שמזוהה בקליפ. טאדאפוסה הוא מפעל מוצע לביקור, לא עצירה ודאית או שיעור הכנה."
+  },
+  {
+    "day": 19,
+    "date": "2027-01-14",
+    "label": "14.1",
+    "part": "ניאיגטה העיר",
+    "partId": "niigata-pref",
+    "title": "ניאיגטה: דגים, סושי ובתי קפה",
+    "hotel": "לינה באזור הכפרי של טוקאמאצ׳י",
+    "transit": "יום הלוך ושוב מטוקאמאצ׳י. ברכבת אפשר לנסוע דרך Muikamachi ו-Urasa או דרך Nagaoka, לפי החיבור. בדקו גם את הרכבת האחרונה חזרה. בעיר ממשיכים ברגל או באוטובוס.",
+    "summary": "תתחילו ב-Pier Bandai ובסושי של Benkei. אחר כך בחרו בסמטת הקפה Nuttari Terrace או בארוחה בפורומאצ׳י. בוחרים אחת או שתיים מהאופציות, לא מנסים להספיק את כולן.",
+    "spots": [
+      {
+        "id": "n_pier",
+        "name": "Pier Bandai",
+        "nameHe": "שוק הנמל פייר בנדאי",
+        "lat": 37.9234166,
+        "lng": 139.061453,
+        "desc": "שוק נמל של דגים, מאכלי ים ומוצרים מקומיים; Benkei נמצא בתוך המתחם.",
+        "tip": "שעות משתנות בין הדוכנים. ראו גם את אפשרויות האוכל במפה.",
+        "category": "שוק אוכל",
+        "icon": "fa-fish",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "Pier Bandai · מדריך השוק",
+            "https://niigata-kankou.or.jp/spot/detail_10111.html"
+          ]
+        ]
+      },
+      {
+        "id": "n_nuttari",
+        "name": "Nuttari Terrace",
+        "nameHe": "נוטארי טראס",
+        "lat": 37.9205314,
+        "lng": 139.0702137,
+        "desc": "רחוב מסחרי קטן במבנים ישנים עם בתי קפה, חנויות ומאפיות.",
+        "tip": "בדקו את שעות החנויות בנפרד. אפשר לבחור בפורומאצ׳י במקום.",
+        "category": "שיטוט וקפה",
+        "icon": "fa-mug-hot",
+        "color": "sky",
+        "illustration": true,
+        "links": [
+          [
+            "Nuttari Terrace · מדריך הרחוב",
+            "https://niigata-kankou.or.jp/spot/detail_44394.html"
+          ]
+        ]
+      }
+    ],
+    "bannerKey": "winter",
+    "links": [
+      [
+        "Pier Bandai · מדריך השוק",
+        "https://niigata-kankou.or.jp/spot/detail_10111.html"
+      ],
+      [
+        "Nuttari Terrace · מדריך הרחוב",
+        "https://niigata-kankou.or.jp/spot/detail_44394.html"
+      ],
+      [
+        "Hokuhoku Line · לוח רכבות",
+        "https://hokuhoku-line.jp/pdf/2026jikoku.pdf"
+      ],
+      [
+        "ניאיגטה: שינקנסן דרומה · ימי חול",
+        "https://timetables.jreast.co.jp/en/2612/timetable/tt1137/1137010.html"
+      ]
+    ],
+    "center": [
+      37.919,
+      139.063
+    ],
+    "note": "טיול יום, לא לינה בניאיגטה. אם הרכבות או הכבישים משובשים בגלל שלג, דחו את היציאה ובחרו משהו קרוב לבסיס. ב-Benkei הסניף שבשוק סגור בדרך כלל ברביעי, ולכן היום הזה בחמישי."
   },
   {
     "day": 20,
@@ -1448,14 +1452,18 @@
     "partId": "tokyo2",
     "title": "חזרה לטוקיו, בלי לו״ז",
     "hotel": "לינה בטוקיו",
-    "transit": "החזרה בסניף שקבעתם, ואז Hokuriku Shinkansen לטוקיו.",
-    "summary": "מחזירים את הרכב וחוזרים לטוקיו. יתר היום פתוח.",
+    "transit": "מחזירים רכב, אם נשכר, בסניף ההחזרה שנקבע. מטוקאמאצ׳י נוסעים ב-Hokuhoku ליוזאווה, ואז Joetsu Shinkansen לטוקיו. בדקו את שעות החיבור ביום הנסיעה.",
+    "summary": "חוזרים מבסיס טוקאמאצ׳י לטוקיו. יתר היום נשאר פתוח. אם לא הספקתם אמנות ביום ההגעה, אפשר לשקול עצירה קצרה בבוקר במאצודאי, רק אם החיבורים מסתדרים.",
     "spots": [],
     "bannerKey": "banner_tokyo",
     "links": [
       [
-        "Hokuriku Shinkansen • JR East",
-        "https://timetables.jreast.co.jp/en/timetable/list0518.html"
+        "Hokuhoku Line · לוח רכבות",
+        "https://hokuhoku-line.jp/pdf/2026jikoku.pdf"
+      ],
+      [
+        "Joetsu Shinkansen · JR East",
+        "https://timetables.jreast.co.jp/en/2612/timetable/tt0285/0285030.html"
       ]
     ],
     "center": [
@@ -1513,7 +1521,7 @@
     "title": "טקאיאמה מאוסאקה",
     "hotel": "ללא שינוי בלינות",
     "transit": "עדיף משין-אוסאקה לנאגויה בשינקנסן ואז Limited Express Hida, כ-3.5–4 שעות לכיוון. כוונו להגעה עד 11:15 לשוק. Hida 25 הישירה יוצאת מאוסאקה סביב 07:58 ומגיעה סביב 12:14, אחרי השוק. דוגמת חזרה: Hida סביב 16:33 לנאגויה ומשם שינקנסן. שעות לדוגמה, לא זמינות מאומתת ל-30.12.",
-    "summary": "חלופה אופציונלית ליום אוסאקה ב-30.12, בלי שינוי בלינות. קיוטו מעט קרובה יותר אבל יש בה רק יום מלא אחד. טוקיו רחוקה יותר, ומקארואיזאווה עדיף לא לנהוג בכבישים ההרריים בחורף. זה יום רכבות ארוך; לא לשלב את שיראקאווה-גו.",
+    "summary": "חלופה אופציונלית ליום אוסאקה ב-30.12, בלי שינוי בלינות. קיוטו מעט קרובה יותר אבל יש בה רק יום מלא אחד. טוקיו רחוקה יותר. זה יום רכבות ארוך; לא לשלב את שיראקאווה-גו.",
     "spots": [
       {
         "id": "t_station",

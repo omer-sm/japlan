@@ -760,6 +760,33 @@
         ]
       ],
       "group": "תכנון, לינה ותחבורה"
+    },
+    {
+      "name": "Sado Island",
+      "desc": "רעיון נפרד ללילה באי, לא חלק מהימים המתוכננים. בדקו מעבורות ומזג אוויר.",
+      "tt": [
+        [
+          "99",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7716734103290187015"
+        ]
+      ],
+      "url": "https://www.sadokisen.co.jp/en/reservation/timetables/",
+      "siteLabel": "Sado Kisen · לוח מעבורות",
+      "group": "רעיונות נוספים בניאיגטה ובסביבה"
+    },
+    {
+      "name": "Sado Kisen Niigata Ferry Terminal",
+      "desc": "נקודת מעבורת לביקור נפרד בסאדו. הרציף המסוים אינו תחנה מזוהה בקליפ.",
+      "group": "רעיונות נוספים בניאיגטה ובסביבה",
+      "url": "https://www.google.com/maps/search/?api=1&query=Sado-kisen+Terminal&query_place_id=ChIJYRHDkRvK9F8RjQA2Vc5BLuE",
+      "siteLabel": "רציף ניאיגטה ב-Google Maps"
+    },
+    {
+      "name": "Sado Kisen Ryotsu Port Terminal",
+      "desc": "נקודת מעבורת לביקור נפרד בסאדו. הרציף המסוים אינו תחנה מזוהה בקליפ.",
+      "group": "רעיונות נוספים בניאיגטה ובסביבה",
+      "url": "https://www.google.com/maps/search/?api=1&query=Sado+Kisen+Ryotsu+Port+Terminal&query_place_id=ChIJd9B8ZVlc818RTxvciDzNqhY",
+      "siteLabel": "רציף ריוטסו, סאדו ב-Google Maps"
     }
   ],
   "2": [
@@ -3185,6 +3212,154 @@
           "https://www.tiktok.com/@chrisandflo/video/7620509099079290142"
         ]
       ]
+    }
+  ],
+  "16": [
+    {
+      "name": "Ponshukan · Echigo-Yuzawa Station",
+      "desc": "טעימת סאקה בקונקשן ארוך ביוזאווה, לא בסניף של ניאיגטה.",
+      "tt": [
+        [
+          "99",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7716734103290187015"
+        ]
+      ],
+      "url": "https://ponshukan.com/en/yuzawa/",
+      "siteLabel": "Ponshukan יוזאווה · אתר רשמי"
+    }
+  ],
+  "17": [
+    {
+      "name": "Kiyotsu Gorge · Tunnel of Light",
+      "desc": "מנהרת תצפית; בדקו פתיחה ודרישות רכב בחורף.",
+      "tt": [
+        [
+          "99",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7716734103290187015"
+        ]
+      ],
+      "url": "https://www.nakasato-kiyotsu.com/",
+      "siteLabel": "מנהרת קיוטסו · פתיחה בחורף"
+    },
+    {
+      "name": "GALA Yuzawa",
+      "desc": "סקי או ביקור באתר השלג כחלופה ליום קיוטסו, לפי פתיחה.",
+      "tt": [
+        [
+          "99",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7716734103290187015"
+        ]
+      ],
+      "url": "https://gala.co.jp/winter/hours-pricing/?wovn=en",
+      "siteLabel": "GALA Yuzawa · עונת החורף"
+    }
+  ],
+  "18": [
+    {
+      "name": "Tsubame–Sanjo",
+      "desc": "אזור ייצור סכינים; לא מזוהה סדנה מסוימת בסרטון.",
+      "tt": [
+        [
+          "99",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7716734103290187015"
+        ]
+      ],
+      "url": "https://www.tadafusa.com/koujoukengaku",
+      "siteLabel": "Tadafusa · סיור במפעל בתיאום מראש"
+    }
+  ],
+  "19": [
+    {
+      "name": "Niigata City · Pier Bandai",
+      "desc": "שוק דגים בניאיגטה. יש בו גם את הסניף של Sado Benkei.",
+      "tt": [
+        [
+          "99",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7716734103290187015"
+        ],
+        [
+          "100",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7718041961000701204"
+        ]
+      ],
+      "url": "https://niigata-kankou.or.jp/spot/detail_10111.html",
+      "siteLabel": "Pier Bandai · מדריך השוק"
+    },
+    {
+      "name": "Tonkatsu Masachan",
+      "desc": "טרֶה־קאצו: שניצל יפני ברוטב סויה על אורז. זהו סניף מוצע; הסרטון לא מזהה סניף.",
+      "tt": [
+        [
+          "100",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7718041961000701204"
+        ]
+      ],
+      "url": "https://www.masachan.co.jp/masachan/nuttari/",
+      "siteLabel": "אתר ומידע"
+    },
+    {
+      "name": "Toyoko",
+      "desc": "ראמן מיסו עשיר. זהו סניף מוצע; הסרטון לא מזהה סניף.",
+      "tt": [
+        [
+          "100",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7718041961000701204"
+        ]
+      ],
+      "url": "https://025.teny.co.jp/gourmet/special_ramen/Niigata-ramen-5-RamenToyokoSasaguchi",
+      "siteLabel": "אתר ומידע"
+    },
+    {
+      "name": "Sanpoutei",
+      "desc": "ראמן מאפו־טופו. זהו סניף מוצע שמגיש את המנה, לא סניף מזוהה בקליפ.",
+      "tt": [
+        [
+          "100",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7718041961000701204"
+        ]
+      ],
+      "url": "https://tjniigata.jp/gourmet/201905_sanpotei_arbilex/",
+      "siteLabel": "אתר ומידע"
+    },
+    {
+      "name": "Ebi no Hige · Furumachi",
+      "desc": "איזקאיה של פירות ים וסאקה מקומיים בפורומאצ׳י, מתאימה לארוחת ערב.",
+      "tt": [
+        [
+          "100",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7718041961000701204"
+        ]
+      ],
+      "url": "https://www.yonekura-group.jp/shop/ebinohige/menu.html",
+      "siteLabel": "אתר ומידע"
+    },
+    {
+      "name": "Kyodai Zushi",
+      "desc": "סושייה עם דלפק קטן בפורומאצ׳י.",
+      "tt": [
+        [
+          "100",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7718041961000701204"
+        ]
+      ],
+      "url": "https://niigata-kankou.or.jp/gastronomy-award/award/detail_51404.html",
+      "siteLabel": "אתר ומידע"
+    },
+    {
+      "name": "Sado Benkei · Pier Bandai",
+      "desc": "סושי מסוע בשוק פייר בנדאי. הסניף שנזכר בשני הקליפים.",
+      "tt": [
+        [
+          "99",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7716734103290187015"
+        ],
+        [
+          "100",
+          "https://www.tiktok.com/@hiro_no_tabi/video/7718041961000701204"
+        ]
+      ],
+      "url": "https://www.nvcb.or.jp/feature/benkei",
+      "siteLabel": "אתר ומידע"
     }
   ]
 }

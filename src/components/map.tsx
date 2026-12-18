@@ -1,6 +1,7 @@
 import { component$, noSerialize, useSignal, useVisibleTask$, type NoSerialize } from '@builder.io/qwik';
 import type { MapPlace } from '../data/cards';
 import { Icon } from './icon';
+import { sharedMap } from '../data/shared-map';
 import type { createMap } from './map-client';
 export interface MapTarget {id:string;version:number}
 export const MapPanel=component$((props:{places:MapPlace[]; context:string; title:string; center:[number,number]; target:MapTarget;enabled:boolean})=>{
@@ -58,6 +59,7 @@ export const MapPanel=component$((props:{places:MapPlace[]; context:string; titl
         {!overview&&<span><i class="map-legend-dot" aria-hidden="true"/> תחנות</span>}
         <span><i class="map-legend-dot food" aria-hidden="true"/> אוכל וקפה לבחירה</span>
         <bdi class="map-count">{props.places.length} נק׳</bdi>
+        {sharedMap&&<a href="#shared-map"><bdi>My Maps</bdi></a>}
       </div>
       <p class="map-notice" role="status">{locationMessage}</p>
       {tiles.value==='error'&&<p class="map-notice" role="status">מפת הרקע לא זמינה. הסמנים וקישורי הניווט עדיין נגישים.</p>}

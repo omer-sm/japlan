@@ -2,6 +2,7 @@ import { component$, type QRL } from '@builder.io/qwik';
 import { bannerFor, mapsLink, photoFor, tiktoks, leftoverGroups, tips, type Day, type Link, type Spot, type TikTok } from '../data';
 import { displayDate, readings, temp, type WeatherRows } from '../data/weather';
 import { Icon } from './icon';
+import { sharedMap } from '../data/shared-map';
 
 export const Links = component$(({items}:{items?:Link[]})=>items?.length ? <ul class="link-list">{items.map(([label,url])=><li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{label}</a></li>)}</ul>:null);
 
@@ -12,12 +13,13 @@ export const Weather = component$(({day,live,today}:{day:number;live:WeatherRows
     <h3><Icon name="fa-cloud-sun"/> מזג אוויר <bdi>{displayDate(w.date)}</bdi></h3>
     <div class="weather-grid">{w.places.map(p=><div class="reading" key={p.site}>
       <div class="reading-head"><strong>{p.place}</strong><bdi class="temps">{temp(p.lo)}° / {temp(p.hi)}°C</bdi></div>
-      <div class="source-kind">{p.issued ? <>{p.archived?'תחזית שמורה':'תחזית'} · <bdi>{displayDate(p.issued)}</bdi></> : 'טיפוסי לתאריך · 10 חורפים'}</div>
+      <div class="source-kind">{p.issued ? <>{p.archived?'תחזית שמורה':'תחזית'} · <bdi>{displayDate(p.issued)}</bdi></> : p.normal ? <>ממוצע לתאריך · <a href={p.normal} target="_blank" rel="noopener noreferrer">JMA</a> <bdi>1991–2020</bdi></> : 'טיפוסי לתאריך · 10 חורפים'}</div>
+      {p.normalDepth!==undefined && <p class="forecast-detail">עומק שלג מרבי יומי ממוצע: <bdi>{p.normalDepth}</bdi> ס״מ · לא תחזית</p>}
       {p.condition && <span class="forecast-detail"><Icon name={p.icon}/> {p.condition}</span>}
       {p.details.length>0 && <p class="forecast-detail">{p.details.join(' · ')}</p>}
     </div>)}</div>
     {w.mountain && <p class="mountain-note">נתוני העיירה אינם תנאי המסלול, הכביש או כמות שלג בשטח. בדקו עם המדריך או המפעיל לפני היציאה.</p>}
-    <p class="source">מקור: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>
+    {w.places.some(p=>!p.normal)&&<p class="source">מקור: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>}
   </section>;
 });
 
@@ -69,7 +71,7 @@ export const TikTokList = component$(({rows}:{rows:TikTok[]})=><ul class="tt-lis
 export const TikTokDay = component$(({day}:{day:number})=>{
  const rows=tiktoks[day]; if (!rows?.length) return null;
  return <details class="panel disclosure tiktok-day" open={rows.length<=4}><summary><span>רעיונות מטיקטוק ליום הזה <bdi class="count">{rows.length}</bdi></span><Icon name="fa-chevron-down"/></summary>
-   <div class="disclosure-body"><p class="muted">אפשרויות לפי האזור, לא תחנות חובה. הקישורים מובילים לפוסטים המקוריים; המספרים לפי סדר התמלולים.</p><TikTokList rows={rows}/><a href="#tiktok-leftovers">לכל הרעיונות שלא שובצו ולטיפים</a></div>
+   <div class="disclosure-body"><p class="muted">אפשרויות לפי האזור, לא תחנות חובה. הקישורים מובילים לפוסטים המקוריים; המספרים עוזרים לזהות כל סרטון.</p><TikTokList rows={rows}/><a href="#tiktok-leftovers">לכל הרעיונות שלא שובצו ולטיפים</a></div>
  </details>;
 });
 export const TikTokLeftovers = component$(()=><section id="tiktok-leftovers" class="panel extra-section" aria-labelledby="tiktok-heading">
@@ -78,3 +80,9 @@ export const TikTokLeftovers = component$(()=><section id="tiktok-leftovers" cla
   {leftoverGroups().map(([name,rows])=><details key={name} class="disclosure"><summary><span>{name} <bdi class="count">{rows.length}</bdi></span><Icon name="fa-chevron-down"/></summary><div class="disclosure-body"><TikTokList rows={rows}/></div></details>)}
 </section>);
 export const TipsList = component$(()=><div class="tips-list">{tips.map(t=><section key={t.title} class="note"><Icon name={t.icon}/><div><h3>{t.title}</h3>{t.content.length>1?<ul>{t.content.map(p=><li key={p}>{p}</li>)}</ul>:<p>{t.content[0]}</p>}</div></section>)}</div>);
+
+export const SharedMapLink = component$(({offline=false}:{offline?:boolean})=>sharedMap ? <section class="panel extra-section" id="shared-map" aria-labelledby="shared-map-heading">
+  <h2 id="shared-map-heading"><Icon name="fa-map-location-dot"/> נקודות שמורות ב-My Maps</h2>
+  <p>עותק לצפייה בלבד. הסימונים לא מסתנכרנים אוטומטית עם המפה המקורית.</p>
+  <p><a href={sharedMap.viewer} class="btn" target="_blank" rel="noopener noreferrer"><Icon name="fa-map-location-dot"/> {offline?'פתיחת My Maps כשיש אינטרנט':'פתיחת My Maps'}</a></p>
+</section> : null);

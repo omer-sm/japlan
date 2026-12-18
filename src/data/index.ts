@@ -25,7 +25,7 @@ export const photoFor = (spot:Spot) => {
   return asset(banners.banner_fuji);
 };
 export const bannerFor = (day:Day) => day.bannerKey === 'winter' ? undefined : asset(banners[day.bannerKey] || banners.banner_fuji);
-export const regions = [['all','כל המסלול',''],['kyoto','קיוטו','27–29.12'],['osaka','אוסאקה','29.12–2.1'],['tokyo1','טוקיו','2–11.1'],['karuizawa','קארואיזאווה','11–15.1'],['tokyo2','טוקיו פתוח','15–17.1'],['options','טקאיאמה וחלופות','']] as const;
+export const regions = [['all','כל המסלול',''],['kyoto','קיוטו','27–29.12'],['osaka','אוסאקה','29.12–2.1'],['tokyo1','טוקיו','2–11.1'],['niigata-pref','טוקאמאצ׳י וניאיגטה','11–15.1'],['tokyo2','טוקיו פתוח','15–17.1'],['options','טקאיאמה וחלופות','']] as const;
 export const regionDays = (region:string) => region === 'all' ? dates : trip.filter(d=>d.partId===region || d.regionAlias===region);
 export const mapsLink = (spot:Spot) => `https://www.google.com/maps/dir/?api=1&destination=${spot.lat},${spot.lng}`;
 export const leftoverGroups = () => {

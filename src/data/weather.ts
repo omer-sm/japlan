@@ -5,6 +5,8 @@ export const sites = data.sites as unknown as Record<string,[string,number,numbe
 const dayData = data.days as unknown as Record<string,[string,string[]]>;
 const snapshot = data.snapshot as unknown as WeatherRows;
 const typical = data.typical as unknown as Record<string,[number,number]>;
+const normals = data.normals as Record<string,{url:string;depth:Record<string,number>}>;
+const snowSites = new Set(['tokamachi','takayama']);
 export const jstToday = () => new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 export const displayDate = (s:string) => s.split('-').reverse().join('.');
 const finite = (x:unknown): x is number => typeof x === 'number' && Number.isFinite(x);
@@ -24,17 +26,18 @@ export function readings(day:number, live:WeatherRows, today:string) {
   const entry=dayData[day];
   if (!entry) return undefined;
   const [date,places]=entry;
-  return {date, mountain:places.some(p=>p==='karuizawa'||p==='takayama'), places:places.map(site=>{
+  return {date, mountain:places.some(p=>snowSites.has(p)), places:places.map(site=>{
     const key=`${site}:${date}`, row=live[key]||snapshot[key];
     const [lo,hi]=row ? [row[1],row[2]] : typical[key];
     const [condition,icon]=weatherSymbol(row?.[3]);
-    return {site,place:sites[site][0],lo,hi,condition,icon,issued:row?.[0],archived:!!row&&row[0]<today,
+    const normal=!row?normals[site]:undefined;
+    return {site,place:sites[site][0],lo,hi,condition,icon,normal:normal?.url,normalDepth:normal?.depth[date],issued:row?.[0],archived:!!row&&row[0]<today,
       details:row?[finite(row[4])?`סיכוי למשקעים עד ${Math.round(row[4])}%`:'',finite(row[5])&&row[5]>=0.1?`שלג חדש ${row[5].toFixed(1)} ס״מ`:'',finite(row[6])?`עומק שלג בעיירה (מודל): ${Math.round(row[6]*100)} ס״מ`:''].filter(Boolean):[]};
   })};
 }
 interface Forecast { daily?: { time?:string[]; temperature_2m_min?:number[]; temperature_2m_max?:number[]; weather_code?:number[]; precipitation_probability_max?:number[]; snowfall_sum?:number[] }; hourly?: { time?:string[]; snow_depth?:number[] } }
 export async function refreshWeather(today:string):Promise<WeatherRows> {
-  const cacheKey='japlan-weather-jst-v1';
+  const cacheKey='japlan-weather-jst-v2';
   if (today>'2027-01-17') return {};
   const locations=Object.entries(sites);
   let results:Forecast[]|undefined;
@@ -56,7 +59,7 @@ export async function refreshWeather(today:string):Promise<WeatherRows> {
     daily?.time?.forEach((date,j)=>{
       const k=`${site}:${date}`,low=daily.temperature_2m_min?.[j],high=daily.temperature_2m_max?.[j];
       if (!typical[k]||!finite(low)||!finite(high)) return;
-      const depth=(site==='karuizawa'||site==='takayama')&&hourly?.time?hourly.snow_depth?.[hourly.time.indexOf(`${date}T12:00`)]:null;
+      const depth=snowSites.has(site)&&hourly?.time?hourly.snow_depth?.[hourly.time.indexOf(`${date}T12:00`)]:null;
       out[k]=[today,low,high,daily.weather_code?.[j],daily.precipitation_probability_max?.[j],daily.snowfall_sum?.[j],depth];
     });
   }

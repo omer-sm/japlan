@@ -190,42 +190,6 @@
     "navQuery": "Sushi Sake Sakana Sugidama Shin-Okubo, Japan"
   },
   {
-    "id": "meal-karuizawa-kawakami",
-    "name": "Sekirei Bashi Kawakami An",
-    "nameHe": "קאוואקאמי־אן",
-    "lat": 36.3597305,
-    "lng": 138.5905433,
-    "desc": "מסעדת סובה בהארונירה טראס.",
-    "tip": "",
-    "category": "מסעדה",
-    "icon": "fa-utensils",
-    "color": "green",
-    "kind": "restaurant",
-    "areas": [
-      "karuizawa"
-    ],
-    "source": "https://tabelog.com/en/nagano/A2003/A200301/20009457/",
-    "navQuery": "Sekirei Bashi Kawakami An, Japan"
-  },
-  {
-    "id": "meal-karuizawa-maruyama",
-    "name": "Maruyama Coffee Harunire Terrace",
-    "nameHe": "מארויאמה קופי",
-    "lat": 36.3594704,
-    "lng": 138.5904504,
-    "desc": "בית קפה בהארונירה טראס.",
-    "tip": "",
-    "category": "בית קפה",
-    "icon": "fa-mug-hot",
-    "color": "green",
-    "kind": "cafe",
-    "areas": [
-      "karuizawa"
-    ],
-    "source": "https://tabelog.com/en/nagano/A2003/A200301/20009458/",
-    "navQuery": "Maruyama Coffee Harunire Terrace, Japan"
-  },
-  {
     "id": "meal-nakano-aoba",
     "name": "Aoba Nakano Honten",
     "nameHe": "אאובה נאקנו",
@@ -618,5 +582,143 @@
       15,
       "Katsudon-ya Zuicho"
     ]
+  },
+  {
+    "id": "meal-niigata-benkei",
+    "name": "Sado Benkei, Pier Bandai",
+    "nameHe": "סאדו בנקיי, פייר בנדאי",
+    "lat": 37.9232175,
+    "lng": 139.0609674,
+    "desc": "סושי מסוע בשוק פייר בנדאי. הסניף שנזכר בשני הקליפים.",
+    "tip": "סגור בדרך כלל ברביעי; בדקו פתיחה והיערכו לתור.",
+    "category": "מסעדה",
+    "icon": "fa-fish",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "niigata"
+    ],
+    "source": "https://www.nvcb.or.jp/feature/benkei",
+    "clip": [
+      19,
+      "Sado Benkei · Pier Bandai"
+    ],
+    "navQuery": "Sado Benkei, Pier Bandai, Niigata, Japan",
+    "placeId": "ChIJ8-a5RfXJ9F8RbkPD7zRgbpA"
+  },
+  {
+    "id": "meal-niigata-masachan",
+    "name": "Tonkatsu Masachan, Nuttari Honten",
+    "nameHe": "טונקאצו מסאצ׳אן, נוטארי",
+    "lat": 37.9245214,
+    "lng": 139.0660486,
+    "desc": "טרֶה־קאצו: שניצל יפני ברוטב סויה על אורז. זהו סניף מוצע; הסרטון לא מזהה סניף.",
+    "tip": "הסניף נסגר בדרך כלל ביום שני או ביום שלישי שאחרי חג ביום שני.",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "niigata"
+    ],
+    "source": "https://www.masachan.co.jp/masachan/nuttari/",
+    "clip": [
+      19,
+      "Tonkatsu Masachan"
+    ],
+    "navQuery": "Tonkatsu Masachan, Nuttari Honten, Niigata, Japan",
+    "placeId": "ChIJc73v2CHK9F8R8jHg18JADcw"
+  },
+  {
+    "id": "meal-niigata-toyoko",
+    "name": "Ramen Toyoko, Sasaguchi",
+    "nameHe": "ראמן טויוקו, ססאגוצ׳י",
+    "lat": 37.9076039,
+    "lng": 139.0650638,
+    "desc": "ראמן מיסו עשיר. זהו סניף מוצע; הסרטון לא מזהה סניף.",
+    "tip": "בדקו שעות לפני הגעה.",
+    "category": "מסעדה",
+    "icon": "fa-bowl-rice",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "niigata"
+    ],
+    "source": "https://025.teny.co.jp/gourmet/special_ramen/Niigata-ramen-5-RamenToyokoSasaguchi",
+    "clip": [
+      19,
+      "Toyoko"
+    ],
+    "navQuery": "Ramen Toyoko, Sasaguchi, Niigata, Japan",
+    "placeId": "ChIJ05HMzp3J9F8RFAMVd4AiNAM"
+  },
+  {
+    "id": "meal-niigata-sanpoutei",
+    "name": "Sanpoutei, Akamichi Nishikimachi",
+    "nameHe": "סאנפוטיי, אקאמיצ׳י",
+    "lat": 37.9379084,
+    "lng": 139.0879216,
+    "desc": "ראמן מאפו־טופו. זהו סניף מוצע שמגיש את המנה, לא סניף מזוהה בקליפ.",
+    "tip": "רחוק יותר מהשוק ומאזור התחנה; לא חובה לשלב ביום העיר.",
+    "category": "מסעדה",
+    "icon": "fa-bowl-rice",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "niigata"
+    ],
+    "source": "https://tjniigata.jp/gourmet/201905_sanpotei_arbilex/",
+    "clip": [
+      19,
+      "Sanpoutei"
+    ],
+    "navQuery": "Sanpoutei, Akamichi Nishikimachi, Niigata, Japan",
+    "placeId": "ChIJ29jUx2jK9F8RZDTH-zk2wqk"
+  },
+  {
+    "id": "meal-niigata-ebi",
+    "name": "Ebi no Hige, Furumachi",
+    "nameHe": "אבי נו היגה, פורומאצ׳י",
+    "lat": 37.9237563,
+    "lng": 139.0456904,
+    "desc": "איזקאיה של פירות ים וסאקה מקומיים בפורומאצ׳י, מתאימה לארוחת ערב.",
+    "tip": "בדקו שעות וזמינות לפני הנסיעה.",
+    "category": "מסעדה",
+    "icon": "fa-fish",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "niigata"
+    ],
+    "source": "https://www.yonekura-group.jp/shop/ebinohige/menu.html",
+    "clip": [
+      19,
+      "Ebi no Hige · Furumachi"
+    ],
+    "navQuery": "Ebi no Hige, Furumachi, Niigata, Japan",
+    "placeId": "ChIJr4d9R_DJ9F8RJAYtEtCeqtE"
+  },
+  {
+    "id": "meal-niigata-kyodai",
+    "name": "Kyodai Zushi, Furumachi",
+    "nameHe": "קיודאי זושי, פורומאצ׳י",
+    "lat": 37.9237058,
+    "lng": 139.0458642,
+    "desc": "סושייה עם דלפק קטן בפורומאצ׳י.",
+    "tip": "אל תבנו על מקום בלי בדיקת הזמנה מראש.",
+    "category": "מסעדה",
+    "icon": "fa-fish",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "niigata"
+    ],
+    "source": "https://niigata-kankou.or.jp/gastronomy-award/award/detail_51404.html",
+    "clip": [
+      19,
+      "Kyodai Zushi"
+    ],
+    "navQuery": "Kyodai Zushi, Furumachi, Niigata, Japan",
+    "placeId": "ChIJZ62Fd_rJ9F8RcoUPJiNzHM0"
   }
 ]
