@@ -1,1 +1,0 @@
-import{_ as s}from"./q-DVYDSGns.js";import{g as o,a as t}from"./q-D1VegXnW.js";const r=[["cards","כרטיסיות","fa-list-ul"],["split","משולב","fa-table-columns"],["map","מפה","fa-map-location-dot"]],m="(min-width: 64rem)",e=o(t(()=>s(()=>import("./q-DTLmQebS.js").then(a=>a.a),[]),"s_oRRf0rqiPD4"));export{e as A,m as p,r as v};

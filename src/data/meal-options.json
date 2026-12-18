@@ -1,0 +1,622 @@
+[
+  {
+    "id": "meal-kyoto-owariya",
+    "name": "Honke Owariya Honten",
+    "nameHe": "הונקה אוואריה",
+    "lat": 35.0127722,
+    "lng": 135.760157,
+    "desc": "מסעדת סובה ליד קראסומה אויקה.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "kyoto"
+    ],
+    "source": "https://tabelog.com/en/kyoto/A2601/A260202/26000657/",
+    "navQuery": "Honke Owariya Honten, Japan"
+  },
+  {
+    "id": "meal-kyoto-hatoya",
+    "name": "Hatoya Ryoyousha Kiyomizu",
+    "nameHe": "האטויה קיומיזו",
+    "lat": 34.9992045,
+    "lng": 135.7783062,
+    "desc": "מאצ׳ה וקינוחים בהיגאשיאמה.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "kyoto"
+    ],
+    "source": "https://tabelog.com/en/kyoto/A2601/A260301/26041959/",
+    "navQuery": "Hatoya Ryoyousha Kiyomizu, Japan",
+    "clip": [
+      3,
+      "Hatoya Kiyomizu"
+    ]
+  },
+  {
+    "id": "meal-osaka-rikimaru",
+    "name": "Yakiniku Rikimaru Nanba Dotonbori",
+    "nameHe": "יאקיניקו ריקימארו",
+    "lat": 34.6686146,
+    "lng": 135.5011683,
+    "desc": "גריל יפני בסניף דוטונבורי.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "osaka"
+    ],
+    "source": "https://tabelog.com/en/osaka/A2701/A270202/27129032/",
+    "navQuery": "Yakiniku Rikimaru Nanba Dotonbori, Japan",
+    "clip": [
+      4,
+      "Yakiniku Rikimaru"
+    ]
+  },
+  {
+    "id": "meal-osaka-matcha",
+    "name": "Matcha d’or 587",
+    "nameHe": "מאצ׳ה ד׳אור 587",
+    "lat": 34.6641212,
+    "lng": 135.5056661,
+    "desc": "קפה וקינוחי מאצ׳ה ליד ניפונבאשי.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "osaka"
+    ],
+    "source": "https://tabelog.com/en/osaka/A2701/A270202/27150587/",
+    "navQuery": "Matcha d’or 587, Japan",
+    "clip": [
+      4,
+      "Matcha d’or 587"
+    ]
+  },
+  {
+    "id": "meal-asakusa-benizuru",
+    "name": "Benizuru",
+    "nameHe": "בניזורו",
+    "lat": 35.7119129,
+    "lng": 139.7918912,
+    "desc": "בית קפה לפנקייקים באסאקוסה.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "asakusa"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1311/A131102/13211986/",
+    "navQuery": "Benizuru, Japan",
+    "clip": [
+      8,
+      "Benitsuru"
+    ]
+  },
+  {
+    "id": "meal-shibuya-hikiniku",
+    "name": "Hikiniku to Kome Shibuya",
+    "nameHe": "היקיניקו טו קומה",
+    "lat": 35.6593191,
+    "lng": 139.6975634,
+    "desc": "קציצות גריל עם אורז בסניף שיבויה.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "shibuya"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1303/A130301/13257261/",
+    "navQuery": "Hikiniku to Kome Shibuya, Japan",
+    "clip": [
+      15,
+      "Hikiniku to Come, Shibuya"
+    ]
+  },
+  {
+    "id": "meal-shibuya-whiteglass",
+    "name": "White Glass Coffee Shibuya",
+    "nameHe": "ווייט גלאס קופי",
+    "lat": 35.6558853,
+    "lng": 139.6997768,
+    "desc": "קפה וקינוחים בשיבויה.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "shibuya"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1303/A130301/13230465/",
+    "navQuery": "White Glass Coffee Shibuya, Japan",
+    "clip": [
+      15,
+      "White Glass Coffee"
+    ]
+  },
+  {
+    "id": "meal-shinjuku-2d",
+    "name": "2D Cafe Shin-Okubo",
+    "nameHe": "קפה 2D",
+    "lat": 35.7001599,
+    "lng": 139.7007154,
+    "desc": "בית קפה בעיצוב שחור־לבן בשין־אוקובו.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "shinjuku"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1304/A130404/13237717/",
+    "navQuery": "2D Cafe Shin-Okubo, Japan",
+    "clip": [
+      13,
+      "2D Cafe בשין־אוקובו"
+    ]
+  },
+  {
+    "id": "meal-shinjuku-sugidama",
+    "name": "Sushi Sake Sakana Sugidama Shin-Okubo",
+    "nameHe": "סוגידאמה שין־אוקובו",
+    "lat": 35.7009019,
+    "lng": 139.7008807,
+    "desc": "איזקאיה עם סושי וסאקה בשין־אוקובו.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "shinjuku"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1304/A130404/13326454/",
+    "navQuery": "Sushi Sake Sakana Sugidama Shin-Okubo, Japan"
+  },
+  {
+    "id": "meal-karuizawa-kawakami",
+    "name": "Sekirei Bashi Kawakami An",
+    "nameHe": "קאוואקאמי־אן",
+    "lat": 36.3597305,
+    "lng": 138.5905433,
+    "desc": "מסעדת סובה בהארונירה טראס.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "karuizawa"
+    ],
+    "source": "https://tabelog.com/en/nagano/A2003/A200301/20009457/",
+    "navQuery": "Sekirei Bashi Kawakami An, Japan"
+  },
+  {
+    "id": "meal-karuizawa-maruyama",
+    "name": "Maruyama Coffee Harunire Terrace",
+    "nameHe": "מארויאמה קופי",
+    "lat": 36.3594704,
+    "lng": 138.5904504,
+    "desc": "בית קפה בהארונירה טראס.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "karuizawa"
+    ],
+    "source": "https://tabelog.com/en/nagano/A2003/A200301/20009458/",
+    "navQuery": "Maruyama Coffee Harunire Terrace, Japan"
+  },
+  {
+    "id": "meal-nakano-aoba",
+    "name": "Aoba Nakano Honten",
+    "nameHe": "אאובה נאקנו",
+    "lat": 35.7080017,
+    "lng": 139.6664795,
+    "desc": "סניף הדגל של ראמן אאובה בנאקנו.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "nakano"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1319/A131902/13001092/",
+    "navQuery": "Aoba Nakano Honten, Japan"
+  },
+  {
+    "id": "meal-nakano-muto",
+    "name": "MUTO Coffee Roastery Nakano",
+    "nameHe": "מוטו קופי",
+    "lat": 35.7046125,
+    "lng": 139.66467,
+    "desc": "בית קפה וקליית קפה בנאקנו.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "nakano"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1319/A131902/13173656/",
+    "navQuery": "MUTO Coffee Roastery Nakano, Japan"
+  },
+  {
+    "id": "meal-odaiba-kuaaina",
+    "name": "Kua Aina Aqua City Odaiba",
+    "nameHe": "קואה איינה אודאיבה",
+    "lat": 35.6275762,
+    "lng": 139.7724939,
+    "desc": "המבורגרים בקניון אקווה סיטי באודאיבה.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "odaiba"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1313/A131306/13017912/",
+    "navQuery": "Kua Aina Aqua City Odaiba, Japan"
+  },
+  {
+    "id": "meal-odaiba-bills",
+    "name": "bills Odaiba",
+    "nameHe": "בילס אודאיבה",
+    "lat": 35.6295921,
+    "lng": 139.7765219,
+    "desc": "בית קפה ובראנץ׳ במתחם DECKS באודאיבה.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "odaiba"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1313/A131306/13128948/",
+    "navQuery": "bills Odaiba, Japan"
+  },
+  {
+    "id": "meal-central-itsuki",
+    "name": "Ginza Itsuki Yurakucho",
+    "nameHe": "גינזה איטסוקי",
+    "lat": 35.6740157,
+    "lng": 139.7643509,
+    "desc": "מסעדת קערות אורז וטמפורה ליד יוראקוצ׳ו.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "central"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1301/A130101/13206724/",
+    "navQuery": "Ginza Itsuki Yurakucho, Japan",
+    "clip": [
+      25,
+      "Ginza Tendon Itsuki"
+    ]
+  },
+  {
+    "id": "meal-central-atelier",
+    "name": "Atelier Matcha Tsukiji",
+    "nameHe": "אטלייה מאצ׳ה",
+    "lat": 35.6661207,
+    "lng": 139.7651706,
+    "desc": "בית קפה למאצ׳ה וקינוחים ליד צוקיג׳י.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "central"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1313/A131301/13291374/",
+    "navQuery": "Atelier Matcha Tsukiji, Japan",
+    "clip": [
+      25,
+      "Atelier Matcha"
+    ]
+  },
+  {
+    "id": "meal-nara-shizuka",
+    "name": "Shizuka Kouen-ten Nara",
+    "nameHe": "שיזוקה ליד פארק נארה",
+    "lat": 34.6843533,
+    "lng": 135.836948,
+    "desc": "קמאמשי, אורז שמוגש בכלי הבישול, ליד פארק נארה.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "nara"
+    ],
+    "source": "https://tabelog.com/en/nara/A2901/A290101/29000714/",
+    "navQuery": "Shizuka Kouen-ten Nara, Japan"
+  },
+  {
+    "id": "meal-takayama-center4",
+    "name": "CENTER4 HAMBURGERS Takayama",
+    "nameHe": "סנטר 4 המבורגרים",
+    "lat": 36.1410717,
+    "lng": 137.2610147,
+    "desc": "המבורגרים בעיר העתיקה של טקאיאמה.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "takayama"
+    ],
+    "source": "https://tabelog.com/en/gifu/A2104/A210401/21009922/",
+    "navQuery": "CENTER4 HAMBURGERS Takayama, Japan"
+  },
+  {
+    "id": "meal-takayama-don",
+    "name": "Coffee Don Takayama",
+    "nameHe": "קופי דון",
+    "lat": 36.1427542,
+    "lng": 137.257544,
+    "desc": "בית קפה יפני ותיק במרכז טקאיאמה.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "takayama"
+    ],
+    "source": "https://tabelog.com/en/gifu/A2104/A210401/21000810/",
+    "navQuery": "Coffee Don Takayama, Japan"
+  },
+  {
+    "id": "meal-hiroshima-obscura",
+    "name": "Obscura Coffee Roasters Fukuromachi",
+    "nameHe": "אובסקורה קופי",
+    "lat": 34.3926349,
+    "lng": 132.4577035,
+    "desc": "קפה וקלייה בשכונת פוקורומאצ׳י בהירושימה.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "hiroshima"
+    ],
+    "source": "https://tabelog.com/en/hiroshima/A3401/A340114/34020675/",
+    "navQuery": "Obscura Coffee Roasters Fukuromachi, Japan"
+  },
+  {
+    "id": "meal-disney-rainforest",
+    "name": "Rainforest Cafe Ikspiari Maihama",
+    "nameHe": "ריינפורסט קפה",
+    "lat": 35.6333756,
+    "lng": 139.8863534,
+    "desc": "מסעדה בעיצוב יער גשם באיקספיארי ליד מאיהאמה.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "disney"
+    ],
+    "source": "https://tabelog.com/en/chiba/A1202/A120203/12000261/",
+    "navQuery": "Rainforest Cafe Ikspiari Maihama, Japan"
+  },
+  {
+    "id": "meal-saitama-train",
+    "name": "Train Restaurant Nihon Shokudo Saitama Railway Museum",
+    "nameHe": "מסעדת הרכבת ניהון שוקודו",
+    "lat": 35.9208526,
+    "lng": 139.6181899,
+    "desc": "מסעדה במוזיאון הרכבות בסאיטאמה.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "saitama"
+    ],
+    "source": "https://tabelog.com/en/saitama/A1101/A110103/11045453/",
+    "navQuery": "Train Restaurant Nihon Shokudo Saitama Railway Museum, Japan"
+  },
+  {
+    "id": "meal-akihabara-aoshima",
+    "name": "Aoshima Shokudo Akihabara",
+    "nameHe": "אאושימה שוקודו",
+    "lat": 35.6974663,
+    "lng": 139.7788514,
+    "desc": "ראמן באקיהברה, ליד איוואמוטוצ׳ו.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "akihabara"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1310/A131001/13094776/",
+    "navQuery": "Aoshima Shokudo Akihabara, Japan"
+  },
+  {
+    "id": "meal-akihabara-moco",
+    "name": "Cafe MOCO Akihabara",
+    "nameHe": "קפה מוקו",
+    "lat": 35.6994353,
+    "lng": 139.7716128,
+    "desc": "קפה וכריכים במרכז אקיהברה.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "akihabara"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1310/A131001/13045716/",
+    "navQuery": "Cafe MOCO Akihabara, Japan"
+  },
+  {
+    "id": "meal-nara-tenten",
+    "name": "Ten Ten Cafe Nara Todaiji",
+    "nameHe": "טן טן קפה",
+    "lat": 34.6844157,
+    "lng": 135.8392758,
+    "desc": "בית קפה ליד טודאיג׳י בנארה.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "nara"
+    ],
+    "source": "https://tabelog.com/en/nara/A2901/A290101/29008164/",
+    "navQuery": "Ten Ten Cafe Nara Todaiji, Japan"
+  },
+  {
+    "id": "meal-hiroshima-hassho",
+    "name": "Yagenbori Hassho Hiroshima",
+    "nameHe": "יאגֶנבורי האשו",
+    "lat": 34.3894265,
+    "lng": 132.4652332,
+    "desc": "אוקונומיאקי בסגנון הירושימה.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "hiroshima"
+    ],
+    "source": "https://tabelog.com/en/hiroshima/A3401/A340110/34000100/",
+    "navQuery": "Yagenbori Hassho Hiroshima, Japan"
+  },
+  {
+    "id": "meal-disney-starbucks",
+    "name": "Starbucks Maihama Ikspiari",
+    "nameHe": "סטארבקס מאיהאמה",
+    "lat": 35.6350616,
+    "lng": 139.8843505,
+    "desc": "בית קפה באיקספיארי, ליד תחנת מאיהאמה.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "disney"
+    ],
+    "source": "https://tabelog.com/en/chiba/A1202/A120203/12004929/",
+    "navQuery": "Starbucks Maihama Ikspiari, Japan"
+  },
+  {
+    "id": "meal-asakusa-imahan",
+    "name": "Asakusa Imahan Kokusai-dori Honten",
+    "nameHe": "אסאקוסה אימאהאן",
+    "lat": 35.7139438,
+    "lng": 139.7922372,
+    "desc": "מסעדת סוקיאקי בסניף הראשי ברחוב קוקוסאי־דורי.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "asakusa"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1311/A131102/13003649/",
+    "navQuery": "Asakusa Imahan Kokusai-dori Honten, Japan"
+  },
+  {
+    "id": "meal-saitama-5cafe",
+    "name": "5 CAFE Saitama Railway Museum",
+    "nameHe": "5 קפה סאיטאמה",
+    "lat": 35.9155106,
+    "lng": 139.6086655,
+    "desc": "בית קפה ומנות בסגנון הוואי ליד מוזיאון הרכבות.",
+    "tip": "",
+    "category": "בית קפה",
+    "icon": "fa-mug-hot",
+    "color": "green",
+    "kind": "cafe",
+    "areas": [
+      "saitama"
+    ],
+    "source": "https://tabelog.com/en/saitama/A1101/A110101/11061456/",
+    "navQuery": "5 CAFE Saitama Railway Museum, Japan"
+  },
+  {
+    "id": "meal-osaka-kushiya",
+    "name": "Kushiya Monogatari Namba Parks",
+    "nameHe": "קושייה מונוגטארי",
+    "lat": 34.6610373,
+    "lng": 135.5018328,
+    "desc": "שיפודים לטיגון עצמי בסניף נאמבה פארקס.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "osaka"
+    ],
+    "source": "https://tabelog.com/en/osaka/A2701/A270202/27015088/",
+    "navQuery": "Kushiya Monogatari Namba Parks, Japan",
+    "clip": [
+      4,
+      "Kushiya Monogatari"
+    ]
+  },
+  {
+    "id": "meal-shibuya-zuicho",
+    "name": "Katsudon-ya Zuicho Shibuya",
+    "nameHe": "זואיצ׳ו קצודון",
+    "lat": 35.6626746,
+    "lng": 139.6953702,
+    "desc": "מסעדה לקערות אורז עם נתח חזיר מטוגן בשיבויה.",
+    "tip": "",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "shibuya"
+    ],
+    "source": "https://tabelog.com/en/tokyo/A1303/A130301/13161530/",
+    "navQuery": "Katsudon-ya Zuicho Shibuya, Japan",
+    "clip": [
+      15,
+      "Katsudon-ya Zuicho"
+    ]
+  }
+]

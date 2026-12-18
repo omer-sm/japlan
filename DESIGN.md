@@ -53,7 +53,7 @@ Use the system font stack: Arial/Tahoma for Hebrew and Latin with Japanese syste
 
 ## Layout
 
-A centered 1060px desktop portal with narrow region/date rail on the RTL start side, a wider itinerary column, and a separate map panel. Content becomes a single reading column on phones, with swipeable navigators, a compact fixed day control and a map toggle.
+A centered desktop portal with an equal-width itinerary board and map. Day and place boards use three columns of square tiles and scroll independently. On phones, the two equal-height work panes stack with the map above the board; cards-only and map-only modes are available. Detailed logistics, weather and clips sit below the work panes.
 
 ## Elevation & Depth
 

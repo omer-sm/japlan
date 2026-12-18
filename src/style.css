@@ -67,3 +67,115 @@ body{font-size:1rem;line-height:1.55}
 .day-cover-copy{padding:10px 11px}.day-cover h2{line-height:1.23}.day-date{font-size:.85rem;line-height:1.4}.day-body{padding:12px;gap:12px}.day-summary{font-size:1.01rem;line-height:1.58;text-wrap:pretty}.note{padding:8px 9px;font-size:.91rem;line-height:1.55}.logistics{gap:8px}.logistics>div{padding:6px;gap:7px;font-size:.91rem;line-height:1.48}.logistics strong{font-size:.85rem}.weather{padding-block-start:10px}.weather h3{font-size:.94rem;margin-block-end:7px}.weather-grid{gap:8px}.reading{padding:7px 8px;font-size:.88rem;line-height:1.48}.temps{font-size:1.04rem}.source-kind,.forecast-detail,.mountain-note{font-size:.81rem}.source{line-height:1.45}.window-cap{padding:5px 6px;gap:6px}.map-foot{padding:8px;font-size:.8rem;line-height:1.43}.stops{gap:12px}.section-heading,.extra-section>h2{padding:6px 8px}.section-heading h2,.extra-section h2{font-size:1rem}.spot-body{padding:10px;gap:8px;font-size:.96rem;line-height:1.54}.spot-head h3{font-size:1.13rem;line-height:1.32}.spot-latin,.muted{font-size:.88rem}.spot-body .tip{padding:8px 0 2px}.link-list{gap:5px 8px}.link-list a{font-size:.87rem}.spot-actions .btn{font-size:.87rem}.extra-section{gap:8px;padding:9px}.disclosure summary{font-size:.94rem;padding:7px 8px}.disclosure-body{padding:9px 10px}.tt-list p,.tt-links a{font-size:.92rem;line-height:1.55}.modal-scroll{padding:10px 12px 14px}.date-grid .btn{font-size:.89rem;line-height:1.38}
 @media(min-width:64rem){.portal-grid{grid-template-columns:165px minmax(0,1fr)}.regions .region,.date-btn{min-block-size:30px;font-size:.82rem;padding:4px 6px}.date-btn span,.date-btn bdi{font-size:.8rem}.search input{font-size:.82rem}.day-rail{max-block-size:min(44vh,414px)}.trip-grid{grid-template-columns:minmax(0,1fr) minmax(232px,30%)}}
 @media(max-width:470px){.hero-copy{padding-inline:8px}.hero-facts{font-size:.73rem}.day-body{gap:10px}.spot-body{padding:10px 11px}.view-tools .schedule-status{font-size:.73rem}}
+
+/* Itinerary board: two equal work panes, with the portal's original palette and rules. */
+.explorer{--frame:1190px;padding-block-start:10px}
+.board-toolbar{margin-block-end:10px}
+.board-toolbar .toolbar-cap{min-block-size:31px;justify-content:space-between}
+.board-toolbar .toolbar-cap h2{font-size:.91rem}
+.toolbar-fields{display:flex;align-items:center;gap:8px;padding:7px;min-inline-size:0}
+.region-pick{display:flex;align-items:center;gap:6px;font-size:.84rem;font-weight:bold;white-space:nowrap}
+.region-pick select{min-inline-size:135px;min-block-size:35px;background:var(--gloss);border:1px solid var(--rim);border-radius:2px;font:inherit;color:var(--ink);padding:3px 6px;max-inline-size:100%}
+.region-pick select option{background:var(--paper);color:var(--ink)}
+.board-toolbar .search{display:flex;flex:1;margin:0;min-inline-size:0}
+.board-toolbar .search input{inline-size:100%;min-block-size:35px;font-size:.87rem}
+.board-toolbar .date-trigger,.board-toolbar .view-modes .btn{min-block-size:35px}
+.board-toolbar .view-modes{display:flex;margin-inline-start:auto;gap:3px}
+.explorer .trip-content{padding:0 0 14px;scroll-margin-block-start:8px}
+.itinerary-workspace{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;align-items:stretch;block-size:clamp(425px,64dvh,665px)}
+.itinerary-workspace>.map-area{grid-area:auto;position:static;min-inline-size:0;min-block-size:0;display:block}
+.itinerary-workspace .map-panel,.tile-board{block-size:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;position:relative;min-block-size:0}
+.tile-board{grid-template-rows:auto auto minmax(0,1fr) auto}
+.itinerary-workspace .window-cap{min-block-size:40px;padding:4px 7px;flex-wrap:nowrap}
+.itinerary-workspace .window-cap h2{font-size:1rem;line-height:1.2;display:flex;align-items:center;gap:6px;margin-inline-end:auto}
+.itinerary-workspace .window-cap .btn{min-block-size:30px;padding:2px 7px;font-size:.77rem;white-space:nowrap}
+.itinerary-workspace .map-canvas{height:auto!important;min-height:0;align-self:stretch;max-block-size:none;background:var(--soft)}
+.itinerary-workspace .map-foot,.board-foot{margin:0;padding:5px 8px;min-block-size:30px;border-block-start:1px solid var(--edge);background:var(--soft);font-size:.76rem;line-height:1.25}
+.map-legend-dot{display:inline-block;inline-size:8px;block-size:8px;vertical-align:middle;margin-inline-end:3px;background:#21623f;border-radius:50%}
+.itinerary-workspace .map-loading{inset-block-start:auto;inset-block-end:35px;margin:0}
+.board-help{display:flex;justify-content:space-between;gap:5px;padding:5px 8px;color:var(--muted);border-block-end:1px solid var(--edge);font-size:.76rem;line-height:1.25}
+.board-help .icon{inline-size:.8em;color:var(--link)}
+.board-scroller{overflow:auto;overscroll-behavior:contain;min-block-size:0;scrollbar-gutter:stable;background:var(--paper);padding:8px}
+.board-scroller:focus-visible{outline-offset:-3px}
+.card-grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;align-content:start}
+.board-tile{position:relative;aspect-ratio:1/1;min-inline-size:0;isolation:isolate;border:1px solid var(--rim);background:var(--paper)}
+.board-tile:hover,.board-tile:focus-within{border-color:var(--focus)}
+.board-tile .tile-main{display:grid;grid-template-rows:auto minmax(0,1fr) auto;width:100%;height:100%;border:0;padding:0;cursor:pointer;text-align:start;background:transparent;color:var(--ink);overflow:hidden;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;touch-action:pan-y}
+.tile-main:focus-visible{outline-offset:-3px}
+.tile-cap{display:flex;align-items:center;gap:4px;white-space:nowrap;line-height:1.2;min-block-size:24px;padding:3px 5px;background:var(--window);border-block-end:1px solid var(--edge);font-size:clamp(.68rem,1.3vw,.86rem);font-weight:bold;overflow:hidden;text-overflow:ellipsis}
+.day-tile .tile-cap{display:block;align-content:center}
+.place-tile .tile-cap>span:last-child{overflow:hidden;text-overflow:ellipsis}
+.tile-art{display:block;width:100%;height:100%;min-height:0;object-fit:cover;object-position:center;background:var(--soft);pointer-events:none}
+.tile-symbol{display:grid;place-items:center;color:var(--link);background:linear-gradient(0deg,var(--soft),var(--paper))}
+.tile-symbol .icon{inline-size:clamp(21px,4vw,39px);block-size:auto}
+.tile-copy{min-inline-size:0;display:grid;gap:2px;min-block-size:48px;padding:4px 5px 4px 39px;border-block-start:1px solid var(--edge);font-size:.77rem;line-height:1.18}
+.tile-copy strong{color:var(--link);font-size:clamp(.76rem,1.47vw,1rem);overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.tile-copy small,.tile-copy bdi{color:var(--muted);overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:.72rem}
+.tile-copy small{unicode-bidi:plaintext}
+.board-tile .tile-check{position:absolute;inset-inline-end:3px;inset-block-end:3px;min-block-size:30px;inline-size:30px;padding:0;border-radius:2px;color:var(--muted);font-size:.82rem}
+.board-tile[data-done=true] .tile-main .tile-art{filter:grayscale(.85);opacity:.63}
+.board-tile[data-done=true] .tile-cap{color:var(--muted);background:var(--soft)}
+.tile-main[aria-current=location]{box-shadow:inset 0 0 0 2px var(--focus)}
+.tile-main[aria-current=location] .tile-cap{background:var(--blue);color:var(--blue-ink)}
+.tile-number{display:inline-grid;place-items:center;min-inline-size:19px;min-block-size:19px;padding:1px 3px;color:#fff;background:#1b478b;font-size:.72rem;border-radius:2px;flex:none}
+.place-tile[data-option=true] .tile-number,.map-pin.meal-pin{background:#21623f;color:#fff}
+.place-tile[data-option=true] .tile-symbol{color:#21623f}
+:root[data-theme=dark] .place-tile[data-option=true] .tile-symbol{color:#abdabf}
+.board-foot{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.food-toggle{display:inline-flex;gap:4px;align-items:center;cursor:pointer}
+.food-toggle input{margin:0;accent-color:var(--link)}
+.board-empty{padding:8px;background:var(--soft);border:1px solid var(--edge);margin-block-end:7px;font-size:.85rem}
+.detail-content{display:grid;gap:10px;margin-block-start:11px;scroll-margin-block-start:12px}
+.stop-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+[data-view=cards] .itinerary-workspace,[data-view=map] .itinerary-workspace{grid-template-columns:minmax(0,1fr)}
+[data-view=cards] .itinerary-workspace>.map-area,[data-view=map] .itinerary-workspace>.tile-board{display:none}
+[data-view=cards] .card-grid{max-inline-size:735px;margin-inline:auto}
+.map-popup .popup-body{display:grid;gap:4px;padding:0;font-family:var(--font);line-height:1.35;color:var(--ink);min-inline-size:0}
+.map-popup .popup-body p{margin:0;font-size:.86rem}
+.map-popup .popup-body strong{line-height:1.22;font-size:.95rem}
+.map-popup .popup-body>small,.map-popup .popup-body>bdi{color:var(--muted);font-size:.75rem}
+.popup-actions{display:flex;flex-wrap:wrap;gap:4px}
+.itinerary-workspace .popup-actions .btn{min-block-size:32px;padding:4px 7px;font-size:.76rem;color:var(--link)!important;line-height:1.15}
+.itinerary-workspace .popup-actions .btn.primary{color:var(--blue-ink)!important}
+.itinerary-workspace .leaflet-popup-content-wrapper{background:var(--paper);color:var(--ink);border-radius:0;border:1px solid var(--edge);box-shadow:0 2px 5px #0003}
+.itinerary-workspace .leaflet-popup-tip{background:var(--paper)}
+.itinerary-workspace .leaflet-popup-content{margin:8px 30px 8px 10px!important;max-inline-size:calc(100vw - 90px);max-block-size:min(260px,35dvh);overflow:auto}
+.itinerary-workspace .leaflet-container a.leaflet-popup-close-button{color:var(--ink)}
+@media(max-width:760px){
+  .explorer{padding-block-start:7px}.board-toolbar{margin-block-end:7px}
+  .toolbar-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) auto;gap:4px;padding:4px}
+  .region-pick>span{display:none}.region-pick select{min-inline-size:0;width:100%;font-size:.77rem}
+  .board-toolbar .search input{font-size:.75rem}.board-toolbar .search{gap:3px;padding-inline:3px}
+  .board-toolbar .date-trigger{display:inline-flex;min-inline-size:40px;padding-inline:6px}.board-toolbar .date-trigger span{display:none}
+  .board-toolbar .view-modes{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);margin:0}.board-toolbar .view-modes .btn{min-block-size:32px;font-size:.77rem}
+  .itinerary-workspace{block-size:max(486px,calc(100dvh - 303px));grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:7px}
+  .tile-board{grid-row:2}.itinerary-workspace>.map-area{grid-row:1}
+  .itinerary-workspace .window-cap{min-block-size:35px}.itinerary-workspace .window-cap h2{font-size:.9rem}
+  [data-view=cards] .itinerary-workspace,[data-view=map] .itinerary-workspace{grid-template-rows:minmax(0,1fr)}
+  [data-view=cards] .tile-board{grid-row:1}
+  .board-help,.board-foot,.itinerary-workspace .map-foot{font-size:.71rem;padding-inline:5px;min-block-size:25px}
+  .board-scroller{padding:5px;scrollbar-gutter:auto}.card-grid{gap:5px}
+  .tile-copy{min-block-size:41px;padding-inline:4px 34px}.tile-copy strong{font-size:.79rem}.tile-copy small,.tile-copy bdi{font-size:.65rem}
+  .board-tile .tile-check{inset-inline-end:2px;inset-block-end:2px;inline-size:31px;min-block-size:32px}
+  .stop-details{grid-template-columns:minmax(0,1fr)}
+}
+@media(pointer:coarse){.board-tile .tile-check{min-block-size:38px;inline-size:36px}.tile-copy{padding-inline-end:40px}.itinerary-workspace .popup-actions .btn{min-block-size:38px}}
+.offline-food{background:var(--soft);border:1px solid var(--edge);padding:8px 11px;margin-block:10px}
+.offline-food li+li{margin-block-start:6px}
+@media(max-width:760px){
+ body:not(.offline-document) .hero-copy{padding-block:6px}
+ body:not(.offline-document) .intro{font-size:.74rem;line-height:1.3}
+ .itinerary-workspace{block-size:max(486px,calc(100dvh - 345px))}
+}
+
+.place-tile[data-option] .tile-number{background:#21623f}
+
+.map-popup .popup-description{max-block-size:9em;overflow:auto;overscroll-behavior:contain}
+@media(max-width:760px){
+ .itinerary-workspace .leaflet-popup-content{margin:6px 27px 6px 9px!important}
+ .map-popup .popup-body{gap:3px}
+ .map-popup .popup-body strong{font-size:.87rem}
+ .map-popup .popup-body>small,.map-popup .popup-body>bdi{font-size:.68rem}
+ .map-popup .popup-description{max-block-size:2.55em;line-height:1.27;font-size:.78rem}
+ .itinerary-workspace .popup-actions .btn{min-block-size:33px;margin-block-start:1px;padding:3px 5px}
+}

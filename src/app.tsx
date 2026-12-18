@@ -2,32 +2,42 @@ import { $, component$, useComputed$, useSignal, useVisibleTask$ } from '@builde
 import { dates, regions, regionDays, totalSpots, trip } from './data';
 import { jstToday, refreshWeather, type WeatherRows } from './data/weather';
 import { DayCard, SpotCard, TikTokDay, TikTokLeftovers, TipsList } from './components/content';
+import { DayTile, PlaceTile, bindTileHold } from './components/cards';
+import { allDayPlaces, asMealPlace, dayCardInfo, mealOptions, placeMatches } from './data/cards';
 import { Icon } from './components/icon';
 import { MapPanel, type MapTarget } from './components/map';
 
 type View = 'split'|'cards'|'map';
 const views: readonly [View,string,string][] = [['cards','כרטיסיות','fa-list-ul'],['split','משולב','fa-table-columns'],['map','מפה','fa-map-location-dot']];
-const pxDesk='(min-width: 64rem)';
+const originalSpotIds=new Set(trip.flatMap(d=>d.spots.map(s=>s.id)));
+const defaultCenter:[number,number]=[36.35,138.63];
 
 export default component$(()=>{
-  const dayNumber=useSignal(1), region=useSignal('all'), query=useSignal(''), view=useSignal<View>('cards');
-  const theme=useSignal('light'), visited=useSignal<string[]>([]), notice=useSignal(''), wide=useSignal(false);
+  const dayNumber=useSignal(0), region=useSignal('all'), query=useSignal(''), view=useSignal<View>('split');
+  const theme=useSignal('light'), visited=useSignal<string[]>([]), doneDays=useSignal<number[]>([]), notice=useSignal('');
+  const showFood=useSignal(true), scrollArea=useSignal<HTMLElement>(), board=useSignal<HTMLElement>();
   const tilesTarget=useSignal<MapTarget>({id:'',version:0}), live=useSignal<WeatherRows>({}), today=useSignal('');
   const offline=useSignal<'preparing'|'ready'|'unavailable'>('preparing');
   const daysDialog=useSignal<HTMLDialogElement>(), tipsDialog=useSignal<HTMLDialogElement>(), offlineDialog=useSignal<HTMLDialogElement>();
-  const dayRail=useSignal<HTMLElement>();
-  const active=useComputed$(()=>trip.find(d=>d.day===dayNumber.value)||trip[0]);
-  const inRegion=useComputed$(()=>regionDays(region.value));
-  const spots=useComputed$(()=>{
+  const active=useComputed$(()=>trip.find(d=>d.day===dayNumber.value));
+  const inRegion=useComputed$(()=>region.value==='all'?trip:regionDays(region.value));
+  const overviewAreas=useComputed$(()=>new Set(inRegion.value.map(d=>dayCardInfo(d)[2])));
+  const boardDays=useComputed$(()=>{
     const term=query.value.trim().toLocaleLowerCase('he');
-    return active.value.spots.map((spot,i)=>({spot,number:i+1})).filter(({spot})=>!term||[spot.name,spot.nameHe,spot.desc,spot.category].some(x=>x.toLocaleLowerCase('he').includes(term)));
+    return inRegion.value.filter(d=>!term||[d.title,d.part,d.label,...dayCardInfo(d).slice(0,2)].some(text=>text.toLocaleLowerCase('he').includes(term))||allDayPlaces(d).some(p=>placeMatches(p,term)))
+      .sort((a,b)=>doneDays.value.indexOf(a.day)-doneDays.value.indexOf(b.day));
   });
-  const percent=useComputed$(()=>Math.round(visited.value.length/totalSpots*100));
+  const mapPlaces=useComputed$(()=>active.value
+   ? allDayPlaces(active.value).filter(p=>(showFood.value||!p.option)&&placeMatches(p,query.value))
+   : showFood.value?mealOptions.filter(s=>s.areas.some(a=>overviewAreas.value.has(a))).map(s=>asMealPlace(s,0)).filter(p=>placeMatches(p,query.value)):[]);
+  const sortedPlaces=useComputed$(()=>[...mapPlaces.value].sort((a,b)=>visited.value.indexOf(a.spot.id)-visited.value.indexOf(b.spot.id)));
+  const stopCount=useComputed$(()=>visited.value.filter(id=>originalSpotIds.has(id)).length);
+  const percent=useComputed$(()=>Math.round(stopCount.value/totalSpots*100));
   useVisibleTask$(({cleanup})=>{
-    const media=matchMedia(pxDesk);
-    const setWide=()=>wide.value=media.matches; setWide(); media.addEventListener('change',setWide);
+    const unbind=board.value&&bindTileHold(board.value);
     theme.value=document.documentElement.dataset.theme||'light';
     try {const saved=JSON.parse(localStorage.getItem('japan_visited_spots')||'[]');if(Array.isArray(saved))visited.value=[...new Set<string>(saved.filter(x=>typeof x==='string'))];} catch {}
+    try {const saved=JSON.parse(localStorage.getItem('japan_done_days')||'[]');if(Array.isArray(saved))doneDays.value=[...new Set<number>(saved.filter(x=>Number.isInteger(x)))];} catch {}
     let current=true;
     today.value=jstToday();
     void refreshWeather(today.value).then(w=>{if(current)live.value=w;});
@@ -38,35 +48,46 @@ export default component$(()=>{
         if(current && ready.scope===registration.scope) offline.value='ready';
       }).catch(()=>{if(current)offline.value='unavailable';});
     } else offline.value='unavailable';
-    cleanup(()=>{current=false;media.removeEventListener('change',setWide);});
+    cleanup(()=>{current=false;unbind?.();});
   },{strategy:'document-ready'});
-  const jumpToSchedule=$(()=>{document.getElementById('schedule')?.scrollIntoView({block:'start',behavior:'instant'});});
+  const resetBoard=$(()=>{if(scrollArea.value)scrollArea.value.scrollTop=0;});
+  const jumpToBoard=$(()=>{document.getElementById('trip-content')?.scrollIntoView({block:'start',behavior:'instant'});});
   const selectDay=$((next:number, jump:boolean)=>{
     const d=trip.find(x=>x.day===next); if(!d)return;
-    if(!regionDays(region.value).some(x=>x.day===next)) region.value=d.date?'all':'options';
+    if(region.value!=='all'&&!regionDays(region.value).some(x=>x.day===next))region.value=d.date?'all':'options';
+    query.value='';
     dayNumber.value=next;
     tilesTarget.value={id:'',version:tilesTarget.value.version+1};
-    requestAnimationFrame(()=>{
-      const rail=dayRail.value, item=rail?.querySelector<HTMLElement>(`[data-day="${next}"]`);
-      if(rail&&item){const a=rail.getBoundingClientRect(), b=item.getBoundingClientRect();if(wide.value){if(b.top<a.top)rail.scrollTop+=b.top-a.top-3;else if(b.bottom>a.bottom)rail.scrollTop+=b.bottom-a.bottom+3;}else if(b.left<a.left)rail.scrollLeft+=b.left-a.left-8;else if(b.right>a.right)rail.scrollLeft+=b.right-a.right+8;}
-    });
-    if(jump)void jumpToSchedule();
+    void resetBoard();
+    if(jump)void jumpToBoard();
+  });
+  const showDays=$(()=>{
+    dayNumber.value=0;
+    query.value='';
+    tilesTarget.value={id:'',version:tilesTarget.value.version+1};
+    void resetBoard();
   });
   const goRelative=$((step:number)=>{
-    const list=regionDays(region.value), i=list.findIndex(x=>x.day===dayNumber.value), d=list[i+step];
+    const list=inRegion.value, i=list.findIndex(x=>x.day===dayNumber.value), d=list[i+step];
     if(d)void selectDay(d.day,true);
   });
-  const setView=$((next:View)=>{view.value=next;});
   const marked=$((id:string)=>{
     const prev=visited.value;
     visited.value=prev.includes(id)?prev.filter(x=>x!==id):[...prev,id];
     try {localStorage.setItem('japan_visited_spots',JSON.stringify(visited.value));} catch {}
-    notice.value=prev.includes(id)?'סימון הביקור בוטל':'התחנה סומנה כביקור';
+    notice.value=prev.includes(id)?'סימון הביקור בוטל':'המקום סומן כביקור ועבר לסוף הרשימה';
   });
-  const locate=$((id:string)=>{
-    if(!wide.value&&view.value==='cards')view.value='split';
+  const markDay=$((day:number)=>{
+    const prev=doneDays.value;
+    doneDays.value=prev.includes(day)?prev.filter(n=>n!==day):[...prev,day];
+    try {localStorage.setItem('japan_done_days',JSON.stringify(doneDays.value));} catch {}
+    notice.value=prev.includes(day)?'סימון היום בוטל':'היום סומן כהושלם ועבר לסוף הרשימה';
+  });
+  const locate=$((id:string,jump=false)=>{
+    if(view.value==='cards')view.value='split';
     tilesTarget.value={id,version:tilesTarget.value.version+1};
-    requestAnimationFrame(()=>requestAnimationFrame(()=>{const map=document.getElementById('map-panel');map?.focus({preventScroll:true});map?.scrollIntoView({block:'start',behavior:'instant'});}));
+    if(jump)void jumpToBoard();
+    else requestAnimationFrame(()=>{const panel=document.getElementById('map-panel');const rect=panel?.getBoundingClientRect();if(rect&&rect.bottom<100)panel?.scrollIntoView({block:'start',behavior:'instant'});});
   });
   const currentIndex=inRegion.value.findIndex(d=>d.day===dayNumber.value);
   return <>
@@ -89,46 +110,55 @@ export default component$(()=>{
       </div>
       <ul class="hero-facts" aria-label="המסלול במספרים"><li><bdi>{dates.length}</bdi> ימים</li><li><bdi>4</bdi> בסיסי לינה</li><li><bdi>{totalSpots}</bdi> תחנות כולל חלופות</li></ul>
     </div></section>
-    <div class="portal-grid frame">
-    <div class="ribbon" id="schedule">
-      <div class="frame ribbon-inner">
-        <div class="portal-label"><span lang="ja" dir="ltr">旅行ガイド</span> · ניווט במסלול</div>
-        <div class="operations">
-          <div class="regions" role="group" aria-label="סינון לפי אזור">{regions.map(([id,label,period])=><button class="btn region" key={id} type="button" aria-pressed={region.value===id} data-region={id} onClick$={()=>{region.value=id;const d=regionDays(id)[0];if(d)void selectDay(d.day,false);}}>{label}{period&& <bdi>{period}</bdi>}</button>)}</div>
-          <label class="search"><Icon name="fa-magnifying-glass"/><input type="search" aria-label="חיפוש תחנות ביום שנבחר" placeholder="חיפוש תחנה ביום שנבחר" value={query.value} onInput$={(_,i)=>query.value=i.value}/></label>
-        </div>
-        <div class="day-bar"><span class="portal-dates-label">לוח תאריכים</span><div class="day-rail" ref={dayRail} role="group" aria-label="בחירת יום במסלול">{inRegion.value.map(d=><button class="btn date-btn" type="button" key={d.day} data-day={d.day} title={d.title} aria-current={d.day===dayNumber.value?'date':undefined}  onClick$={()=>selectDay(d.day,false)}><bdi>{d.label}</bdi><span>{d.title}</span></button>)}</div>
+    <div class="explorer frame">
+      <section class="panel board-toolbar" id="schedule" aria-label="ניווט במסלול">
+        <div class="window-cap toolbar-cap"><h2><span lang="ja" dir="ltr">旅行ガイド</span> · ניווט במסלול</h2><span class="schedule-status"><Icon name="fa-circle-check"/> <bdi>{stopCount.value}/{totalSpots}</bdi> בוקרו <bdi>· {percent.value}%</bdi></span></div>
+        <div class="toolbar-fields">
+          <label class="region-pick"><span>אזור</span><select aria-label="סינון לפי אזור" value={region.value} onChange$={(_,i)=>{region.value=i.value;void showDays();}}>{regions.map(([id,label,period])=><option value={id} key={id}>{label+(period?' · '+period:'')}</option>)}</select></label>
+          <label class="search"><Icon name="fa-magnifying-glass"/><input type="search" aria-label={active.value?'חיפוש מקומות ביום':'חיפוש ימים ומקומות'} placeholder={active.value?'חיפוש מקומות ביום':'חיפוש ימים ומקומות'} value={query.value} onInput$={(_,i)=>{query.value=i.value;void resetBoard();}}/></label>
           <button class="btn date-trigger" type="button" aria-label="כל התאריכים והחלופות" aria-haspopup="dialog" onClick$={()=>daysDialog.value?.showModal()}><Icon name="fa-calendar-days"/><span>כל התאריכים</span></button>
+          <div class="view-modes" role="group" aria-label="תצוגת מסלול">{views.map(([id,label,icon])=><button type="button" class="btn" key={id} data-view={id} aria-pressed={view.value===id} onClick$={()=>view.value=id}><Icon name={icon}/>{label}</button>)}</div>
         </div>
-        <div class="view-tools"><div class="view-modes" role="group" aria-label="תצוגה בנייד">{views.map(([id,label,icon])=><button type="button" class="btn" key={id} data-view={id} aria-pressed={view.value===id} onClick$={()=>setView(id)}><Icon name={icon}/>{label}</button>)}</div>
-          <span class="schedule-status"><Icon name="fa-circle-check"/><bdi>{visited.value.length}/{totalSpots}</bdi> בוקרו <bdi>· {percent.value}%</bdi></span>
+      </section>
+      <main id="trip-content" class="trip-content" data-view={view.value} tabIndex={-1}>
+        <div class="itinerary-workspace">
+          <section class="panel tile-board" aria-labelledby="board-heading" ref={board}>
+            <div class="window-cap board-heading"><h2 id="board-heading" tabIndex={-1}><Icon name={active.value?'fa-map-pin':'fa-calendar-days'}/>{active.value?dayCardInfo(active.value)[1]:'ימי המסלול'}</h2>
+              {active.value?<button class="btn board-back" type="button" onClick$={()=>showDays()}><Icon name="fa-chevron-right"/> כל הימים</button>:<bdi class="count">{boardDays.value.length} ימים</bdi>}</div>
+            <div class="board-help"><span>{active.value?'בחרו מקום להצגה במפה':'בחרו יום כדי לראות את המקומות שלו'}</span><span>לחיצה ארוכה או <Icon name="fa-check"/> לסימון סיום</span></div>
+            <div class="board-scroller" ref={scrollArea} tabIndex={0} aria-label={active.value?'גלילת מקומות ביום':'גלילת ימי המסלול'}>
+              {active.value ? <>
+                {!active.value.spots.length&&!query.value.trim()&&<p class="board-empty">אין תחנות קבועות ליום הזה. אפשר לבחור ממקומות האוכל והקפה או לקרוא את פרטי היום למטה.</p>}
+                {query.value.trim()&&!sortedPlaces.value.length&&<p class="board-empty" role="status">לא נמצאו מקומות מתאימים. <button class="btn" onClick$={()=>query.value=''} type="button">ניקוי חיפוש</button></p>}
+                <ul key={'places-'+active.value.day} class="card-grid">
+                  {sortedPlaces.value.map(place=><PlaceTile key={place.spot.id} place={place} selected={tilesTarget.value.id===place.spot.id} done={visited.value.includes(place.spot.id)} onOpen={$(()=>locate(place.spot.id))} onDone={$(()=>marked(place.spot.id))}/>)}
+                </ul>
+              </>:<>
+                {!boardDays.value.length&&<p class="board-empty" role="status">לא נמצאו ימים מתאימים. <button class="btn" onClick$={()=>query.value=''} type="button">ניקוי חיפוש</button></p>}
+                <ul key="days" class="card-grid">{boardDays.value.map(d=><DayTile key={d.day} day={d} done={doneDays.value.includes(d.day)} onOpen={$(()=>selectDay(d.day,false))} onDone={$(()=>markDay(d.day))}/>)}</ul>
+              </>}
+            </div>
+            <div class="board-foot"><label class="food-toggle"><input type="checkbox" checked={showFood.value} onChange$={(_,i)=>{showFood.value=i.checked;tilesTarget.value={id:'',version:tilesTarget.value.version+1};}}/> אוכל וקפה לבחירה</label>{active.value&&<a href="#day-details">פרטי היום ומזג האוויר</a>}</div>
+          </section>
+          <aside class="map-area"><MapPanel places={mapPlaces.value} title={active.value?.title||'אזורי המסלול'} context={active.value?'day:'+active.value.day:'overview:'+region.value} center={active.value?.center||defaultCenter} target={tilesTarget.value} enabled={view.value!=='cards'}/></aside>
         </div>
-      </div>
-    </div>
-    <main id="trip-content" class="frame trip-content" data-view={view.value} tabIndex={-1}>
-      <div class="trip-grid">
-        <div class="day-area">
-          <DayCard day={active.value} total={dates.length} live={live.value} today={today.value} onSwap={$(()=>selectDay(active.value.swap||active.value.returnDay||1,true))} swapTitle={trip.find(d=>d.day===active.value.swap)?.title}/>
-        </div>
-        <aside class="map-area"><MapPanel day={active.value} target={tilesTarget.value} enabled={wide.value||view.value!=='cards'}/></aside>
-        <div class="stops-area" aria-label="תחנות המסלול">
-          {active.value.spots.length>0 && <section class="stops" aria-labelledby="stops-heading"><div class="section-heading"><h2 id="stops-heading">תחנות היום</h2><bdi class="count">{spots.value.length}</bdi></div>
-            {spots.value.length===0 && <p class="panel empty" role="status"><Icon name="fa-magnifying-glass"/> לא נמצאו תחנות מתאימות לחיפוש ביום זה. <button class="btn" type="button" onClick$={()=>query.value=''}>ניקוי חיפוש</button></p>}
-            {spots.value.map(({spot,number})=><SpotCard key={spot.id} spot={spot} number={number} visited={visited.value.includes(spot.id)} onLocate={$(()=>locate(spot.id))} onToggle={$(()=>marked(spot.id))}/>)}
-          </section>}
+        {active.value&&<div class="detail-content" id="day-details">
+          <DayCard day={active.value} total={dates.length} live={live.value} today={today.value} onSwap={$(()=>{const d=active.value;if(d)void selectDay(d.swap||d.returnDay||1,true);})} swapTitle={trip.find(d=>d.day===active.value?.swap)?.title}/>
+          {active.value.spots.length>0&&<details class="panel disclosure" key={active.value.day}><summary><span>תיאורים, טיפים וקישורים לתחנות <bdi class="count">{active.value.spots.length}</bdi></span><Icon name="fa-chevron-down"/></summary><div class="disclosure-body stop-details">
+            {sortedPlaces.value.filter(p=>!p.option).map(({spot,number})=><SpotCard key={spot.id} spot={spot} number={number} visited={visited.value.includes(spot.id)} onLocate={$(()=>locate(spot.id,true))} onToggle={$(()=>marked(spot.id))}/>)}
+          </div></details>}
           <TikTokDay key={active.value.day} day={active.value.day}/>
-        </div>
-      </div>
-      <TikTokLeftovers/>
-    </main>
+        </div>}
+        <TikTokLeftovers/>
+      </main>
     </div>
     <footer class="footer"><div class="frame"><span>מסע ביפן · <bdi>2026–27</bdi></span><a href="/japlan/offline.html" download="japlan-offline.html"><Icon name="fa-download"/> הורדת המסלול</a></div></footer>
     <nav class="mobile-nav" aria-label="ניווט בין ימים">
       <button class="btn" type="button" disabled={currentIndex<1} onClick$={()=>goRelative(-1)}><Icon name="fa-chevron-right"/> יום קודם</button>
-      <button class="btn primary" type="button" aria-label={'בחירת תאריך, נוכחי: '+active.value.label} aria-haspopup="dialog" onClick$={()=>daysDialog.value?.showModal()}><Icon name="fa-calendar-days"/><bdi>{active.value.label}</bdi></button>
+      <button class="btn primary" type="button" aria-label={'בחירת תאריך, נוכחי: '+(active.value?.label||'כל הימים')} aria-haspopup="dialog" onClick$={()=>daysDialog.value?.showModal()}><Icon name="fa-calendar-days"/><bdi>{active.value?.label||'כל הימים'}</bdi></button>
       <button class="btn" type="button" disabled={currentIndex===inRegion.value.length-1} onClick$={()=>goRelative(1)}>יום הבא <Icon name="fa-chevron-left"/></button>
     </nav>
-    <div class="sr-only" aria-live="polite">{active.value.label} {active.value.title}. {notice.value}</div>
+    <div class="sr-only" aria-live="polite">{active.value?.label} {active.value?.title}. {notice.value}</div>
     <dialog class="panel modal" ref={daysDialog} aria-labelledby="dates-title"><div class="window-cap"><h2 id="dates-title"><Icon name="fa-calendar-days"/> בחירת תאריך או חלופה</h2><button class="btn square" type="button" aria-label="סגירה" onClick$={()=>daysDialog.value?.close()}><Icon name="fa-xmark"/></button></div>
       <div class="modal-scroll">{regions.slice(1).map(([id,label])=> <section key={id} class="date-group"><h3>{label}</h3><div class="date-grid">{trip.filter(d=>d.partId===id).map(d=><button class="btn" key={d.day} type="button" aria-current={d.day===dayNumber.value?'date':undefined} onClick$={()=>{daysDialog.value?.close();void selectDay(d.day,true);}}><bdi>{d.label}</bdi><span>{d.title}</span></button>)}</div></section>)}</div>
     </dialog>
