@@ -102,7 +102,7 @@
     "title": "קיוטו בבוקר, אוסאקה בערב",
     "hotel": "לינה באוסאקה",
     "transit": "רכבת מקומית מקיוטו לאוסאקה. לפושימי השתמשו ב-JR Nara או Keihan לפי נקודת היציאה.",
-    "summary": "בחרו בין נישיקי ומוזיאון הסמוראים לבין פושימי אינארי ורובע הסאקה. לא חייבים את שניהם ביום מעבר.",
+    "summary": "בחרו בין נישיקי ומוזיאון הסמוראים לבין פושימי אינארי ורובע הסאקה. אם בוחרים בנישיקי, אפשר לאכול ב-Tarekatsu (Kyoto Honten) ליד השוק. לא חייבים את שני המסלולים ביום מעבר.",
     "spots": [
       {
         "id": "d5_1",
@@ -179,6 +179,14 @@
     ],
     "bannerKey": "banner_osaka",
     "links": [
+      [
+        "Tarekatsu (Kyoto Honten) · אתר הסניף",
+        "https://www.tarekatsu.jp/map/%E4%BA%AC%E9%83%BD%E6%9C%AC%E5%BA%97/"
+      ],
+      [
+        "ניווט ל-Tarekatsu",
+        "https://www.google.com/maps/dir/?api=1&destination=%E6%96%B0%E6%BD%9F%E3%82%AB%E3%83%84%E4%B8%BC%20%E3%82%BF%E3%83%AC%E3%82%AB%E3%83%84%20%E4%BA%AC%E9%83%BD%E6%9C%AC%E5%BA%97%2C%2044%20Shioyacho%2C%20Kyoto&destination_place_id=ChIJaynBNTAJAWAR04tMWE8d5Y8"
+      ],
       [
         "פתיחות בחגי סוף השנה",
         "https://www.japan-guide.com/e/e2276.html"
@@ -1378,7 +1386,7 @@
     "title": "ניאיגטה: דגים, סושי ובתי קפה",
     "hotel": "לינה באזור הכפרי של טוקאמאצ׳י",
     "transit": "יום הלוך ושוב מטוקאמאצ׳י. ברכבת אפשר לנסוע דרך Muikamachi ו-Urasa או דרך Nagaoka, לפי החיבור. בדקו גם את הרכבת האחרונה חזרה. בעיר ממשיכים ברגל או באוטובוס.",
-    "summary": "תתחילו ב-Pier Bandai. לארוחה אפשר לבחור בסושי של Benkei או בטרה־קאצו (Tarekatsu) ב-Tonkatsu Masachan בסניף נוטארי. אפשר גם לבחור בסמטת הקפה Nuttari Terrace או בארוחה בפורומאצ׳י. בוחרים אחת או שתיים מהאופציות, לא מנסים להספיק את כולן.",
+    "summary": "תתחילו ב-Pier Bandai ובסושי של Benkei. אחר כך בחרו בסמטת הקפה Nuttari Terrace או בארוחה בפורומאצ׳י. בוחרים אחת או שתיים מהאופציות, לא מנסים להספיק את כולן.",
     "spots": [
       {
         "id": "n_pier",

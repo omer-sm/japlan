@@ -40,6 +40,32 @@
     ]
   },
   {
+    "id": "meal-kyoto-tarekatsu-honten",
+    "name": "Tarekatsu · Kyoto Honten",
+    "nameHe": "טרה־קאצו, קיוטו הונטן",
+    "lat": 35.0024534,
+    "lng": 135.7640323,
+    "desc": "קערת אורז עם שניצל חזיר דק ברוטב סויה מתקתק (tare-katsu), בסגנון ניאיגטה. הסניף נמצא מדרום לשוק נישיקי.",
+    "tip": "אפשרות לארוחה ביום של שוק נישיקי. בדקו שעות פתיחה לסוף השנה לפני ההגעה.",
+    "category": "מסעדה",
+    "icon": "fa-utensils",
+    "color": "green",
+    "kind": "restaurant",
+    "areas": [
+      "kyoto"
+    ],
+    "days": [
+      3
+    ],
+    "source": "https://www.tarekatsu.jp/map/%E4%BA%AC%E9%83%BD%E6%9C%AC%E5%BA%97/",
+    "navQuery": "新潟カツ丼 タレカツ 京都本店, 44 Shioyacho, Kyoto",
+    "placeId": "ChIJaynBNTAJAWAR04tMWE8d5Y8",
+    "clip": [
+      3,
+      "Tarekatsu · Kyoto Honten"
+    ]
+  },
+  {
     "id": "meal-osaka-rikimaru",
     "name": "Yakiniku Rikimaru Nanba Dotonbori",
     "nameHe": "יאקיניקו ריקימארו",
@@ -608,11 +634,11 @@
   },
   {
     "id": "meal-niigata-masachan",
-    "name": "Tonkatsu Masachan, Nuttari Honten · Tarekatsu",
-    "nameHe": "טרה־קאצו במסאצ׳אן",
+    "name": "Tonkatsu Masachan, Nuttari Honten",
+    "nameHe": "טונקאצו מסאצ׳אן, נוטארי",
     "lat": 37.9245214,
     "lng": 139.0660486,
-    "desc": "טרה־קאצו (Tarekatsu / tare-katsu): שניצל חזיר פריך, טבולה ברוטב סויה מתוק־מלוח ומוגשת על אורז. זהו סניף מוצע; הסרטון לא מזהה סניף.",
+    "desc": "טרֶה־קאצו: שניצל יפני ברוטב סויה על אורז. זהו סניף מוצע; הסרטון לא מזהה סניף.",
     "tip": "הסניף נסגר בדרך כלל ביום שני או ביום שלישי שאחרי חג ביום שני.",
     "category": "מסעדה",
     "icon": "fa-utensils",

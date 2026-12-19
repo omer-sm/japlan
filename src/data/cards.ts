@@ -12,9 +12,9 @@ const cards: Record<number,readonly [string,string,string]> = {
   23:['טקאיאמה','שוק הבוקר והעיר העתיקה','takayama'],24:['הירושימה / מיאג׳ימה','פארק השלום והשער הצף','hiroshima'],25:['גינזה / צוקיג׳י','טעימות וקניות','central'],26:['סאיטאמה','מוזיאון הרכבות','saitama'],27:['יויוגי / שינג׳וקו','פארק ומזכרות','shinjuku'],
 };
 export const dayCardInfo=(day:Day)=>cards[day.day]||[day.part,day.title,day.partId] as const;
-export interface MealOption extends Spot { kind:'cafe'|'restaurant'; areas:string[]; source:string; clip?:readonly [number,string]; navQuery:string; placeId?:string }
+export interface MealOption extends Spot { kind:'cafe'|'restaurant'; areas:string[]; days?:number[]; source:string; clip?:readonly [number,string]; navQuery:string; placeId?:string }
 export const mealOptions = meals as unknown as MealOption[];
-export const mealsFor=(day:Day)=>mealOptions.filter(s=>s.areas.includes(dayCardInfo(day)[2]));
+export const mealsFor=(day:Day)=>mealOptions.filter(s=>s.areas.includes(dayCardInfo(day)[2])&&(!s.days||s.days.includes(day.day)));
 export interface MapPlace { spot:Spot; number:number; option?:MealOption; videos:Link[] }
 
 // Exact titles in the source clip index, including named components of combined stops.
